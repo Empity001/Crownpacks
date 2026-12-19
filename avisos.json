@@ -1,7 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T13:52:12.940Z",
-  "launcher": {},
+  "generatedAt": "2026-12-19T16:29:59.521Z",
+  "launcher": {
+    "minVersion": "4.0.0"
+  },
   "notices": [],
   "modpacks": {
     "PanolisSMP-1.21.11": {
@@ -26,14 +28,6 @@
         "message": "",
         "until": null,
         "allow": []
-      }
-    },
-    "Esto-es-una-IP-1.21.3": {
-      "whitelist": {
-        "v": 1,
-        "hashes": [
-          "7ac19d536047d4be1d12d3b8567336fcec4b978513ef0c249f47893cf6bb0fb2"
-        ]
       }
     }
   }
