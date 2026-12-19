@@ -480,6 +480,17 @@
           }
         },
         {
+          "id": "background.png",
+          "name": "background.png",
+          "type": "File",
+          "artifact": {
+            "size": 86228,
+            "url": "https://empity001.github.io/Crownpacks/servers/Esto-es-una-IP-1.21.3/files/background.png",
+            "MD5": "75609311bc67cdb61e09d8182c6a92fc",
+            "path": "background.png"
+          }
+        },
+        {
           "id": "banner.png",
           "name": "banner.png",
           "type": "File",
