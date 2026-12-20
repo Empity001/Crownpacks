@@ -1,8 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T16:29:13.013Z",
+  "generatedAt": "2026-12-20T16:34:16.820Z",
   "launcher": {
-    "minVersion": "4.1.0"
+    "minVersion": "4.1.0",
+    "maintenance": {
+      "active": true,
+      "until": null,
+      "untilHasTime": false
+    }
   },
   "notices": [],
   "modpacks": {
