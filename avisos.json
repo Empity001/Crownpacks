@@ -1,13 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T16:34:16.820Z",
+  "generatedAt": "2026-12-20T17:45:54.178Z",
   "launcher": {
-    "minVersion": "4.1.0",
-    "maintenance": {
-      "active": true,
-      "until": null,
-      "untilHasTime": false
-    }
+    "minVersion": "4.1.0"
   },
   "notices": [],
   "modpacks": {
@@ -16,8 +11,7 @@
         "active": true,
         "message": "",
         "until": null,
-        "untilHasTime": false,
-        "allow": []
+        "untilHasTime": false
       }
     },
     "PanolisSMP-1.21.11-Lite-1.21.11": {
@@ -25,8 +19,7 @@
         "active": true,
         "message": "",
         "until": null,
-        "untilHasTime": false,
-        "allow": []
+        "untilHasTime": false
       }
     },
     "TR-world-project-1.21.1": {
@@ -34,8 +27,7 @@
         "active": true,
         "message": "",
         "until": null,
-        "untilHasTime": false,
-        "allow": []
+        "untilHasTime": false
       }
     },
     "Esto-es-una-IP-1.21.3": {
@@ -43,8 +35,7 @@
         "active": true,
         "message": "",
         "until": null,
-        "untilHasTime": false,
-        "allow": []
+        "untilHasTime": false
       }
     }
   }
