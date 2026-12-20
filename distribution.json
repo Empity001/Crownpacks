@@ -3,8 +3,8 @@
   "rss": "",
   "discord": {
     "clientId": "1529338863603159240",
-    "smallImageText": "Empi Launcher",
-    "smallImageKey": "https://empity001.github.io/Crownpacks/images/empi-launcher.png"
+    "smallImageText": "Crownbit",
+    "smallImageKey": "crownbit"
   },
   "servers": [
     {
@@ -847,7 +847,7 @@
       "id": "aaa-26.4.1",
       "name": "aaa",
       "description": "",
-      "icon": "https://empity001.github.io/Crownpacks/servers/aaa-26.4.1/icon.png",
+      "icon": "https://empity001.github.io/Crownpacks/servers/aaa-26.4.1/icon.png?v=3a595ca3b4e4",
       "version": "1.0.0",
       "address": "localhost:25565",
       "minecraftVersion": "26.4.1",
@@ -4643,7 +4643,7 @@
       "id": "Esto-es-una-IP-1.21.3",
       "name": "Esto es una IP",
       "description": "",
-      "icon": "https://empity001.github.io/Crownpacks/servers/Esto-es-una-IP-1.21.3/icon.png",
+      "icon": "https://empity001.github.io/Crownpacks/servers/Esto-es-una-IP-1.21.3/icon.png?v=9bd34eb0db45",
       "version": "1.0.0",
       "address": "EstoEsUnaIp.aternos.me",
       "minecraftVersion": "1.21.3",
@@ -7807,7 +7807,7 @@
       "id": "test-1-26.4.1",
       "name": "test 1",
       "description": "",
-      "icon": "https://empity001.github.io/Crownpacks/servers/test-1-26.4.1/icon.png",
+      "icon": "https://empity001.github.io/Crownpacks/servers/test-1-26.4.1/icon.png?v=092332fca737",
       "version": "1.0.0",
       "address": "localhost:25565",
       "minecraftVersion": "26.4.1",
