@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T17:45:54.178Z",
+  "generatedAt": "2026-12-20T19:06:03.920Z",
   "launcher": {
     "minVersion": "4.1.0"
   },
@@ -23,14 +23,6 @@
       }
     },
     "TR-world-project-1.21.1": {
-      "maintenance": {
-        "active": true,
-        "message": "",
-        "until": null,
-        "untilHasTime": false
-      }
-    },
-    "Esto-es-una-IP-1.21.3": {
       "maintenance": {
         "active": true,
         "message": "",
