@@ -12,11 +12,11 @@
       "name": "Esto es una IP",
       "description": "",
       "icon": "https://empity001.github.io/Crownpacks/servers/Esto-es-una-IP-1.21.3/icon.png?v=9bd34eb0db45",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "address": "EstoEsUnaIp.aternos.me",
       "minecraftVersion": "1.21.3",
       "mainServer": false,
-      "autoconnect": false,
+      "autoconnect": true,
       "whitelist": false,
       "accent": "#ff0000",
       "protection": {
