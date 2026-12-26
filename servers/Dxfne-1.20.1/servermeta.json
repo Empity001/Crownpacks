@@ -1,15 +1,22 @@
 {
   "$schema": "file:///C:/Users/srelm/EmpiPacksRoot/schemas/ServerMetaSchema.schema.json",
   "meta": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "name": "Dxfne",
     "description": "",
     "icon": "",
-    "address": "localhost:25565",
+    "address": "",
     "mainServer": false,
     "autoconnect": false,
     "whitelist": false,
-    "accent": "#fac5f0"
+    "accent": "#fac5f0",
+    "javaOptions": {
+      "ram": {
+        "recommended": 6144,
+        "minimum": 512,
+        "maximum": 6144
+      }
+    }
   },
   "forge": {
     "version": "47.4.32"

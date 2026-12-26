@@ -12,12 +12,22 @@
       "name": "Dxfne",
       "description": "",
       "icon": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/icon.png?v=d45add6d79cc",
-      "version": "1.0.0",
-      "address": "localhost:25565",
+      "version": "1.0.1",
+      "address": "",
       "minecraftVersion": "1.20.1",
       "mainServer": false,
       "autoconnect": false,
       "whitelist": false,
+      "javaOptions": {
+        "supported": ">=17.x <21",
+        "suggestedMajor": 17,
+        "distribution": "TEMURIN",
+        "ram": {
+          "recommended": 6144,
+          "minimum": 512,
+          "maximum": 6144
+        }
+      },
       "accent": "#fac5f0",
       "modules": [
         {
@@ -8817,12 +8827,7 @@
             "path": "theme.json"
           }
         }
-      ],
-      "javaOptions": {
-        "supported": ">=17.x <21",
-        "suggestedMajor": 17,
-        "distribution": "TEMURIN"
-      }
+      ]
     },
     {
       "id": "Esto-es-una-IP-1.21.3",
