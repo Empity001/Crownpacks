@@ -1,0 +1,18 @@
+{
+  "$schema": "file:///C:/Users/srelm/EmpiPacksRoot/schemas/ServerMetaSchema.schema.json",
+  "meta": {
+    "version": "1.0.0",
+    "name": "Dxfne",
+    "description": "",
+    "icon": "",
+    "address": "localhost:25565",
+    "mainServer": false,
+    "autoconnect": false,
+    "whitelist": false,
+    "accent": "#fac5f0"
+  },
+  "forge": {
+    "version": "47.4.32"
+  },
+  "untrackedFiles": []
+}
