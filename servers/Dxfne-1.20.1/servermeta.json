@@ -1,7 +1,7 @@
 {
   "$schema": "file:///C:/Users/srelm/EmpiPacksRoot/schemas/ServerMetaSchema.schema.json",
   "meta": {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "name": "Dxfne",
     "description": "",
     "icon": "",
