@@ -950,26 +950,6 @@
           }
         },
         {
-          "id": "generated.forgemod:connector:1.0.0-beta.49+1.20.1@jar",
-          "name": "Connector",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 5046108,
-            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/Connector-1.0.0-beta.49+1.20.1.jar",
-            "MD5": "cffecb61f4026213b4a5ebb6dcd6b8bf"
-          }
-        },
-        {
-          "id": "generated.forgemod:continuity:3.0.0+1.20.1.forge@jar",
-          "name": "Continuity",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1016666,
-            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/continuity-3.0.0+1.20.1.forge.jar",
-            "MD5": "d14cdccb4b6c161d9846cc8cdf03068e"
-          }
-        },
-        {
           "id": "com.blamejared:controlling:12.0.2@jar",
           "name": "Controlling",
           "type": "ForgeMod",
@@ -1357,16 +1337,6 @@
             "size": 2249680,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/exposure-forge-1.20.1-1.9.24.jar",
             "MD5": "5203e6fb4465841e946209de808fbc56"
-          }
-        },
-        {
-          "id": "net.fabricmc.fabric.impl.sinytra:fabric_api:0.92.6+1.11.14+1.20.1@jar",
-          "name": "Forgified Fabric API",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 3065813,
-            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/fabric-api-0.92.6+1.11.14+1.20.1.jar",
-            "MD5": "2859d401e221e94acf0b48c5f7efa50b"
           }
         },
         {
