@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_bamboo",
+ "npc_type": "gatherer",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:bamboo",
+   "count": {
+    "min": 32,
+    "max": 48
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 13,
+  "reputation": 4,
+  "bonus_xp": 40
+ },
+ "dialogue": {
+  "description": "El bambú sirve para todo: andamios, combustible y hasta muebles. Hay una jungla hacia el este. Corta un buen fajo y tráelo.",
+  "accept": "Una excursión a la jungla suena bien.",
+  "decline": "Las junglas no son lo mío.",
+  "in_progress": "¡La jungla no está tan lejos! Casi oigo a los loros desde aquí. ¿Y mi bambú?",
+  "complete": "Escucha ese sonido hueco: bambú bueno y seco. Fuerte como el hierro. Sabes elegir los mejores tallos."
+ }
+}

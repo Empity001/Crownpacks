@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/ender_eye_shipment",
+ "npc_type": "merchant",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:ender_eye",
+   "count": {
+    "min": 4,
+    "max": 8
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 45,
+  "reputation": 10,
+  "bonus_xp": 160
+ },
+ "dialogue": {
+  "description": "Ojos de ender: polvo de blaze, perla de ender y todo ganancia. Los quieren eruditos, aventureros y coleccionistas.",
+  "accept": "Haré los ojos de ender.",
+  "decline": "Mis perlas de ender se quedan conmigo.",
+  "in_progress": "Ingredientes peligrosos para un producto peligroso. Pero el pago es extraordinario.",
+  "complete": "¡Flotan y brillan! Toda la academia se peleará por ellos. Tu valor tiene premio."
+ }
+}

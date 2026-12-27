@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_iron_door",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:iron_door",
+   "count": {
+    "min": 2,
+    "max": 4
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 35,
+  "reputation": 8,
+  "bonus_xp": 100
+ },
+ "dialogue": {
+  "description": "La cámara acorazada necesita puertas reforzadas: hierro puro, grueso y pesado, con bisagras que no cedan.",
+  "accept": "Puertas de hierro. Por aquí no pasará nadie.",
+  "decline": "Un trabajo así pide más energía de la que tengo hoy.",
+  "in_progress": "Martilla las planchas por igual. Donde es fino es débil, y los ladrones lo saben.",
+  "complete": "Hierro macizo y uniforme. Pararían a un devastador a la carrera. La cámara está segura."
+ }
+}

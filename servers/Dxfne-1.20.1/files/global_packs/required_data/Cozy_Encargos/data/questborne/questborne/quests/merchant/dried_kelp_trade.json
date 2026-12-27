@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/dried_kelp_trade",
+ "npc_type": "merchant",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:dried_kelp",
+   "count": {
+    "min": 32,
+    "max": 64
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 2,
+  "bonus_xp": 30
+ },
+ "dialogue": {
+  "description": "Los marineros adoran las algas secas: ligeras, nutritivas y no se estropean. Una flota acaba de atracar. Dinero fácil si me las consigues.",
+  "accept": "Traeré algas secas.",
+  "decline": "No pienso meterme en el mar por unas algas.",
+  "in_progress": "¡Los barcos zarpan al amanecer! ¡Necesito esas algas!",
+  "complete": "Saladas y bien secas. La capitana estará contenta. Buen viento y buen pago para ti."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "questborne:hunter/boss_hunt_wither",
+ "npc_type": "hunter",
+ "rarity": "epic",
+ "requires": "questborne:hunter/nether_warrior",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "14d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:wither",
+   "count": {
+    "min": 1,
+    "max": 1
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 100,
+  "reputation": 25,
+  "bonus_xp": 500
+ },
+ "dialogue": {
+  "description": "Existe una criatura nacida de arena de almas y calaveras, un ser de tres cabezas llamado Wither. Invócalo. Destrúyelo. Demuestra tu grandeza.",
+  "accept": "Primero necesitaré unas calaveras.",
+  "decline": "No puedo con ese combate.",
+  "in_progress": "¿Ya te has enfrentado al Wither? No te avergüences si necesitas más preparación.",
+  "complete": "Has hecho lo imposible. El Wither ya no existe. Se hablará de ti junto al fuego durante generaciones."
+ }
+}

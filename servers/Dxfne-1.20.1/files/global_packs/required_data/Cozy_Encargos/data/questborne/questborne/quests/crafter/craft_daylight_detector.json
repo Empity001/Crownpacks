@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_daylight_detector",
+ "npc_type": "crafter",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:daylight_detector",
+   "count": {
+    "min": 2,
+    "max": 4
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 12,
+  "reputation": 11,
+  "bonus_xp": 170
+ },
+ "dialogue": {
+  "description": "El farero necesita sensores de luz solar para automatizar el faro. Cristal, cuarzo y losas de madera que sientan el paso del sol.",
+  "accept": "Sensores para el faro. No se perderá ni un atardecer.",
+  "decline": "Los aparatos sensibles a la luz son delicados. Por ahora paso.",
+  "in_progress": "El cuarzo va bajo un cristal impecable. Cualquier impureza y medirá mal.",
+  "complete": "Responden a cada cambio de luz. El faro se encenderá solo, llueva o haga sol."
+ }
+}

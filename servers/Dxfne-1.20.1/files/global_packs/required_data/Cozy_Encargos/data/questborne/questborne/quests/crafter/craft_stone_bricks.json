@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_stone_bricks",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:stone_bricks",
+   "count": {
+    "min": 32,
+    "max": 64
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 7,
+  "reputation": 3,
+  "bonus_xp": 50
+ },
+ "dialogue": {
+  "description": "La sede del gremio necesita suelo nuevo. Quiero ladrillos de piedra cortados limpios y rectos, sin bordes rotos.",
+  "accept": "Ladrillos de bordes limpios. Tendrás el mejor suelo del pueblo.",
+  "decline": "Hoy la piedra no me llama.",
+  "in_progress": "Pasa el dedo por el borde. Si se engancha, aún no está listo.",
+  "complete": "ESTOS sí son ladrillos de piedra. La sede seguirá en pie otro siglo."
+ }
+}

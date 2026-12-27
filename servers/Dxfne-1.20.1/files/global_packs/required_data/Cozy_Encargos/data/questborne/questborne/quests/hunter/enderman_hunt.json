@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/enderman_hunt",
+ "npc_type": "hunter",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:enderman",
+   "count": {
+    "min": 5,
+    "max": 10
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 30,
+  "reputation": 7,
+  "bonus_xp": 90
+ },
+ "dialogue": {
+  "description": "Endermans: altos, oscuros y furiosos si los miras mal. Se están juntando cerca de las llanuras. Dales caza.",
+  "accept": "Sé que no hay que mirarlos a los ojos. Hecho.",
+  "decline": "¿Enemigos que se teletransportan? Me supera.",
+  "in_progress": "Mirada baja y espada en alto. Pegan muy fuerte.",
+  "complete": "¡Con perlas y todo! Ya veo que dominas el arte de mirar a otro lado."
+ }
+}

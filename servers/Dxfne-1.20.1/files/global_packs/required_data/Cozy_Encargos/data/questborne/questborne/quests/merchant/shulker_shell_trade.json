@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/shulker_shell_trade",
+ "npc_type": "merchant",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:shulker_shell",
+   "count": {
+    "min": 4,
+    "max": 8
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 65,
+  "reputation": 15,
+  "bonus_xp": 280
+ },
+ "dialogue": {
+  "description": "Caparazones de shulker, la clave del almacenaje. Todos quieren una caja y solo salen de las ciudades del End. Un mercado perfecto.",
+  "accept": "Iré a las ciudades del End.",
+  "decline": "El End es demasiado peligroso.",
+  "in_progress": "Son laberínticas y peligrosas, pero guardan grandes tesoros. ¡Adelante!",
+  "complete": "¡Caparazones impecables! Se los van a disputar. Qué valentía la tuya."
+ }
+}

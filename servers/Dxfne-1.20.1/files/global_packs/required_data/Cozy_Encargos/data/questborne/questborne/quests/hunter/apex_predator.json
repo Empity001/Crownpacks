@@ -1,0 +1,46 @@
+{
+ "id": "questborne:hunter/apex_predator",
+ "npc_type": "hunter",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "14d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:warden",
+   "count": {
+    "min": 2,
+    "max": 3
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:elder_guardian",
+   "count": {
+    "min": 2,
+    "max": 3
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:evoker",
+   "count": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 130,
+  "reputation": 22,
+  "bonus_xp": 700
+ },
+ "dialogue": {
+  "description": "La prueba del Gran Depredador recorre todos los biomas y dimensiones: wardens, guardianes ancianos, invocadores. Demuestra que nadie está por encima de ti.",
+  "accept": "Ese título será mío.",
+  "decline": "Hasta las leyendas tienen límites. Quizá este sea el mío.",
+  "in_progress": "La prueba abarca el mundo entero: todos los biomas y peligros. No flaquees.",
+  "complete": "La prueba está completa. No queda nada en este mundo que pueda desafiarte. Me inclino ante tu maestría."
+ }
+}

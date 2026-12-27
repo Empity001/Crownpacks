@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/enchanted_golden_apple_deal",
+ "npc_type": "merchant",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:enchanted_golden_apple",
+   "count": {
+    "min": 1,
+    "max": 2
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 50,
+  "reputation": 12,
+  "bonus_xp": 200
+ },
+ "dialogue": {
+  "description": "Un rey enfermo de un reino lejano ha oído hablar de la manzana dorada encantada. Sus consejeros pagarán lo que sea. Una oportunidad única.",
+  "accept": "Te encontraré esa manzana.",
+  "decline": "Hay cosas demasiado raras para venderlas.",
+  "in_progress": "Templos antiguos, cofres escondidos... en algún sitio está. La vida del rey depende de ello. Y mi comisión.",
+  "complete": "Nunca pensé que tendría una en mis manos. Brilla como de otro mundo. Llorarán de gratitud y pagarán con oro."
+ }
+}

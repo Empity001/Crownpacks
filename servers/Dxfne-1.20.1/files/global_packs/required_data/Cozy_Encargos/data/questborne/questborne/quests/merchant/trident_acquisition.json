@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/trident_acquisition",
+ "npc_type": "merchant",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": false,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:trident",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 80,
+  "reputation": 18,
+  "bonus_xp": 400
+ },
+ "dialogue": {
+  "description": "Un señor de los mares quiere un tridente. Los ahogados lo llevan, pero pocas veces. Su oferta no para de subir. Es hora de cobrar.",
+  "accept": "Buscaré un tridente entre los ahogados.",
+  "decline": "Son demasiado raros para venderlos.",
+  "in_progress": "Los ahogados no lo sueltan fácil. Pero la constancia tiene premio, literalmente.",
+  "complete": "¡Un tridente auténtico! Dominará los mares con él. Y yo, un pago muy, muy grande. ¡Excepcional!"
+ }
+}

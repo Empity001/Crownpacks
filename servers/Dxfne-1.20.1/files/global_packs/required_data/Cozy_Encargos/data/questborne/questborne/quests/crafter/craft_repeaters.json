@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_repeaters",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:repeater",
+   "count": {
+    "min": 8,
+    "max": 16
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 38,
+  "reputation": 9,
+  "bonus_xp": 130
+ },
+ "dialogue": {
+  "description": "La torre de comunicaciones necesita repetidores. Antorchas de redstone sobre piedra para reforzar señales a larga distancia.",
+  "accept": "Repetidores para la torre. La señal no fallará.",
+  "decline": "Los repetidores piden más concentración de la que tengo hoy.",
+  "in_progress": "Todos deben tener el mismo retardo. En una cadena de señales, la constancia es clave.",
+  "complete": "Señal limpia y sin pérdidas. La torre llegará a todos los rincones."
+ }
+}

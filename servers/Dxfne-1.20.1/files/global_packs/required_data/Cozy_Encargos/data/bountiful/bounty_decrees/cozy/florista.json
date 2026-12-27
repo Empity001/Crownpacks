@@ -1,0 +1,9 @@
+{
+ "objectives": [
+  "florista_objs"
+ ],
+ "rewards": [
+  "florista_rews",
+  "_all_rews"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "questborne:hunter/nether_warrior",
+ "npc_type": "hunter",
+ "rarity": "rare",
+ "requires": "questborne:hunter/spider_exterminator",
+ "reputation_required": 300,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:blaze",
+   "count": {
+    "min": 10,
+    "max": 15
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 50,
+  "reputation": 12,
+  "bonus_xp": 150,
+  "items": [
+   {
+    "item": "minecraft:blaze_rod",
+    "count": 4
+   }
+  ]
+ },
+ "dialogue": {
+  "description": "He oído historias de espíritus de fuego en el reino de abajo. Vence a 15 blazes y te pagaré como a un veterano.",
+  "accept": "Me enfrentaré al fuego.",
+  "decline": "El Nether puede esperar.",
+  "in_progress": "¿Has vuelto del Nether? Esos blazes no caerán solos.",
+  "complete": "¡Quince blazes! Solo el calor habría podido con cualquiera. Te lo has ganado de sobra."
+ }
+}

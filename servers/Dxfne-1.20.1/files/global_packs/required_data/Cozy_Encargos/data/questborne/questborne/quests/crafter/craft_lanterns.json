@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_lanterns",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:lantern",
+   "count": {
+    "min": 8,
+    "max": 16
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 32,
+  "reputation": 7,
+  "bonus_xp": 90
+ },
+ "dialogue": {
+  "description": "El ayuntamiento quiere faroles para la avenida principal: de hierro, resistentes al viento y elegantes. No solo útiles, también bonitos.",
+  "accept": "Faroles de hierro para la avenida. Los haré brillar.",
+  "decline": "Los faroles piden una precisión que ahora no puedo dar.",
+  "in_progress": "Todas las jaulas de hierro deben ser idénticas. Quieren que la avenida quede uniforme.",
+  "complete": "Alumbrarán el camino durante generaciones. El trabajo del hierro es exquisito."
+ }
+}

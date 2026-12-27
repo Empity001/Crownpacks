@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/diamond_vault",
+ "npc_type": "merchant",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:diamond",
+   "count": {
+    "min": 16,
+    "max": 16
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 100,
+  "reputation": 20,
+  "bonus_xp": 500
+ },
+ "dialogue": {
+  "description": "Diamantes impecables, suficientes para llenar una cámara real. Varios reinos crean un tesoro común para sellar la paz. El mayor encargo de mi vida.",
+  "accept": "Llenaré una cámara de diamantes.",
+  "decline": "Es una cantidad imposible.",
+  "in_progress": "Sé que pido muchísimo, pero el pago también es enorme. ¡Cava hondo!",
+  "complete": "¡Un montón entero de diamantes! En treinta años nunca vi tanta riqueza junta. Habrá paz, y nosotros gratitud. En oro, claro."
+ }
+}

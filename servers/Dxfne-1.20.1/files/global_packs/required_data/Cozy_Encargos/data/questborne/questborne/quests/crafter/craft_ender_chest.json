@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_ender_chest",
+ "npc_type": "crafter",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:ender_chest",
+   "count": {
+    "min": 1,
+    "max": 2
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 55,
+  "reputation": 13,
+  "bonus_xp": 240
+ },
+ "dialogue": {
+  "description": "El gremio de mercaderes quiere cofres de ender: paredes de obsidiana y un ojo de ender en el centro. Lo que guardas en uno, lo sacas de cualquier otro.",
+  "accept": "Un cofre de ender. Guardar cosas más allá del espacio. ¡Vamos!",
+  "decline": "Esto exige la mente despejada, y hoy no es el día.",
+  "in_progress": "El ojo de ender debe resonar dentro de la obsidiana. Si se queda en silencio, empieza de nuevo.",
+  "complete": "Al abrirlo ves el vacío entre los mundos, y tus cosas flotan ahí a salvo. Una pieza extraordinaria."
+ }
+}

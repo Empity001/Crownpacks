@@ -1,0 +1,54 @@
+{
+ "id": "questborne:explorer/breed_all_farm",
+ "npc_type": "explorer",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "breed",
+   "entity": "minecraft:cow",
+   "count": {
+    "min": 4,
+    "max": 6
+   }
+  },
+  {
+   "type": "breed",
+   "entity": "minecraft:sheep",
+   "count": {
+    "min": 4,
+    "max": 6
+   }
+  },
+  {
+   "type": "breed",
+   "entity": "minecraft:pig",
+   "count": {
+    "min": 4,
+    "max": 6
+   }
+  },
+  {
+   "type": "breed",
+   "entity": "minecraft:chicken",
+   "count": {
+    "min": 4,
+    "max": 6
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 55,
+  "reputation": 13,
+  "bonus_xp": 220
+ },
+ "dialogue": {
+  "description": "Quien explora de verdad deja la tierra mejor de lo que la encontró. Cría a los cuatro animales de granja: vacas, ovejas, cerdos y gallinas.",
+  "accept": "¡Una granja completa! Llenaré cada corral de vida nueva.",
+  "decline": "Cuidar de cuatro especies a la vez es demasiado para mí ahora.",
+  "in_progress": "¡Cuatro especies! Trigo para vacas y ovejas, zanahorias para cerdos, semillas para gallinas.",
+  "complete": "¡Todos los corrales rebosan de vida! Has asegurado la prosperidad de esta tierra durante generaciones."
+ }
+}

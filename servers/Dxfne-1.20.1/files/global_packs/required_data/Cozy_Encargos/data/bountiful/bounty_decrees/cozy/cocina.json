@@ -1,0 +1,9 @@
+{
+ "objectives": [
+  "cocina_objs"
+ ],
+ "rewards": [
+  "cocina_rews",
+  "_all_rews"
+ ]
+}

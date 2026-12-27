@@ -1,0 +1,38 @@
+{
+ "id": "questborne:hunter/illager_patrol",
+ "npc_type": "hunter",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:pillager",
+   "count": {
+    "min": 6,
+    "max": 10
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:vindicator",
+   "count": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 28,
+  "reputation": 6,
+  "bonus_xp": 75
+ },
+ "dialogue": {
+  "description": "Se ha visto una patrulla de illagers cerca de la aldea, con ballestas y hachas. Que no escape ninguno.",
+  "accept": "¿Un grupo mixto? Me los llevo a todos.",
+  "decline": "Los enemigos organizados son otra historia.",
+  "in_progress": "Algunos se han dispersado. Busca a los rezagados.",
+  "complete": "No ha escapado ni uno. Has retrasado su próximo asalto varias semanas."
+ }
+}

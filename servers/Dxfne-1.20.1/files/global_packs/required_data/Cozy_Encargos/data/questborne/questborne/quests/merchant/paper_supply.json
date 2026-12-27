@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/paper_supply",
+ "npc_type": "merchant",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:paper",
+   "count": {
+    "min": 32,
+    "max": 64
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 13,
+  "reputation": 4,
+  "bonus_xp": 38
+ },
+ "dialogue": {
+  "description": "Mapas, libros, contratos: la civilización funciona con papel, y casi no me queda. Solo los cartógrafos se llevarán la mitad.",
+  "accept": "Te haré papel.",
+  "decline": "No sé hacer papel.",
+  "in_progress": "Sigo necesitando ese papel. Mis cartógrafos ya dibujan en cortezas.",
+  "complete": "¡Limpio y terso! Tendré contentos a los cartógrafos durante semanas. Excelente."
+ }
+}

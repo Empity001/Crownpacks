@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_golden_carrots",
+ "npc_type": "crafter",
+ "rarity": "rare",
+ "reputation_required": 300,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:golden_carrot",
+   "count": {
+    "min": 8,
+    "max": 16
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 30,
+  "reputation": 10,
+  "bonus_xp": 100
+ },
+ "dialogue": {
+  "description": "Las zanahorias doradas son lo más fino que se puede fabricar. Hazme una tanda y te recompensaré con generosidad.",
+  "accept": "Necesitaré oro y zanahorias.",
+  "decline": "Demasiado caro para mí.",
+  "in_progress": "¡Sigue así! Las quiero recién salidas de la mesa.",
+  "complete": "Precioso trabajo. Se venderán por una fortuna. Aquí tienes tu parte."
+ }
+}

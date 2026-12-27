@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_sand",
+ "npc_type": "gatherer",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:sand",
+   "count": {
+    "min": 32,
+    "max": 64
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 2,
+  "bonus_xp": 35
+ },
+ "dialogue": {
+  "description": "Tengo el horno lleno de combustible y nada que convertir en cristal. Necesito arena: de playa, de desierto, la que sea.",
+  "accept": "Arena, entonces.",
+  "decline": "Esta la dejo pasar.",
+  "in_progress": "¿Aún sin arena? El horno tiene hambre y yo, pedidos.",
+  "complete": "¡Ja! Mira cuánto pesa. Arena limpia. Mañana tendré cristales y el campamento, ventanas de verdad."
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "questborne:explorer/short_stroll",
+ "npc_type": "explorer",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "travel_distance",
+   "target": "minecraft:air",
+   "count": 500
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 3,
+  "bonus_xp": 30
+ },
+ "dialogue": {
+  "description": "Todo gran viaje empieza con un paso. Sal a dar una vuelta: hasta un paseo corto descubre maravillas.",
+  "accept": "Un paseo es justo lo que necesito. Estiro las piernas y miro qué hay por ahí.",
+  "decline": "Quizá luego; ahora no me apetece caminar.",
+  "in_progress": "¿Sigues por ahí? No pares esas botas. ¡El mundo no se va a explorar solo!",
+  "complete": "¡Ahí está ese brillo en tus ojos! Hasta un paseo corto renueva el alma. Bien hecho."
+ }
+}

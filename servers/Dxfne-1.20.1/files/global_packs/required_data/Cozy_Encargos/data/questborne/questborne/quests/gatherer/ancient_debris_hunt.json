@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/ancient_debris_hunt",
+ "npc_type": "gatherer",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:ancient_debris",
+   "count": {
+    "min": 3,
+    "max": 5
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 75,
+  "reputation": 16,
+  "bonus_xp": 370
+ },
+ "dialogue": {
+  "description": "Escombros ancestrales, la netherita en bruto. Se esconden a la altura Y=15 del Nether como un tesoro olvidado. Tráemelos sin fundir.",
+  "accept": "Me abriré paso por el Nether.",
+  "decline": "Cavar entre explosiones no es mi idea de diversión.",
+  "in_progress": "Con dinamita o camas, abre un túnel a Y=15. Los escombros aguantan la explosión; lo demás, no.",
+  "complete": "En bruto, chamuscados y preciosos. Cada trozo cuenta una historia de millones de años. Botín extraordinario."
+ }
+}

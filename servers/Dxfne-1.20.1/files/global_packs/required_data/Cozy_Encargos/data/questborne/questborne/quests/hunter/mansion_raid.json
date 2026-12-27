@@ -1,0 +1,38 @@
+{
+ "id": "questborne:hunter/mansion_raid",
+ "npc_type": "hunter",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:vindicator",
+   "count": {
+    "min": 8,
+    "max": 12
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:evoker",
+   "count": {
+    "min": 2,
+    "max": 3
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 50,
+  "reputation": 12,
+  "bonus_xp": 190
+ },
+ "dialogue": {
+  "description": "Hay que despejar una mansión del bosque: sala por sala, planta por planta, con vindicadores e invocadores tras cada puerta.",
+  "accept": "¿Sala por sala? Me he entrenado para esto.",
+  "decline": "¿Una mansión llena de illagers? Necesito refuerzos.",
+  "in_progress": "Aún veo luz en las plantas de arriba. No está despejada.",
+  "complete": "Todas las salas limpias. Has pasado por esa mansión como un vendaval."
+ }
+}

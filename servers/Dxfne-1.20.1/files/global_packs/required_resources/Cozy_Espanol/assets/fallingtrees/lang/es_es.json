@@ -1,0 +1,22 @@
+{
+"config.fallingtrees.client": "Cliente",
+"config.fallingtrees.common": "Común",
+"text.autoconfig.fallingtrees_client.category.default": "Por defecto",
+"text.autoconfig.fallingtrees_client.category.sound_settings": "Effect de sonido",
+"text.autoconfig.fallingtrees_client.option.soundSettings.enabled": "Activado",
+"text.autoconfig.fallingtrees_client.option.soundSettings.endVolume": "Volume del End",
+"text.autoconfig.fallingtrees_common.title": "Config común de árbol de Falling de panda",
+"text.autoconfig.fallingtrees_common.category.default": "Por defecto",
+"text.autoconfig.fallingtrees_common.category.filter": "Filtro",
+"text.autoconfig.fallingtrees_common.option.filter.log": "Registro",
+"text.autoconfig.fallingtrees_common.option.filter.log.whitelistedBlocks": "Bloques de Whitelisted",
+"text.autoconfig.fallingtrees_common.option.filter.log.blacklistedBlocks": "Bloques de Blacklisted",
+"text.autoconfig.fallingtrees_common.option.filter.leaves": "Hojas",
+"text.autoconfig.fallingtrees_common.option.filter.leaves.whitelistedBlocks": "Bloques de Whitelisted",
+"text.autoconfig.fallingtrees_common.option.filter.leaves.blacklistedBlocks": "Bloques de Blacklisted",
+"text.autoconfig.fallingtrees_common.option.limitations.treeFallRequirements": "Requirements de otoño de árbol",
+"text.autoconfig.fallingtrees_common.category.features": "Características",
+"text.autoconfig.fallingtrees_common.option.features.disableCactusTrees": "Árboles de cactus de Disable",
+"text.autoconfig.fallingtrees_common.option.features.disableBambooTrees": "Árboles de bambú de Disable",
+"text.autoconfig.fallingtrees_common.option.features.disableChorusTrees": "Árboles de chorus de Disable"
+}

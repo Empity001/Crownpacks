@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_stonecutter",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:stonecutter",
+   "count": {
+    "min": 1,
+    "max": 2
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 6,
+  "bonus_xp": 78
+ },
+ "dialogue": {
+  "description": "Los canteros necesitan un buen cortapiedras: hoja de hierro sobre piedra, capaz de cortar granito como pan caliente.",
+  "accept": "Un cortapiedras con una hoja duradera. Dalo por hecho.",
+  "decline": "Encajar hierro en piedra pide una concentración que hoy no tengo.",
+  "in_progress": "La hoja debe quedar totalmente vertical. Un grado de más y todos los cortes salen torcidos.",
+  "complete": "La hoja está perfecta. Con esto tallarán obras maestras."
+ }
+}

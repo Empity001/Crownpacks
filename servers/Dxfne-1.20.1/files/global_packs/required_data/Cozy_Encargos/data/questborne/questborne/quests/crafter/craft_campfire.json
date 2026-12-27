@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_campfire",
+ "npc_type": "crafter",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:campfire",
+   "count": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 10,
+  "reputation": 3,
+  "bonus_xp": 60
+ },
+ "dialogue": {
+  "description": "La caravana necesita fuegos portátiles para el camino. Haz fogatas con buena base de piedra para que no quemen el suelo.",
+  "accept": "Fogatas para la caravana. Seguras, portátiles y calentitas.",
+  "decline": "La caravana tendrá que buscar sus fogatas en otra parte.",
+  "in_progress": "Coloca los troncos para que ardan por igual. Un fuego torcido es un fuego peligroso.",
+  "complete": "Seguras y bien hechas. Gracias a ti cenarán caliente en las noches frías."
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "questborne:merchant/dye_assortment",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:red_dye",
+   "count": {
+    "min": 8,
+    "max": 16
+   },
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:blue_dye",
+   "count": {
+    "min": 8,
+    "max": 16
+   },
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:yellow_dye",
+   "count": {
+    "min": 8,
+    "max": 16
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 20,
+  "reputation": 5,
+  "bonus_xp": 60
+ },
+ "dialogue": {
+  "description": "Una comerciante de telas necesita tintes primarios: rojo, azul y amarillo. Con esos tres, sus tejedores consiguen cualquier color. Paga muy bien.",
+  "accept": "Reuniré los tintes.",
+  "decline": "Demasiados colores para mí.",
+  "in_progress": "Necesito los TRES colores. No aceptará una paleta incompleta.",
+  "complete": "¡Un arcoíris de posibilidades! Harán obras maestras con esto. Y ganaremos con el arte."
+ }
+}

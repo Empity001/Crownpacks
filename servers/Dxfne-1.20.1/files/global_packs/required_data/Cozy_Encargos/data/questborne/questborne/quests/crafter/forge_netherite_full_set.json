@@ -1,0 +1,67 @@
+{
+ "id": "questborne:crafter/forge_netherite_full_set",
+ "npc_type": "crafter",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": false,
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:netherite_helmet",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:netherite_chestplate",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:netherite_leggings",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:netherite_boots",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 200,
+  "reputation": 30,
+  "bonus_xp": 1000,
+  "items": [
+   {
+    "item": "minecraft:netherite_ingot",
+    "count": 2
+   },
+   {
+    "item": "minecraft:diamond",
+    "count": 8
+   }
+  ]
+ },
+ "dialogue": {
+  "description": "Este es el encargo definitivo: una armadura completa de netherita, de la cabeza a los pies. Cuatro piezas del material más raro que existe.",
+  "accept": "Un conjunto completo de netherita. Será mi obra cumbre.",
+  "decline": "Un conjunto completo de netherita... Necesito mentalizarme antes de algo así.",
+  "in_progress": "Cada pieza debe completar a las demás: del casco a la pechera, de la pechera a las perneras y de ahí a las botas. Un solo traje invencible.",
+  "complete": "Me... me he quedado sin palabras. En todos mis años de forja nadie lo había logrado. Eres una leyenda. El gremio lo contará durante mil años."
+ }
+}

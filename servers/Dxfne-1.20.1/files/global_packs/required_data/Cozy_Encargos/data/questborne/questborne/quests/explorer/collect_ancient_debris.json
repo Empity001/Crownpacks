@@ -1,0 +1,31 @@
+{
+ "id": "questborne:explorer/collect_ancient_debris",
+ "npc_type": "explorer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:ancient_debris",
+   "count": {
+    "min": 2,
+    "max": 4
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 48,
+  "reputation": 11,
+  "bonus_xp": 180
+ },
+ "dialogue": {
+  "description": "Los escombros ancestrales se esconden en lo más hondo del Nether, restos de una civilización perdida. Extraerlos exige decisión y herramientas de diamante.",
+  "accept": "¡El material más raro del Nether! Cavaré hondo y traeré lo que encuentre.",
+  "decline": "Cavar en el Nether profundo es muy peligroso sin preparación.",
+  "in_progress": "Excava cerca de la altura Y=15 en el Nether. Resisten las explosiones y son rarísimos.",
+  "complete": "¡Escombros ancestrales! Esto es legendario. ¡Has sacado un tesoro de las bóvedas más profundas del Nether!"
+ }
+}

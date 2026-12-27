@@ -1,0 +1,46 @@
+{
+ "id": "questborne:hunter/undead_purge",
+ "npc_type": "hunter",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:zombie",
+   "count": {
+    "min": 10,
+    "max": 15
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:husk",
+   "count": {
+    "min": 5,
+    "max": 8
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:drowned",
+   "count": {
+    "min": 5,
+    "max": 8
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 20,
+  "reputation": 5,
+  "bonus_xp": 60
+ },
+ "dialogue": {
+  "description": "Salen muertos vivientes de todas partes: zombis, momificados, ahogados. Hay que encargarse de TODOS.",
+  "accept": "¿Todos los muertos vivientes? Ahora sí.",
+  "decline": "Son muchos para una sola persona...",
+  "in_progress": "Aún huele a podrido. La limpieza no ha terminado.",
+  "complete": "De todos los tipos, y no queda ninguno. Naciste para esto."
+ }
+}

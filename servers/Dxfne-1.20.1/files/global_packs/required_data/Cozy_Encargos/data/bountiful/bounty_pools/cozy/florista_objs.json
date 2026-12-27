@@ -1,0 +1,204 @@
+{
+ "content": {
+  "cozy_florista_objs_minecraft_poppy": {
+   "type": "item",
+   "content": "minecraft:poppy",
+   "amount": {
+    "min": 3,
+    "max": 12
+   },
+   "unitWorth": 70
+  },
+  "cozy_florista_objs_minecraft_dandelion": {
+   "type": "item",
+   "content": "minecraft:dandelion",
+   "amount": {
+    "min": 3,
+    "max": 12
+   },
+   "unitWorth": 70
+  },
+  "cozy_florista_objs_minecraft_cornflower": {
+   "type": "item",
+   "content": "minecraft:cornflower",
+   "amount": {
+    "min": 3,
+    "max": 12
+   },
+   "unitWorth": 70
+  },
+  "cozy_florista_objs_minecraft_oxeye_daisy": {
+   "type": "item",
+   "content": "minecraft:oxeye_daisy",
+   "amount": {
+    "min": 3,
+    "max": 12
+   },
+   "unitWorth": 70
+  },
+  "cozy_florista_objs_minecraft_azure_bluet": {
+   "type": "item",
+   "content": "minecraft:azure_bluet",
+   "amount": {
+    "min": 3,
+    "max": 12
+   },
+   "unitWorth": 70
+  },
+  "cozy_florista_objs_minecraft_allium": {
+   "type": "item",
+   "content": "minecraft:allium",
+   "amount": {
+    "min": 3,
+    "max": 12
+   },
+   "unitWorth": 70
+  },
+  "cozy_florista_objs_minecraft_lily_of_the_valley": {
+   "type": "item",
+   "content": "minecraft:lily_of_the_valley",
+   "amount": {
+    "min": 3,
+    "max": 12
+   },
+   "unitWorth": 70
+  },
+  "cozy_florista_objs_minecraft_pink_petals": {
+   "type": "item",
+   "content": "minecraft:pink_petals",
+   "amount": {
+    "min": 3,
+    "max": 12
+   },
+   "unitWorth": 70
+  },
+  "cozy_florista_objs_minecraft_sunflower": {
+   "type": "item",
+   "content": "minecraft:sunflower",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 120
+  },
+  "cozy_florista_objs_minecraft_rose_bush": {
+   "type": "item",
+   "content": "minecraft:rose_bush",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 120
+  },
+  "cozy_florista_objs_minecraft_lilac": {
+   "type": "item",
+   "content": "minecraft:lilac",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 120
+  },
+  "cozy_florista_objs_minecraft_peony": {
+   "type": "item",
+   "content": "minecraft:peony",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 120
+  },
+  "cozy_florista_objs_minecraft_honeycomb": {
+   "type": "item",
+   "content": "minecraft:honeycomb",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 200
+  },
+  "cozy_florista_objs_minecraft_cherry_sapling": {
+   "type": "item",
+   "content": "minecraft:cherry_sapling",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 250,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_florista_objs_buzzier_bees_white_clover": {
+   "type": "item",
+   "content": "buzzier_bees:white_clover",
+   "amount": {
+    "min": 3,
+    "max": 10
+   },
+   "unitWorth": 70
+  },
+  "cozy_florista_objs_buzzier_bees_pink_clover": {
+   "type": "item",
+   "content": "buzzier_bees:pink_clover",
+   "amount": {
+    "min": 3,
+    "max": 10
+   },
+   "unitWorth": 70
+  },
+  "cozy_florista_objs_environmental_bluebell": {
+   "type": "item",
+   "content": "environmental:bluebell",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 90
+  },
+  "cozy_florista_objs_environmental_dianthus": {
+   "type": "item",
+   "content": "environmental:dianthus",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 90
+  },
+  "cozy_florista_objs_environmental_cattail": {
+   "type": "item",
+   "content": "environmental:cattail",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 90
+  },
+  "cozy_florista_objs_meadow_saxifrage": {
+   "type": "item",
+   "content": "meadow:saxifrage",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 90
+  },
+  "cozy_florista_objs_meadow_eriophorum": {
+   "type": "item",
+   "content": "meadow:eriophorum",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 90
+  },
+  "cozy_florista_objs_ecologics_azalea_flower": {
+   "type": "item",
+   "content": "ecologics:azalea_flower",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 200,
+   "rarity": "UNCOMMON"
+  }
+ }
+}

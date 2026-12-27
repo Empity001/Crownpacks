@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/netherite_ingot_order",
+ "npc_type": "merchant",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:netherite_ingot",
+   "count": {
+    "min": 4,
+    "max": 8
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 150,
+  "reputation": 25,
+  "bonus_xp": 800
+ },
+ "dialogue": {
+  "description": "Netherita, el metal más raro que existe. Un herrero legendario la quiere para una armadura de profecía y paga una barbaridad.",
+  "accept": "Forjaré lingotes de netherita.",
+  "decline": "La netherita vale demasiado para darla.",
+  "in_progress": "En lo más hondo del Nether hay escombros ancestrales. Extráelos, fúndelos y mézclalos con oro.",
+  "complete": "¡Lingotes de netherita! Cada uno vale más que una casa. Se hablará de este trato durante siglos."
+ }
+}

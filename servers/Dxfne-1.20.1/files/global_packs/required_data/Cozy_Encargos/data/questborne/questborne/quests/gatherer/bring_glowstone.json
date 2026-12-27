@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_glowstone",
+ "npc_type": "gatherer",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:glowstone_dust",
+   "count": {
+    "min": 16,
+    "max": 32
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 25,
+  "reputation": 6,
+  "bonus_xp": 70
+ },
+ "dialogue": {
+  "description": "Polvo de piedra luminosa, de esos racimos que cuelgan del techo del Nether. Refuerza pociones y alumbra sin riesgo de incendio. Es peligroso, pero confío en ti.",
+  "accept": "Traeré un buen montón.",
+  "decline": "¿Los techos del Nether? No, gracias.",
+  "in_progress": "Cuidado con esos salientes: un mal paso y acabas en la lava. Pero aún necesito el polvo.",
+  "complete": "¡Brilla como luz de sol atrapada! Lo quiere todo el mundo. Te has ganado la recompensa entera."
+ }
+}

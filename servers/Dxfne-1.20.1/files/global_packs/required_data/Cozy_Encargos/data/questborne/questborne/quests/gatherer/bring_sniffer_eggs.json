@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_sniffer_eggs",
+ "npc_type": "gatherer",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:sniffer_egg",
+   "count": {
+    "min": 1,
+    "max": 2
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 60,
+  "reputation": 14,
+  "bonus_xp": 280
+ },
+ "dialogue": {
+  "description": "Los huevos de sniffer son reliquias de una criatura antigua, enterradas en la arena sospechosa de ruinas de océanos cálidos. Cepilla con cuidado y quizá aparezca uno.",
+  "accept": "Haré algo de arqueología submarina.",
+  "decline": "Los huevos antiguos suenan frágiles.",
+  "in_progress": "Ruinas de océano cálido, arena sospechosa. Usa cepillo, no pico. Han aguantado milenios: trátalos con cariño.",
+  "complete": "¡Un huevo de sniffer! Millones de años y sigue vivo. Cuando nazca tendremos un lazo con el mundo antiguo. ¡Un gran descubrimiento!"
+ }
+}

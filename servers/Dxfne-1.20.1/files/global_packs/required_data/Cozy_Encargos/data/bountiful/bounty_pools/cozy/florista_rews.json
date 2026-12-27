@@ -1,0 +1,109 @@
+{
+ "content": {
+  "cozy_florista_rews_supplementaries_flower_box": {
+   "type": "item",
+   "content": "supplementaries:flower_box",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 400
+  },
+  "cozy_florista_rews_supplementaries_planter": {
+   "type": "item",
+   "content": "supplementaries:planter",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 450
+  },
+  "cozy_florista_rews_supplementaries_jar": {
+   "type": "item",
+   "content": "supplementaries:jar",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 400
+  },
+  "cozy_florista_rews_minecraft_flower_pot": {
+   "type": "item",
+   "content": "minecraft:flower_pot",
+   "amount": {
+    "min": 2,
+    "max": 6
+   },
+   "unitWorth": 120
+  },
+  "cozy_florista_rews_minecraft_bone_meal": {
+   "type": "item",
+   "content": "minecraft:bone_meal",
+   "amount": {
+    "min": 8,
+    "max": 24
+   },
+   "unitWorth": 45
+  },
+  "cozy_florista_rews_buzzier_bees_honey_lamp": {
+   "type": "item",
+   "content": "buzzier_bees:honey_lamp",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 600,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_florista_rews_environmental_blue_wisteria_sapling": {
+   "type": "item",
+   "content": "environmental:blue_wisteria_sapling",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 700,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_florista_rews_autumnity_red_maple_sapling": {
+   "type": "item",
+   "content": "autumnity:red_maple_sapling",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 600,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_florista_rews_autumnity_yellow_maple_sapling": {
+   "type": "item",
+   "content": "autumnity:yellow_maple_sapling",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 600,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_florista_rews_plushie_buddies_plushie_bee": {
+   "type": "item",
+   "content": "plushie_buddies:plushie_bee",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2200,
+   "rarity": "RARE"
+  },
+  "cozy_florista_rews_buzzier_bees_four_leaf_clover": {
+   "type": "item",
+   "content": "buzzier_bees:four_leaf_clover",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2500,
+   "rarity": "RARE"
+  }
+ }
+}

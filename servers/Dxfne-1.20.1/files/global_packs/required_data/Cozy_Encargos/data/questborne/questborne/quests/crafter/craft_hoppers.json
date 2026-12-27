@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_hoppers",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:hopper",
+   "count": {
+    "min": 4,
+    "max": 8
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 42,
+  "reputation": 10,
+  "bonus_xp": 150
+ },
+ "dialogue": {
+  "description": "El almacén necesita tolvas: embudos de hierro que pasen los objetos de un contenedor a otro sin atascos.",
+  "accept": "Tolvas para el almacén. Todo fluirá.",
+  "decline": "Dar forma a tanto hierro es más de lo que quiero hacer hoy.",
+  "in_progress": "Estrecha el embudo poco a poco. Muy inclinado se atasca, muy plano no cae nada.",
+  "complete": "Los objetos pasan como el agua de un río. El almacén funcionará sin fallos."
+ }
+}

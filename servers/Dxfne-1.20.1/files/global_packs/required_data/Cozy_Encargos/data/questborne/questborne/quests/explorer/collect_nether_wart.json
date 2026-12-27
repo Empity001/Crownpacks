@@ -1,0 +1,31 @@
+{
+ "id": "questborne:explorer/collect_nether_wart",
+ "npc_type": "explorer",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:nether_wart",
+   "count": {
+    "min": 16,
+    "max": 24
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 36,
+  "reputation": 8,
+  "bonus_xp": 110
+ },
+ "dialogue": {
+  "description": "La verruga infernal crece sobre arena de almas en los rincones de las fortalezas. Es la base de casi todas las pociones.",
+  "accept": "¡Verruga infernal! Iré al Nether a por provisiones.",
+  "decline": "Saquear fortalezas no está en mi agenda de hoy.",
+  "in_progress": "Busca las escaleras de las fortalezas: crece sobre arena de almas al pie de los escalones.",
+  "complete": "¡Buena cosecha! Con esto haremos pociones de resistencia al fuego, velocidad y más."
+ }
+}

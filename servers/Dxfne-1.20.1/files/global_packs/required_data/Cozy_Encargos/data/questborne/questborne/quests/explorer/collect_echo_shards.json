@@ -1,0 +1,31 @@
+{
+ "id": "questborne:explorer/collect_echo_shards",
+ "npc_type": "explorer",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:echo_shard",
+   "count": {
+    "min": 4,
+    "max": 8
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 72,
+  "reputation": 16,
+  "bonus_xp": 360
+ },
+ "dialogue": {
+  "description": "Los fragmentos de eco resuenan con la oscuridad profunda. Solo están en los cofres de las ciudades antiguas y sirven para hacer una brújula de recuperación.",
+  "accept": "¡Fragmentos de eco! Me enfrentaré al sculk y al dominio del Warden.",
+  "decline": "La oscuridad profunda y el Warden son demasiado para hoy.",
+  "in_progress": "Las ciudades antiguas son tumbas silenciosas. Muévete con cuidado, evita los sensores y, hagas lo que hagas, no despiertes al Warden.",
+  "complete": "¡Fragmentos de eco! Con una brújula de recuperación no volverás a perder tus cosas."
+ }
+}

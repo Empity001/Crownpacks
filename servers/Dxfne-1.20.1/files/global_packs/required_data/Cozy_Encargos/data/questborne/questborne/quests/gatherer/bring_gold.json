@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_gold",
+ "npc_type": "gatherer",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:gold_ingot",
+   "count": {
+    "min": 8,
+    "max": 16
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 22,
+  "reputation": 5,
+  "bonus_xp": 65
+ },
+ "dialogue": {
+  "description": "El oro no solo es bonito: los piglins comercian con él y los raíles propulsores lo necesitan. Mis cofres están vacíos. Toca llenarlos.",
+  "accept": "¡Fiebre del oro!",
+  "decline": "El oro está demasiado hondo para mí.",
+  "in_progress": "¿Aún sin oro? Mira en las tierras baldías si prefieres la superficie, o cava hondo.",
+  "complete": "El brillo del oro nunca cansa. Buen trabajo. Aquí tienes tu parte."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_amethyst",
+ "npc_type": "gatherer",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:amethyst_shard",
+   "count": {
+    "min": 16,
+    "max": 24
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 25,
+  "reputation": 6,
+  "bonus_xp": 75
+ },
+ "dialogue": {
+  "description": "Hay geodas escondidas bajo tierra. Ábrelas y verás cristales morados: fragmentos de amatista. Bonitos, útiles y valiosos. Tráeme algunos.",
+  "accept": "Me encanta abrir geodas.",
+  "decline": "Que otro se encargue de los cristales.",
+  "in_progress": "Escucha el tintineo bajo tierra: así se encuentran las geodas. Aún necesito esa amatista.",
+  "complete": "¡Escucha cómo tintinean! Como campanitas moradas. Sirven para mil cosas. Buen hallazgo."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "questborne:explorer/find_stronghold",
+ "npc_type": "explorer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": false,
+ "cooldown": "0h",
+ "objectives": [
+  {
+   "type": "visit_structure",
+   "structure": "minecraft:stronghold",
+   "count": 1
+  }
+ ],
+ "rewards": {
+  "quest_points": 50,
+  "reputation": 12,
+  "bonus_xp": 200,
+  "items": [
+   {
+    "item": "minecraft:ender_eye",
+    "count": 4
+   }
+  ]
+ },
+ "dialogue": {
+  "description": "Los registros antiguos hablan de una fortaleza enterrada, obra de una civilización olvidada. Los ojos de ender te guiarán hasta la entrada.",
+  "accept": "Seguiré los ojos adonde me lleven.",
+  "decline": "Las fortalezas subterráneas pueden esperar.",
+  "in_progress": "Lanza un ojo de ender al cielo e irá hacia la fortaleza. Síguelo, cava y busca la entrada.",
+  "complete": "¡La encontraste! La fortaleza, puerta al mismísimo End. Has descubierto uno de los grandes secretos del mundo."
+ }
+}

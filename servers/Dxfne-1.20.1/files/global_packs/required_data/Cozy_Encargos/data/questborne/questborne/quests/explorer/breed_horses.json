@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/breed_horses",
+ "npc_type": "explorer",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "breed",
+   "entity": "minecraft:horse",
+   "count": {
+    "min": 2,
+    "max": 4
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 28,
+  "reputation": 7,
+  "bonus_xp": 80
+ },
+ "dialogue": {
+  "description": "Un buen caballo es lo mejor que puede tener quien explora: recorre en un momento lo que a pie lleva horas. Ayuda a criar buenos corceles.",
+  "accept": "¡Criar caballos suena perfecto! Sé que les gustan las manzanas y zanahorias doradas.",
+  "decline": "Criar caballos pide recursos que no tengo. En otro momento.",
+  "in_progress": "Necesitan manzanas o zanahorias doradas. ¡Una buena inversión para animales tan nobles!",
+  "complete": "¡Qué buenos potros! Con caballos así, ningún rincón del mundo queda lejos."
+ }
+}

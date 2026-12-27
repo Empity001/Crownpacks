@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/cake_commission",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:cake",
+   "count": {
+    "min": 3,
+    "max": 6
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 25,
+  "reputation": 6,
+  "bonus_xp": 75
+ },
+ "dialogue": {
+  "description": "¡Temporada de bodas! Todas las parejas quieren tarta y las pastelerías no dan abasto. Leche, azúcar, trigo y huevos: complicado, pero la ganancia es dulce.",
+  "accept": "Haré las tartas de boda.",
+  "decline": "No hago bodas.",
+  "in_progress": "Sin tartas, las parejas felices se convierten en parejas enfadadas. ¡Date prisa!",
+  "complete": "¡Por pisos y preciosas! Habrá lágrimas de alegría, y también al ver mis precios. ¡Todos contentos!"
+ }
+}

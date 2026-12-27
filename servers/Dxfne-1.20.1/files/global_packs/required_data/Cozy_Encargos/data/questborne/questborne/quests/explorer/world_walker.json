@@ -1,0 +1,27 @@
+{
+ "id": "questborne:explorer/world_walker",
+ "npc_type": "explorer",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "travel_distance",
+   "target": "minecraft:air",
+   "count": 25000
+  }
+ ],
+ "rewards": {
+  "quest_points": 100,
+  "reputation": 20,
+  "bonus_xp": 500
+ },
+ "dialogue": {
+  "description": "Veinticinco mil bloques. Un viaje que casi todos creen imposible: caminarás hasta que el paisaje te parezca de otro mundo.",
+  "accept": "¡Veinticinco mil bloques! Este viaje será mi legado. ¡Nada me detendrá!",
+  "decline": "Hasta yo tengo límites. Necesito pensarlo.",
+  "in_progress": "Parece que llevas una eternidad fuera. Has llegado demasiado lejos para dar la vuelta. Así nacen las leyendas.",
+  "complete": "¡VEINTICINCO MIL BLOQUES! ¡Has recorrido el mundo entero! Se cantarán canciones sobre este viaje. ¡Eres una LEYENDA!"
+ }
+}

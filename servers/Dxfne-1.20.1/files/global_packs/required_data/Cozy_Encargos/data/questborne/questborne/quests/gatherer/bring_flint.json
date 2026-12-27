@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_flint",
+ "npc_type": "gatherer",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:flint",
+   "count": {
+    "min": 12,
+    "max": 20
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 6,
+  "reputation": 2,
+  "bonus_xp": 35
+ },
+ "dialogue": {
+  "description": "Las flechas necesitan punta y los mecheros chispa: las dos cosas salen del pedernal, y me he quedado sin él. Cava en la grava y tráeme los trozos afilados.",
+  "accept": "Rebuscaré en la grava.",
+  "decline": "Suena aburrido.",
+  "in_progress": "¡Sigue cavando grava! El pedernal es terco, pero está ahí.",
+  "complete": "Buen filo y buen peso. Nada lujoso, pero nada te protege como una flecha bien hecha."
+ }
+}

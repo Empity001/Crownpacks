@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/evoker_executioner",
+ "npc_type": "hunter",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:evoker",
+   "count": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 45,
+  "reputation": 10,
+  "bonus_xp": 160
+ },
+ "dialogue": {
+  "description": "Los invocadores son los magos de los illagers: colmillos que salen del suelo, vex que aparecen de la nada. Magia oscura. Ponles fin.",
+  "accept": "A los magos hay que derrotarlos rápido. Sé qué hacer.",
+  "decline": "¿Colmillos fantasma saliendo del suelo? Estoy bien, gracias.",
+  "in_progress": "Aún siento la magia oscura. Los invocadores siguen ahí.",
+  "complete": "Sus tótems son tuyos. La magia oscura se apaga con ellos."
+ }
+}

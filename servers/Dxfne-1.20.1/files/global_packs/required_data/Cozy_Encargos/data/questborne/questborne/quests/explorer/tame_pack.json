@@ -1,0 +1,38 @@
+{
+ "id": "questborne:explorer/tame_pack",
+ "npc_type": "explorer",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "tame",
+   "entity": "minecraft:wolf",
+   "count": {
+    "min": 3,
+    "max": 5
+   }
+  },
+  {
+   "type": "tame",
+   "entity": "minecraft:cat",
+   "count": {
+    "min": 2,
+    "max": 3
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 58,
+  "reputation": 14,
+  "bonus_xp": 250
+ },
+ "dialogue": {
+  "description": "Quien explora a lo grande viaja en buena compañía. Doma una manada de lobos y un par de gatos. ¡Forma tu equipo!",
+  "accept": "¡Lobos y gatos! Reuniré huesos y pescado para el mejor grupo de viaje.",
+  "decline": "Domar a tantos animales es mucho compromiso. Por ahora paso.",
+  "in_progress": "Lobos en los bosques, gatos en las aldeas. Huesos para unos y bacalao crudo para otros. ¡Tu equipo va tomando forma!",
+  "complete": "¡Una manada y unos gatos fieles a tu lado! Ningún creeper se acercará a tu campamento."
+ }
+}

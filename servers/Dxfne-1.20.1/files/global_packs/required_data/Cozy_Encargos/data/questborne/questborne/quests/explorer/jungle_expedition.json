@@ -1,0 +1,31 @@
+{
+ "id": "questborne:explorer/jungle_expedition",
+ "npc_type": "explorer",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:cocoa_beans",
+   "count": {
+    "min": 12,
+    "max": 20
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 20,
+  "reputation": 5,
+  "bonus_xp": 62
+ },
+ "dialogue": {
+  "description": "La jungla es un laberinto de lianas y árboles gigantes, pero esconde vainas de cacao. Trae granos: ¡con ellos se hacen las mejores galletas de viaje!",
+  "accept": "¿Galletas para el camino? ¡No digas más! Encontraré ese cacao.",
+  "decline": "La jungla es muy espesa y confusa. Esta la dejo pasar.",
+  "in_progress": "Mira en los troncos de los árboles de jungla: las vainas crecen en la corteza y las marrones están maduras.",
+  "complete": "¡Granos de cacao! Esta noche horneamos galletas y mañana viajamos con la barriga llena."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "questborne:merchant/brewing_ingredient_bundle",
+ "npc_type": "merchant",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:nether_wart",
+   "count": {
+    "min": 16,
+    "max": 32
+   },
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:blaze_rod",
+   "count": {
+    "min": 4,
+    "max": 8
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 48,
+  "reputation": 11,
+  "bonus_xp": 180
+ },
+ "dialogue": {
+  "description": "Estoy montando lotes para alquimistas novatos: verruga infernal y varas de blaze. El Nether es peligroso, pero las ganancias también lo son. De altas, digo.",
+  "accept": "Reuniré los ingredientes del Nether.",
+  "decline": "El Nether no compensa ninguna ganancia.",
+  "in_progress": "En las fortalezas hay las dos cosas. Dos pájaros de un tiro aterrador. ¡Sigue!",
+  "complete": "¡Un lote completo! Me los quitarán de las manos. Qué bien te apañas en el Nether."
+ }
+}

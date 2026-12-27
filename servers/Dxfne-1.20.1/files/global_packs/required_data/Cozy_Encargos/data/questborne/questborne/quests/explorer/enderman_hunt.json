@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/enderman_hunt",
+ "npc_type": "explorer",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:enderman",
+   "count": {
+    "min": 10,
+    "max": 16
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 55,
+  "reputation": 13,
+  "bonus_xp": 240
+ },
+ "dialogue": {
+  "description": "Los endermans viajan entre mundos a voluntad. Cázalos por sus perlas, la llave para llegar al End.",
+  "accept": "Son rivales difíciles, pero sus perlas no tienen precio. ¡Empieza la caza!",
+  "decline": "Los endermans me dan escalofríos. Hoy no.",
+  "in_progress": "Salen de noche, y en el End hay muchísimos. Ponte una calabaza para no provocarlos.",
+  "complete": "¡Buena caza! Sus perlas abren la puerta entre dimensiones. Has demostrado tu valor."
+ }
+}

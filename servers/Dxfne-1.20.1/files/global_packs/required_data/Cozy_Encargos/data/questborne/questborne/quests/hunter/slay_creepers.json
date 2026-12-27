@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/slay_creepers",
+ "npc_type": "hunter",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:creeper",
+   "count": {
+    "min": 5,
+    "max": 10
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 12,
+  "reputation": 3,
+  "bonus_xp": 35
+ },
+ "dialogue": {
+  "description": "Esos diablos verdes llevan toda la semana volando mis trampas. Alguien tiene que reducir su número.",
+  "accept": "Yo me encargo de los creepers. No lo verán venir.",
+  "decline": "Prefiero seguir de una pieza, gracias.",
+  "in_progress": "Aún oigo explosiones. No has terminado.",
+  "complete": "Ah, por fin silencio. Mis oídos te lo agradecen."
+ }
+}

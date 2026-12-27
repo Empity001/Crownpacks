@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/leather_stockpile",
+ "npc_type": "merchant",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:leather",
+   "count": {
+    "min": 20,
+    "max": 32
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 14,
+  "reputation": 4,
+  "bonus_xp": 40
+ },
+ "dialogue": {
+  "description": "El cuero es la base de toda ruta comercial: armaduras, libros, monturas. Me queda poquísimo y tres pueblos esperan.",
+  "accept": "Conseguiré cuero para tu almacén.",
+  "decline": "Eso suena a problema tuyo, no mío.",
+  "in_progress": "Mis estantes están vacíos. ¡Date prisa!",
+  "complete": "¡ESO sí que es una buena carga! Ya oigo tintinear las monedas. Bien merecido."
+ }
+}

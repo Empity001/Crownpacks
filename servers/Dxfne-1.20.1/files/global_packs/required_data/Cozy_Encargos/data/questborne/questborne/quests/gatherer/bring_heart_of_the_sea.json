@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_heart_of_the_sea",
+ "npc_type": "gatherer",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:heart_of_the_sea",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 70,
+  "reputation": 15,
+  "bonus_xp": 320
+ },
+ "dialogue": {
+  "description": "El corazón del mar, un orbe azul que solo aparece en tesoros enterrados, marcados en mapas de naufragios. Es el núcleo de un canalizador.",
+  "accept": "Seguiré los mapas del tesoro.",
+  "decline": "Buscar tesoros lleva demasiado tiempo.",
+  "in_progress": "Los mapas están en los naufragios y la X marca el lugar. Cava donde dice: siempre está ahí, esperando.",
+  "complete": "¡El corazón del mar! Siente cómo late, como las mareas. Llevaba siglos en la arena. Con conchas de nautilo será un canalizador increíble."
+ }
+}

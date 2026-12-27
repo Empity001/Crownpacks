@@ -1,0 +1,54 @@
+{
+ "id": "questborne:explorer/breed_massive_herd",
+ "npc_type": "explorer",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "breed",
+   "entity": "minecraft:cow",
+   "count": {
+    "min": 10,
+    "max": 15
+   }
+  },
+  {
+   "type": "breed",
+   "entity": "minecraft:sheep",
+   "count": {
+    "min": 10,
+    "max": 15
+   }
+  },
+  {
+   "type": "breed",
+   "entity": "minecraft:pig",
+   "count": {
+    "min": 10,
+    "max": 15
+   }
+  },
+  {
+   "type": "breed",
+   "entity": "minecraft:chicken",
+   "count": {
+    "min": 10,
+    "max": 15
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 120,
+  "reputation": 22,
+  "bonus_xp": 600
+ },
+ "dialogue": {
+  "description": "Una leyenda deja prosperidad a su paso. Cría enormes rebaños de todos los animales comunes, decenas de cada especie. ¡Convierte esta tierra en un paraíso!",
+  "accept": "¡Rebaños enormes de todas las especies! Serán los campos más prósperos del mundo.",
+  "decline": "Criar a tantos animales pediría una barbaridad de recursos. Aún no.",
+  "in_progress": "¡Los campos ya deberían rebosar! Vacas, ovejas, cerdos y gallinas, todos felices a tu cuidado. ¡Sigue hasta que no quepan más!",
+  "complete": "¡La tierra tiembla con tus rebaños! Has traído vida a este lugar a una escala increíble. ¡ESTO es propio de una leyenda!"
+ }
+}

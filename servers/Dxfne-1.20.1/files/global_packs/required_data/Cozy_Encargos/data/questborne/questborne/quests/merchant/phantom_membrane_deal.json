@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/phantom_membrane_deal",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:phantom_membrane",
+   "count": {
+    "min": 4,
+    "max": 8
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 38,
+  "reputation": 9,
+  "bonus_xp": 135
+ },
+ "dialogue": {
+  "description": "Las membranas de fantasma sirven para pociones de caída lenta y para reparar élitros. No duermas y vendrán a ti. Luego solo hay que... sobrevivir.",
+  "accept": "Cazaré fantasmas por sus membranas.",
+  "decline": "Prefiero dormir, gracias.",
+  "in_progress": "El cielo se llena de fantasmas para quien no duerme. ¡Valor y buena puntería!",
+  "complete": "Translúcidas y extrañamente bonitas. Se pagarán muy bien. Esta noche descansa, te lo has ganado."
+ }
+}

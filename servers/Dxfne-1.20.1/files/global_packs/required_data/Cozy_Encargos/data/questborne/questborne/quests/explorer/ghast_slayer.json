@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/ghast_slayer",
+ "npc_type": "explorer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:ghast",
+   "count": {
+    "min": 4,
+    "max": 6
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 42,
+  "reputation": 10,
+  "bonus_xp": 145
+ },
+ "dialogue": {
+  "description": "Los ghasts flotan por el Nether como medusas gigantes que lloran y lanzan bolas de fuego. Despeja el cielo para que se pueda viajar tranquilo.",
+  "accept": "Esas bolas de fuego me han arruinado demasiados viajes. ¡A despejar el cielo!",
+  "decline": "Los ghasts son más de lo que quiero afrontar hoy.",
+  "in_progress": "Una buena flecha o devolverles la bola de fuego los derriba. Mira al cielo y escucha sus lamentos.",
+  "complete": "¡El cielo del Nether está más tranquilo! Las lágrimas de ghast valen mucho, y su silencio aún más."
+ }
+}

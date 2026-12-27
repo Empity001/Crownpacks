@@ -1,0 +1,54 @@
+{
+ "id": "questborne:hunter/illager_warlord",
+ "npc_type": "hunter",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:pillager",
+   "count": {
+    "min": 15,
+    "max": 20
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:vindicator",
+   "count": {
+    "min": 8,
+    "max": 12
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:evoker",
+   "count": {
+    "min": 3,
+    "max": 5
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:ravager",
+   "count": {
+    "min": 2,
+    "max": 3
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 70,
+  "reputation": 16,
+  "bonus_xp": 350
+ },
+ "dialogue": {
+  "description": "Se reúne un ejército de illagers: saqueadores, vindicadores, invocadores y devastadores. Detenlos antes de que lleguen a las aldeas.",
+  "accept": "¿Un ejército entero? Será mi mayor batalla.",
+  "decline": "Eso es un ejército, no una cacería. Necesito ayuda.",
+  "in_progress": "Sus tambores siguen sonando. Aún avanzan.",
+  "complete": "Todo un ejército vencido por una sola persona. Las aldeas están a salvo. Qué grandeza."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_iron",
+ "npc_type": "gatherer",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:raw_iron",
+   "count": {
+    "min": 12,
+    "max": 24
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 30,
+  "reputation": 5,
+  "bonus_xp": 50
+ },
+ "dialogue": {
+  "description": "Me queda poco hierro y mis huesos ya no son lo que eran. Tráeme 32 de hierro en bruto y te pagaré bien.",
+  "accept": "Voy a las minas.",
+  "decline": "Ahora no.",
+  "in_progress": "¿Ha habido suerte? Necesito ese hierro pronto.",
+  "complete": "Buen mineral. Tienes ojo para la mina. Aquí tienes tu paga."
+ }
+}

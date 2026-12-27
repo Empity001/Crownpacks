@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_netherite_scrap",
+ "npc_type": "gatherer",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:netherite_scrap",
+   "count": {
+    "min": 2,
+    "max": 4
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 65,
+  "reputation": 15,
+  "bonus_xp": 300
+ },
+ "dialogue": {
+  "description": "Trozos de netherita, fundidos de los escombros ancestrales, lo más raro del Nether. Se esconden muy abajo, entre lava e infiedra.",
+  "accept": "Traeré material del bueno.",
+  "decline": "El Nether profundo es una condena.",
+  "in_progress": "No salen en ningún mapa: se cava a ciegas y con fe. Pero valen más que el oro. Sigue buscando.",
+  "complete": "¡Trozos de netherita! Fíjate cómo pesan. Con esto se hacen armaduras que resisten hasta el fuego. Magnífico."
+ }
+}

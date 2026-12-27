@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_end_crystal",
+ "npc_type": "crafter",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:end_crystal",
+   "count": {
+    "min": 1,
+    "max": 2
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 25,
+  "reputation": 16,
+  "bonus_xp": 350
+ },
+ "dialogue": {
+  "description": "El consejo arcano pide cristales del End: ojo de ender, lágrima de ghast y cristal, unidos en un recipiente de energía pura. Con cuidado, que son inestables.",
+  "accept": "Cristales del End. Potentes y hermosos. Los haré con todo el cuidado.",
+  "decline": "Son demasiado peligrosos sin la preparación adecuada.",
+  "in_progress": "La lágrima debe flotar libre dentro del cristal. Si toca los lados, se vuelve inestable.",
+  "complete": "Flota y gira por sí solo, irradiando energía curativa. El consejo quedará asombrado."
+ }
+}

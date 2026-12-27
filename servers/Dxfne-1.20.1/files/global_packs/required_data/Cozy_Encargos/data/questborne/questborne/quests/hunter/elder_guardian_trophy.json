@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/elder_guardian_trophy",
+ "npc_type": "hunter",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:elder_guardian",
+   "count": {
+    "min": 1,
+    "max": 3
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 50,
+  "reputation": 12,
+  "bonus_xp": 200
+ },
+ "dialogue": {
+  "description": "Guardianes ancianos, señores de los monumentos oceánicos. Su maldición de fatiga ha hecho huir a grupos enteros.",
+  "accept": "Un trofeo así quedaría genial en mi pared.",
+  "decline": "¿Jefes submarinos que te maldicen? Quizá el año que viene.",
+  "in_progress": "Tienes mala cara. La fatiga es dura, pero sigue. El anciano espera.",
+  "complete": "¡Un guardián anciano vencido! El océano entero tiembla. Una cacería para la historia."
+ }
+}

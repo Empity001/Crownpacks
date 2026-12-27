@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/drowned_depths",
+ "npc_type": "hunter",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:drowned",
+   "count": {
+    "min": 12,
+    "max": 20
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 17,
+  "reputation": 5,
+  "bonus_xp": 50
+ },
+ "dialogue": {
+  "description": "Hay unas ruinas hundidas llenas de ahogados. Algunos llevan tridente, ten cuidado. Limpia las profundidades.",
+  "accept": "¿Combate bajo el agua? Reto aceptado.",
+  "decline": "Apenas sé nadar, como para pelear ahí abajo.",
+  "in_progress": "Las ruinas siguen infestadas. Baja más.",
+  "complete": "Vienes calada hasta los huesos, pero con la victoria. Las profundidades están limpias."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_honey",
+ "npc_type": "gatherer",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:honey_bottle",
+   "count": {
+    "min": 4,
+    "max": 8
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 20,
+  "reputation": 5,
+  "bonus_xp": 60
+ },
+ "dialogue": {
+  "description": "Miel dulce y dorada, la comida perfecta. Cura el veneno, sabe de maravilla y se vende bien. Busca nidos, calma a las abejas con una fogata debajo y embotéllala.",
+  "accept": "Sé tratar con abejas.",
+  "decline": "Me da alergia. Creo.",
+  "in_progress": "Recuerda: primero la fogata debajo y LUEGO la miel. Salvo que te gusten los picotazos. ¿Y mi miel?",
+  "complete": "Espesa, dorada y dulce como una mañana de verano. ¡Y ni un picotazo! Esta noche la disfrutaremos."
+ }
+}

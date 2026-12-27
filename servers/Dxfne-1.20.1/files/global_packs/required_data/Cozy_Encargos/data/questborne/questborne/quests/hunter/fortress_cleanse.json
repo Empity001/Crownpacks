@@ -1,0 +1,38 @@
+{
+ "id": "questborne:hunter/fortress_cleanse",
+ "npc_type": "hunter",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:wither_skeleton",
+   "count": {
+    "min": 6,
+    "max": 10
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:blaze",
+   "count": {
+    "min": 6,
+    "max": 10
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 48,
+  "reputation": 11,
+  "bonus_xp": 180
+ },
+ "dialogue": {
+  "description": "Hay que limpiar toda una zona de una fortaleza del Nether. Esqueletos del Wither y blazes. Que no quede nada en esos pasillos.",
+  "accept": "¿Toda la zona? Limpiaré cada pasillo.",
+  "decline": "Suena a misión suicida envuelta en fuego.",
+  "in_progress": "La fortaleza aún brilla con el fuego de los blazes. Continúa.",
+  "complete": "Un ala entera despejada. La fortaleza tiembla sin sus defensores. Legendario."
+ }
+}

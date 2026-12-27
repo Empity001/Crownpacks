@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_target",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:target",
+   "count": {
+    "min": 4,
+    "max": 8
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 35,
+  "reputation": 8,
+  "bonus_xp": 100
+ },
+ "dialogue": {
+  "description": "El campo de tiro se renueva. Necesito dianas de heno y redstone que den señal al recibir la flecha, para medir la puntería.",
+  "accept": "Dianas que avisan al acertar. A los arqueros les encantarán.",
+  "decline": "El campo de tiro puede esperar.",
+  "in_progress": "Reparte la redstone por todo el heno. Debe activarse dé donde dé la flecha.",
+  "complete": "Cada impacto se registra bien. Es el mejor campo de entrenamiento de la zona."
+ }
+}

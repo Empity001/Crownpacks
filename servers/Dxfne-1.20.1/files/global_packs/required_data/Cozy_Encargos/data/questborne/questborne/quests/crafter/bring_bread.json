@@ -1,0 +1,28 @@
+{
+ "id": "questborne:crafter/bring_bread",
+ "npc_type": "crafter",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:bread",
+   "count": 32,
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 12,
+  "reputation": 4,
+  "bonus_xp": 40
+ },
+ "dialogue": {
+  "description": "En el campamento el pan vuela como si no hubiera un mañana. Tráeme 32 panes y tendré a todos alimentados una semana.",
+  "accept": "Me pongo a hornear.",
+  "decline": "Lo mío no es el pan.",
+  "in_progress": "Hueles a horno. ¿Ya tienes mi pan?",
+  "complete": "¡32 panes recién hechos! Esta noche cenaremos bien. Te lo has ganado."
+ }
+}

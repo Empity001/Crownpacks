@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_tnt",
+ "npc_type": "crafter",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:tnt",
+   "count": {
+    "min": 8,
+    "max": 16
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 48,
+  "reputation": 12,
+  "bonus_xp": 190
+ },
+ "dialogue": {
+  "description": "La compañía minera necesita cargas de demolición: pólvora en arena, estables para el transporte y potentes para abrir roca. Con cuidado.",
+  "accept": "Dinamita para los mineros. Bien compacta y estable.",
+  "decline": "Trabajar con explosivos pide nervios de acero. Hoy no.",
+  "in_progress": "Reparte la pólvora por igual entre la arena. Si se acumula, explota de forma imprevisible.",
+  "complete": "Estable, potente y con buena mecha. Abrirán túneles en tiempo récord."
+ }
+}

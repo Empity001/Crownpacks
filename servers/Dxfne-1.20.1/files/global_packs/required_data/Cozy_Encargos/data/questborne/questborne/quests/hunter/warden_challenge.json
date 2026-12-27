@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/warden_challenge",
+ "npc_type": "hunter",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "14d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:warden",
+   "count": {
+    "min": 1,
+    "max": 1
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 80,
+  "reputation": 18,
+  "bonus_xp": 400
+ },
+ "dialogue": {
+  "description": "El Warden: antiguo, ciego y capaz de acabar contigo en dos golpes. No te mentiré: quizá sea lo más difícil que hagas nunca.",
+  "accept": "Un Warden y yo. A ver quién gana.",
+  "decline": "He oído las historias. Todavía no.",
+  "in_progress": "¿Sigues ahí? Bien. La oscuridad profunda es paciente.",
+  "complete": "Has... has vencido a un Warden. Llevo treinta años cazando y jamás lo intenté. Tienes todo mi respeto."
+ }
+}

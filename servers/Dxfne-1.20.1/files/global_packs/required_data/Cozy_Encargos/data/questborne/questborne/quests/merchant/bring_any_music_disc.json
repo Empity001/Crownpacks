@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/bring_any_music_disc",
+ "npc_type": "merchant",
+ "rarity": "rare",
+ "reputation_required": 300,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain_tag",
+   "tag": "minecraft:music_discs",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 40,
+  "reputation": 12,
+  "bonus_xp": 120
+ },
+ "dialogue": {
+  "description": "Tengo un coleccionista que paga muy bien los discos de música. Vale cualquiera. Encuentra uno y tráemelo.",
+  "accept": "Conozco un truco con un creeper y un esqueleto.",
+  "decline": "Muy difícil de encontrar.",
+  "in_progress": "¿Algún disco ya? Prueba a que un esqueleto dispare a un creeper...",
+  "complete": "¡Un disco auténtico! Mi coleccionista pagará de lujo. Aquí tienes tu generosa parte."
+ }
+}

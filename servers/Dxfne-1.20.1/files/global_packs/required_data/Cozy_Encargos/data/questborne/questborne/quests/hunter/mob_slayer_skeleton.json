@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/mob_slayer_skeleton",
+ "npc_type": "hunter",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:skeleton",
+   "count": {
+    "min": 10,
+    "max": 15
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 15,
+  "reputation": 5,
+  "bonus_xp": 50
+ },
+ "dialogue": {
+  "description": "Unos esqueletos arqueros atacan a los viajeros del camino. Vence a 15 esqueletos y acaba con esto.",
+  "accept": "Dalo por hecho.",
+  "decline": "Tengo otras prioridades.",
+  "in_progress": "Esos esqueletos no se van a disparar solos. Bueno... déjalo. ¡A por ellos!",
+  "complete": "Los caminos son más seguros gracias a ti. Bien merecido."
+ }
+}

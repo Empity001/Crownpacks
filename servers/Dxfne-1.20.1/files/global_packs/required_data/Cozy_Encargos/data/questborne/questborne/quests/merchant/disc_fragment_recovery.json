@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/disc_fragment_recovery",
+ "npc_type": "merchant",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:disc_fragment_5",
+   "count": {
+    "min": 9,
+    "max": 9
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 75,
+  "reputation": 17,
+  "bonus_xp": 350
+ },
+ "dialogue": {
+  "description": "Nueve fragmentos de disco forman el Disco 5, una grabación de las ciudades antiguas que nadie ha oído en siglos. Un museo ofrece todo su fondo por él.",
+  "accept": "Recuperaré los nueve fragmentos.",
+  "decline": "Las ciudades antiguas son una condena.",
+  "in_progress": "Nueve fragmentos repartidos por la oscuridad profunda, y el Warden los vigila. Pero la oferta es extraordinaria.",
+  "complete": "¡Los nueve! Juntos son la grabación más misteriosa que existe. Cambiarán los libros de historia, y nuestros ahorros."
+ }
+}

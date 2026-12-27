@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_cartography_table",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:cartography_table",
+   "count": {
+    "min": 1,
+    "max": 2
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 6,
+  "bonus_xp": 72
+ },
+ "dialogue": {
+  "description": "El gremio de exploradores ha pedido una mesa de cartografía: lisa como el cristal, con pinzas para el papel y reglas en los bordes.",
+  "accept": "Una mesa de cartografía. Carpintería de precisión.",
+  "decline": "Es un trabajo muy especializado. Quizá en otro momento.",
+  "in_progress": "La superficie debe estar bien nivelada. Una mesa torcida hace mapas torcidos.",
+  "complete": "Totalmente nivelada y con los bordes rectos. Aquí se dibujará el mundo entero."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/build_beacon",
+ "npc_type": "crafter",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:beacon",
+   "count": {
+    "min": 1,
+    "max": 1
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 80,
+  "reputation": 18,
+  "bonus_xp": 400
+ },
+ "dialogue": {
+  "description": "El reino ha encargado un faro: una estrella del Nether unida a obsidiana y cristal, capaz de atravesar el cielo con su luz. Solo un auténtico maestro se atrevería.",
+  "accept": "Un faro que ilumine el cielo. Será mi mejor obra.",
+  "decline": "Un faro se hace una vez en la vida. Necesito prepararme más.",
+  "in_progress": "La estrella del Nether debe quedar perfectamente centrada para que su luz irradie por igual en todas direcciones.",
+  "complete": "Por la forja... es magnífico. Una columna de luz que toca las nubes. Has creado algo eterno."
+ }
+}

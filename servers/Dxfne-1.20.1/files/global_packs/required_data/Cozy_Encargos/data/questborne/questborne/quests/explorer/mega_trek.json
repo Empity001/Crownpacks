@@ -1,0 +1,27 @@
+{
+ "id": "questborne:explorer/mega_trek",
+ "npc_type": "explorer",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "travel_distance",
+   "target": "minecraft:air",
+   "count": 20000
+  }
+ ],
+ "rewards": {
+  "quest_points": 75,
+  "reputation": 17,
+  "bonus_xp": 380
+ },
+ "dialogue": {
+  "description": "Veinte mil bloques ponen a prueba cualquier resistencia. Necesitarás caballos, barcas y mucha voluntad.",
+  "accept": "¡Veinte mil bloques! ¡Usaré todos los medios de transporte que existan!",
+  "decline": "Veinte mil bloques es una barbaridad. Necesito más tiempo.",
+  "in_progress": "El mundo parece no tener fin, ¿verdad? Esa es su belleza. ¡Sigue, estás haciendo historia!",
+  "complete": "¡VEINTE MIL! Has caminado, cabalgado y navegado más lejos de lo que llegan los mapas."
+ }
+}

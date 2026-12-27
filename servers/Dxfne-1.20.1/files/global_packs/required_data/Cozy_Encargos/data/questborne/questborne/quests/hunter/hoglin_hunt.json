@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/hoglin_hunt",
+ "npc_type": "hunter",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:hoglin",
+   "count": {
+    "min": 6,
+    "max": 12
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 40,
+  "reputation": 9,
+  "bonus_xp": 120
+ },
+ "dialogue": {
+  "description": "Los hoglins son los jabalíes del Nether, pero del tamaño de un caballo y el doble de enfadados. El bosque carmesí está lleno. Reduce la manada.",
+  "accept": "¿Jabalíes del Nether? Eso sí es un trofeo.",
+  "decline": "¿Cerdos demoníacos gigantes? Me quedo arriba.",
+  "in_progress": "Los oigo gruñir desde aquí. Aún hay demasiados.",
+  "complete": "Traes chuletas para un ejército. El bosque carmesí es más seguro ahora."
+ }
+}

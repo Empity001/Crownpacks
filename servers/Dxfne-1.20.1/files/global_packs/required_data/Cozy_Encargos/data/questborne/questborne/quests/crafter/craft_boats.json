@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_boats",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:oak_boat",
+   "count": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 3,
+  "bonus_xp": 55
+ },
+ "dialogue": {
+  "description": "Los pescadores necesitan barcas nuevas; las viejas se están pudriendo. Hazles algo que no se hunda en mitad del lago.",
+  "accept": "Haré barcas que resistan cualquier ola.",
+  "decline": "Construir barcas es más de lo que puedo asumir ahora.",
+  "in_progress": "Sella bien cada junta. Una barca con fugas es un peligro en aguas abiertas.",
+  "complete": "Firmes y equilibradas. Les vendrán de maravilla. ¡Buen trabajo!"
+ }
+}

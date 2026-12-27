@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/spyglass_procurement",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:spyglass",
+   "count": {
+    "min": 2,
+    "max": 4
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 30,
+  "reputation": 7,
+  "bonus_xp": 90
+ },
+ "dialogue": {
+  "description": "Los capitanes pagan fortunas por buenos catalejos de cobre y amatista. Tengo a tres pujando entre sí y el margen es absurdo.",
+  "accept": "Haré los catalejos.",
+  "decline": "La amatista es demasiado rara para gastarla.",
+  "in_progress": "Los capitanes se impacientan. Un capitán sin catalejo es como un mercader sin monedas: ¡inútil!",
+  "complete": "¡Qué nitidez! Verán las tormentas a leguas. Y yo veré sus monedas desde aquí."
+ }
+}

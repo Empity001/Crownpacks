@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_emeralds",
+ "npc_type": "gatherer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:emerald",
+   "count": {
+    "min": 12,
+    "max": 20
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 45,
+  "reputation": 10,
+  "bonus_xp": 160
+ },
+ "dialogue": {
+  "description": "Las esmeraldas son la moneda de las aldeas, y ahora necesito comprar. Se esconden en las montañas, o puedes conseguirlas comerciando.",
+  "accept": "Te haré rico.",
+  "decline": "Es mucho pedir.",
+  "in_progress": "Cada esmeralda nos abre otra puerta. Las aldeas se mueven con gemas verdes. ¡Sigue!",
+  "complete": "¡Una fortuna en verde! Con esto compraré provisiones para toda la temporada. Eres nuestra mejor alianza."
+ }
+}

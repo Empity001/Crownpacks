@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/breed_sheep",
+ "npc_type": "explorer",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "breed",
+   "entity": "minecraft:sheep",
+   "count": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 12,
+  "reputation": 3,
+  "bonus_xp": 35
+ },
+ "dialogue": {
+  "description": "A los pastores de la zona les vendría bien ayuda con sus rebaños. Busca ovejas y ayúdalas a multiplicarse. ¡La lana no crece en los árboles!",
+  "accept": "Cojo trigo y busco un rebaño. ¡A criar ovejas!",
+  "decline": "Hoy no tengo ganas de pastorear.",
+  "in_progress": "¿Cómo van esas amigas lanudas? Recuerda que un poco de trigo hace maravillas.",
+  "complete": "¡Excelente! Esos corderitos mantendrán caliente a la aldea en invierno. ¡Se te da de maravilla!"
+ }
+}

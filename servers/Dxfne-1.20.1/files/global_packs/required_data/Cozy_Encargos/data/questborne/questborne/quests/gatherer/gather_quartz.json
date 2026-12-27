@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/gather_quartz",
+ "npc_type": "gatherer",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:quartz",
+   "count": {
+    "min": 24,
+    "max": 48
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 28,
+  "reputation": 7,
+  "bonus_xp": 80
+ },
+ "dialogue": {
+  "description": "Cuarzo del Nether, blanco como el hueso y liso como el cristal. Precioso para construir y útil para la redstone. Eso sí, hay que cruzar el portal.",
+  "accept": "El Nether no me da miedo.",
+  "decline": "No pienso pisar ese infierno.",
+  "in_progress": "¿Has vuelto del Nether o sigues esquivando bolas de fuego? Necesito ese cuarzo.",
+  "complete": "¡Cuarzo impecable y aún caliente! Ni una grieta. Te mueves bien en ese infierno. Mi respeto."
+ }
+}

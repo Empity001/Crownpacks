@@ -1,0 +1,31 @@
+{
+ "id": "questborne:crafter/craft_glass",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:glass",
+   "count": {
+    "min": 16,
+    "max": 32
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 7,
+  "reputation": 3,
+  "bonus_xp": 50
+ },
+ "dialogue": {
+  "description": "Estoy haciendo vitrinas para las mejores obras del gremio. Necesito cristal limpio, sin burbujas ni impurezas.",
+  "accept": "Cristal transparente, en camino.",
+  "decline": "El cristal pide una paciencia que hoy no tengo.",
+  "in_progress": "Mira cada pieza a contraluz. Si está turbia, funde otra tanda.",
+  "complete": "Claridad impecable. Nuestras obras lucirán de maravilla."
+ }
+}

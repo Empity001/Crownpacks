@@ -1,0 +1,103 @@
+{
+ "content": {
+  "cozy_hogar_objs_minecraft_white_wool": {
+   "type": "item",
+   "content": "minecraft:white_wool",
+   "amount": {
+    "min": 4,
+    "max": 16
+   },
+   "unitWorth": 90
+  },
+  "cozy_hogar_objs_minecraft_pink_wool": {
+   "type": "item",
+   "content": "minecraft:pink_wool",
+   "amount": {
+    "min": 4,
+    "max": 16
+   },
+   "unitWorth": 100
+  },
+  "cozy_hogar_objs_minecraft_candle": {
+   "type": "item",
+   "content": "minecraft:candle",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 200
+  },
+  "cozy_hogar_objs_minecraft_lantern": {
+   "type": "item",
+   "content": "minecraft:lantern",
+   "amount": {
+    "min": 1,
+    "max": 6
+   },
+   "unitWorth": 280
+  },
+  "cozy_hogar_objs_minecraft_flower_pot": {
+   "type": "item",
+   "content": "minecraft:flower_pot",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 110
+  },
+  "cozy_hogar_objs_minecraft_item_frame": {
+   "type": "item",
+   "content": "minecraft:item_frame",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 250
+  },
+  "cozy_hogar_objs_minecraft_painting": {
+   "type": "item",
+   "content": "minecraft:painting",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 250
+  },
+  "cozy_hogar_objs_minecraft_bookshelf": {
+   "type": "item",
+   "content": "minecraft:bookshelf",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 700
+  },
+  "cozy_hogar_objs_minecraft_glass": {
+   "type": "item",
+   "content": "minecraft:glass",
+   "amount": {
+    "min": 8,
+    "max": 24
+   },
+   "unitWorth": 50
+  },
+  "cozy_hogar_objs_minecraft_clay_ball": {
+   "type": "item",
+   "content": "minecraft:clay_ball",
+   "amount": {
+    "min": 8,
+    "max": 24
+   },
+   "unitWorth": 50
+  },
+  "cozy_hogar_objs_minecraft_book": {
+   "type": "item",
+   "content": "minecraft:book",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 200
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "questborne:gatherer/bring_mushrooms",
+ "npc_type": "gatherer",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:red_mushroom",
+   "count": {
+    "min": 8,
+    "max": 16
+   },
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:brown_mushroom",
+   "count": {
+    "min": 8,
+    "max": 16
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 15,
+  "reputation": 5,
+  "bonus_xp": 50
+ },
+ "dialogue": {
+  "description": "Estoy preparando un estofado de mi abuela y necesito champiñones rojos y marrones. Busca en cuevas y bosques sombríos. Y no te los comas por el camino.",
+  "accept": "Sé dónde buscar.",
+  "decline": "No me fío de los champiñones.",
+  "in_progress": "De los dos tipos, recuerda: rojos Y marrones. Con uno solo, es una mala sopa.",
+  "complete": "¡Rojos y marrones, como los usaba la abuela! Esta noche hay estofado. Coge un cuenco, te lo has ganado."
+ }
+}

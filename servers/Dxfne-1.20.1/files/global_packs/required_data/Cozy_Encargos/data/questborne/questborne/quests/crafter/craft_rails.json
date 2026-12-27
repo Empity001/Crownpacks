@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_rails",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 100,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:rail",
+   "count": {
+    "min": 16,
+    "max": 32
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 6,
+  "bonus_xp": 55
+ },
+ "dialogue": {
+  "description": "Las minas crecen y necesitamos raíles para subir el mineral. Hierro y palos: materiales sencillos, pero colocarlos bien es un arte.",
+  "accept": "Forjaré los raíles. Hierro y palos, marchando.",
+  "decline": "Hoy no me apetece trabajar en raíles.",
+  "in_progress": "Cada raíl debe quedar recto. Uno torcido hace descarrilar una vagoneta cargada.",
+  "complete": "¡Muy buen trabajo! Por aquí pasarán toneladas de mineral. Los mineros cantarán tu nombre."
+ }
+}

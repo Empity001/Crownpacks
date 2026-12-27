@@ -1,0 +1,116 @@
+{
+ "content": {
+  "cozy_cocina_rews_farmersdelight_cutting_board": {
+   "type": "item",
+   "content": "farmersdelight:cutting_board",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 500
+  },
+  "cozy_cocina_rews_farmersdelight_bamboo_basket": {
+   "type": "item",
+   "content": "farmersdelight:bamboo_basket",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 300
+  },
+  "cozy_cocina_rews_farmersdelight_canvas_rug": {
+   "type": "item",
+   "content": "farmersdelight:canvas_rug",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 120
+  },
+  "cozy_cocina_rews_supplementaries_pancake": {
+   "type": "item",
+   "content": "supplementaries:pancake",
+   "amount": {
+    "min": 2,
+    "max": 6
+   },
+   "unitWorth": 250
+  },
+  "cozy_cocina_rews_supplementaries_candy": {
+   "type": "item",
+   "content": "supplementaries:candy",
+   "amount": {
+    "min": 3,
+    "max": 12
+   },
+   "unitWorth": 120
+  },
+  "cozy_cocina_rews_herbalbrews_tea_kettle": {
+   "type": "item",
+   "content": "herbalbrews:tea_kettle",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 1600,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_cocina_rews_handcrafted_blue_plate": {
+   "type": "item",
+   "content": "handcrafted:blue_plate",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 300
+  },
+  "cozy_cocina_rews_handcrafted_blue_cup": {
+   "type": "item",
+   "content": "handcrafted:blue_cup",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 300
+  },
+  "cozy_cocina_rews_meadow_cheesecake": {
+   "type": "item",
+   "content": "meadow:cheesecake",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 1200,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_cocina_rews_autumnity_syrup_bottle": {
+   "type": "item",
+   "content": "autumnity:syrup_bottle",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 350
+  },
+  "cozy_cocina_rews_plushie_buddies_plushie_cow": {
+   "type": "item",
+   "content": "plushie_buddies:plushie_cow",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2200,
+   "rarity": "RARE"
+  },
+  "cozy_cocina_rews_plushie_buddies_plushie_chicken": {
+   "type": "item",
+   "content": "plushie_buddies:plushie_chicken",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2200,
+   "rarity": "RARE"
+  }
+ }
+}

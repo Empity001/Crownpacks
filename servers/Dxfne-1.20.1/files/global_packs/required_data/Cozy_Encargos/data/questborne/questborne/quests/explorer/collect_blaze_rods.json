@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/collect_blaze_rods",
+ "npc_type": "explorer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:blaze",
+   "count": {
+    "min": 6,
+    "max": 10
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 45,
+  "reputation": 10,
+  "bonus_xp": 160
+ },
+ "dialogue": {
+  "description": "Los blazes protegen las fortalezas del Nether con furia y bolas de fuego. Derrótalos y trae sus varas, esenciales para hacer pociones.",
+  "accept": "¡A la fortaleza! Necesitaré resistencia al fuego, pero puedo con ello.",
+  "decline": "Los blazes son demasiado peligrosos para mí ahora.",
+  "in_progress": "Las fortalezas son laberintos de ladrillo oscuro. Sigue el ruido de los generadores y los encontrarás.",
+  "complete": "¡Varas de blaze! La prueba de que venciste a uno de los guardianes más peligrosos del Nether."
+ }
+}

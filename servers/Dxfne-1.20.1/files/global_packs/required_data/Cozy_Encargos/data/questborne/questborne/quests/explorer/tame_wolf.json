@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/tame_wolf",
+ "npc_type": "explorer",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "tame",
+   "entity": "minecraft:wolf",
+   "count": {
+    "min": 1,
+    "max": 2
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 15,
+  "reputation": 4,
+  "bonus_xp": 45
+ },
+ "dialogue": {
+  "description": "Los lobos rondan bosques y taigas: fieros, pero leales si te haces su amigo. Un hueso ofrecido con respeto hace maravillas.",
+  "accept": "Un lobo suena perfecto para el camino. Busco huesos y voy al bosque.",
+  "decline": "Aún no puedo hacerme cargo de un lobo.",
+  "in_progress": "¿Has visto lobos? Mira en bosques y taigas. Van en manada, no tienen pérdida.",
+  "complete": "¡Un lobo a tu lado! No hay compañero más leal en todo el mundo."
+ }
+}

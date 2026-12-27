@@ -21,5 +21,15 @@
   "forge": {
     "version": "47.4.32"
   },
-  "untrackedFiles": []
+  "untrackedFiles": [],
+  "protection": {
+    "default": "locked",
+    "revision": 0,
+    "rules": [
+      {
+        "path": "options.txt",
+        "mode": "free"
+      }
+    ]
+  }
 }

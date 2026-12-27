@@ -1,0 +1,9 @@
+{
+"config.ichunutil.cat.general.name": "General",
+"config.ichunutil.cat.gameplay.name": "Acciones del juego",
+"config.ichunutil.cat.block.name": "Bloques",
+"gui.ichunutil.element.textField": "Campo de Text",
+"window.saveAs.title": "Guardar como",
+"window.saveAs.fileName": "Nombre del archivo",
+"element.button.clear": "Limpiar"
+}

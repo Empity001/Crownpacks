@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/firework_stockpile",
+ "npc_type": "merchant",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:firework_rocket",
+   "count": {
+    "min": 32,
+    "max": 64
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 22,
+  "reputation": 5,
+  "bonus_xp": 65
+ },
+ "dialogue": {
+  "description": "En quince días es el cumpleaños del rey y todos los pueblos quieren fuegos artificiales. Controlo ese negocio; solo me faltan existencias.",
+  "accept": "Prepararé los cohetes.",
+  "decline": "Demasiado explosivo para mí.",
+  "in_progress": "Sin cohetes no hay fiesta, y sin fiesta hay vecinos enfadados. ¡Malo para el negocio!",
+  "complete": "¡Iluminarán el cielo! Habrá fiesta en cada plaza y monedas en nuestro bolsillo. ¡Espectacular!"
+ }
+}

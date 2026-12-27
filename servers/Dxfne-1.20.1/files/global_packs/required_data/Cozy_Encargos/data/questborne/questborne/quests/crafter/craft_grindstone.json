@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_grindstone",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:grindstone",
+   "count": {
+    "min": 1,
+    "max": 2
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 7,
+  "bonus_xp": 85
+ },
+ "dialogue": {
+  "description": "Toda hoja necesita afilarse y mi vieja afiladora está gastada. Hazme una con la piedra bien centrada y marco de roble macizo.",
+  "accept": "Una afiladora que gire perfecta. Hecho.",
+  "decline": "Es un trabajo muy pesado. Ahora no.",
+  "in_progress": "Equilibra bien la piedra en el eje. Si no, vibra y estropea los filos.",
+  "complete": "Gira suave como la mantequilla. Se nota el equilibrio con solo mover la manivela. Obra maestra."
+ }
+}

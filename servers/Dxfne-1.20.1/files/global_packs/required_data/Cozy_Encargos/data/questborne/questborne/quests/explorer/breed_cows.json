@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/breed_cows",
+ "npc_type": "explorer",
+ "rarity": "uncommon",
+ "reputation_required": 100,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "breed",
+   "entity": "minecraft:cow",
+   "count": {
+    "min": 5,
+    "max": 10
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 20,
+  "reputation": 6,
+  "bonus_xp": 60
+ },
+ "dialogue": {
+  "description": "Un buen campamento necesita comida constante. Busca vacas y críalas; nos hace falta un buen rebaño.",
+  "accept": "Voy a por trigo.",
+  "decline": "La granja no es lo mío.",
+  "in_progress": "¿Cómo va la cría? Necesitamos más vacas.",
+  "complete": "¡El rebaño crece! Eso es pensar en el futuro. Contigo aquí no pasaremos hambre."
+ }
+}

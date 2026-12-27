@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/enderman_convergence",
+ "npc_type": "hunter",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:enderman",
+   "count": {
+    "min": 25,
+    "max": 35
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 55,
+  "reputation": 13,
+  "bonus_xp": 250
+ },
+ "dialogue": {
+  "description": "Se han reunido decenas de endermans en un mismo sitio, teletransportándose sin parar. Nadie sabe por qué, pero hay que dispersarlos.",
+  "accept": "¿Decenas de endermans? Me he preparado justo para esto.",
+  "decline": "¿Decenas de gigantes que se teletransportan? Eso es una pesadilla, no una misión.",
+  "in_progress": "Siguen reunidos y cada vez más inquietos. Los estás poniendo nerviosos.",
+  "complete": "La reunión se ha deshecho. Hay perlas de ender por todas partes. Una cacería de campeonato."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_fences",
+ "npc_type": "crafter",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:oak_fence",
+   "count": {
+    "min": 16,
+    "max": 32
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 6,
+  "reputation": 2,
+  "bonus_xp": 40
+ },
+ "dialogue": {
+  "description": "El ganado del granjero no deja de escaparse. Le prometí vallas para el fin de semana. ¿Me echas una mano?",
+  "accept": "Vallas, pues. Esos animales no irán a ninguna parte.",
+  "decline": "De momento paso de las vallas.",
+  "in_progress": "Una valla con huecos no es una valla. Que queden todas iguales.",
+  "complete": "Un trabajo excelente. Ni una gallina podría colarse."
+ }
+}

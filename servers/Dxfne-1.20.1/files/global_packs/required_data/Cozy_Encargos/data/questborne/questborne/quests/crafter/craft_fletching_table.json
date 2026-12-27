@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_fletching_table",
+ "npc_type": "crafter",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:fletching_table",
+   "count": {
+    "min": 2,
+    "max": 3
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 10,
+  "reputation": 5,
+  "bonus_xp": 65
+ },
+ "dialogue": {
+  "description": "Los arqueros necesitan buenas mesas de flechero. Una buena flecha empieza en una buena mesa.",
+  "accept": "Mesas para los arqueros. Cada flecha volará recta.",
+  "decline": "Que otro se encargue del material de arquería.",
+  "in_progress": "Añade ranuras para sujetar bien el asta. En esto la precisión lo es todo.",
+  "complete": "Los arqueros te dan las gracias. De aquí saldrán flechas que nunca fallan."
+ }
+}

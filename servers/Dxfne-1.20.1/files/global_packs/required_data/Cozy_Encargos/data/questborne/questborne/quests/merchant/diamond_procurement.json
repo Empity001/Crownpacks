@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/diamond_procurement",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:diamond",
+   "count": {
+    "min": 8,
+    "max": 16
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 40,
+  "reputation": 9,
+  "bonus_xp": 120
+ },
+ "dialogue": {
+  "description": "Diamantes, lo máximo del comercio. Una duquesa ha encargado una corona y mi joyera necesita piedras. El precio me sonrojó hasta a mí.",
+  "accept": "Extraeré los diamantes.",
+  "decline": "Los diamantes se quedan en mi bolsillo.",
+  "in_progress": "Cada día sin diamantes, la duquesa piensa en otro mercader. ¡No puedo permitirlo!",
+  "complete": "¡Qué claridad! La joyera hará algo magnífico con ellos. Y el oro de la duquesa hará lo suyo con nosotros."
+ }
+}

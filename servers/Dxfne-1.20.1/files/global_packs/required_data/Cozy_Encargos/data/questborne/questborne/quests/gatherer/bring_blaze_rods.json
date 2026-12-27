@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_blaze_rods",
+ "npc_type": "gatherer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:blaze_rod",
+   "count": {
+    "min": 6,
+    "max": 10
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 48,
+  "reputation": 12,
+  "bonus_xp": 190
+ },
+ "dialogue": {
+  "description": "Las varas de blaze son esenciales para las pociones y arden más que el carbón. El problema es que salen de los blazes, en las fortalezas del Nether.",
+  "accept": "Me he enfrentado a cosas peores en el Nether.",
+  "decline": "¿Criaturas de fuego? Ni hablar.",
+  "in_progress": "El Nether es duro, lo sé, pero esas varas son insustituibles. La suerte sonríe a los valientes.",
+  "complete": "¡Todavía humean! Noto el calor en los guantes. Has cruzado el fuego por ellas, literalmente. Extraordinario."
+ }
+}

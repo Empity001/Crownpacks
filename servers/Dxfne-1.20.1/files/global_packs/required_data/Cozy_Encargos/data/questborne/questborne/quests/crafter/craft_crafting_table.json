@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_crafting_table",
+ "npc_type": "crafter",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:crafting_table",
+   "count": {
+    "min": 4,
+    "max": 8
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 2,
+  "bonus_xp": 35
+ },
+ "dialogue": {
+  "description": "Llegan aprendices nuevos al gremio y cada uno necesita su banco. Hazme unas mesas de trabajo.",
+  "accept": "Todo artesano merece una buena mesa. Voy a ello.",
+  "decline": "Los aprendices tendrán que esperar un poco más.",
+  "in_progress": "Una buena mesa tiene la superficie lisa y recta. No te apresures al cepillarla.",
+  "complete": "Dignas del gremio. Cada aprendiz empezará su camino en una buena mesa."
+ }
+}

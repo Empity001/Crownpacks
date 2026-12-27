@@ -1,0 +1,9 @@
+{
+ "objectives": [
+  "hogar_objs"
+ ],
+ "rewards": [
+  "hogar_rews",
+  "_all_rews"
+ ]
+}

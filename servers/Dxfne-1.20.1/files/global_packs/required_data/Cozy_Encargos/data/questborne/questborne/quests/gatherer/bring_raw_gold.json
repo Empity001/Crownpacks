@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_raw_gold",
+ "npc_type": "gatherer",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:raw_gold",
+   "count": {
+    "min": 12,
+    "max": 20
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 30,
+  "reputation": 7,
+  "bonus_xp": 90
+ },
+ "dialogue": {
+  "description": "Oro en bruto, sin fundir, directo de la tierra. Tengo una técnica especial que saca más que un horno normal.",
+  "accept": "Oro en bruto, marchando.",
+  "decline": "Hoy las minas no me llaman.",
+  "in_progress": "El crisol está caliente. Solo falta ese oro.",
+  "complete": "¡Cómo pesan estas pepitas! Con mi técnica sacaré el doble de lingotes. Tendrás tu parte."
+ }
+}

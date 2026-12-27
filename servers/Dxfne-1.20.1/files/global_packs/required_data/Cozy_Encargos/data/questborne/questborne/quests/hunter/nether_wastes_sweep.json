@@ -1,0 +1,38 @@
+{
+ "id": "questborne:hunter/nether_wastes_sweep",
+ "npc_type": "hunter",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:ghast",
+   "count": {
+    "min": 3,
+    "max": 5
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:magma_cube",
+   "count": {
+    "min": 10,
+    "max": 15
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 42,
+  "reputation": 9,
+  "bonus_xp": 140
+ },
+ "dialogue": {
+  "description": "Hay que despejar los páramos del Nether para un nuevo puesto. Ghasts por arriba y cubos de magma por abajo.",
+  "accept": "¿Amenazas por aire y tierra? Me encargo de las dos.",
+  "decline": "¿Dos frentes en el Nether? Es una locura.",
+  "in_progress": "Sigue volando fuego y botando lava. Aún no está despejado.",
+  "complete": "Los páramos están todo lo seguros que puede estar el Nether. Ya pueden empezar a construir."
+ }
+}

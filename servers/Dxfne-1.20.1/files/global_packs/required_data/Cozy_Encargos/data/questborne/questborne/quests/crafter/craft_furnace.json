@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_furnace",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:furnace",
+   "count": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 7,
+  "reputation": 2,
+  "bonus_xp": 45
+ },
+ "dialogue": {
+  "description": "Estoy montando una línea de fundición y necesito hornos. De buena roca, sin atajos.",
+  "accept": "Haré hornos capaces de fundir hierro.",
+  "decline": "Los hornos pueden esperar a otro día.",
+  "in_progress": "Revisa la ventilación. Un horno sin aire es solo una caja de piedra.",
+  "complete": "Guardan muy bien el calor. Mi fundición será la envidia de la región."
+ }
+}

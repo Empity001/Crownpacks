@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/nether_star_deal",
+ "npc_type": "merchant",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:nether_star",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 120,
+  "reputation": 22,
+  "bonus_xp": 600
+ },
+ "dialogue": {
+  "description": "Una estrella del Nether, que solo suelta el Wither. Un emperador la quiere para su faro. El negocio de mi vida.",
+  "accept": "Venceré al Wither y traeré su estrella.",
+  "decline": "El Wither me supera.",
+  "in_progress": "Sé que el Wither es aterrador, pero ¡piensa en la recompensa!",
+  "complete": "¡Una estrella del Nether! Décadas en el negocio y nunca había tenido una. El emperador hará su faro y nosotros, fortuna."
+ }
+}

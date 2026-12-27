@@ -1,0 +1,9 @@
+{
+"billow.options.style": "Nubes",
+"billow.options.style.vanilla": "Minecraft",
+"billow.options.height": "Altura",
+"billow.options.height.default": "Por defecto",
+"billow.options.roundness": "Redondez",
+"billow.options.speed": "Velocidad",
+"billow.options.opacity": "Opacidad"
+}

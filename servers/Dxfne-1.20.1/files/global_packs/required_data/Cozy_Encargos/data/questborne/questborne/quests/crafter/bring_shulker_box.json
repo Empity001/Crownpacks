@@ -1,0 +1,31 @@
+{
+ "id": "questborne:crafter/bring_shulker_box",
+ "npc_type": "crafter",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:shulker_box",
+   "count": {
+    "min": 1,
+    "max": 2
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 60,
+  "reputation": 14,
+  "bonus_xp": 260
+ },
+ "dialogue": {
+  "description": "Necesito cajas de shulker para el taller ambulante del gremio. Un cofre unido a caparazones de shulker: guardan su contenido pase lo que pase. Tráeme las que puedas.",
+  "accept": "Cajas de shulker del End. Las traeré.",
+  "decline": "Cazar shulkers es una expedición peligrosa. Hoy no.",
+  "in_progress": "Los caparazones deben estar impecables. Si están agrietados, la caja no aguantará.",
+  "complete": "Se abren y se cierran como si estuvieran vivas. El taller viajará ligero y con todo lo necesario."
+ }
+}

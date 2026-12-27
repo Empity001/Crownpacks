@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_flower_pots",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:flower_pot",
+   "count": {
+    "min": 8,
+    "max": 16
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 10,
+  "reputation": 3,
+  "bonus_xp": 60
+ },
+ "dialogue": {
+  "description": "La alcaldía quiere decorar la plaza con flores. Necesito macetas de arcilla bien cocidas.",
+  "accept": "¿Macetas para la plaza? Las haré bonitas y resistentes.",
+  "decline": "La cerámica no es lo mío. Paso.",
+  "in_progress": "Cuidado con el horno: muy caliente se agrietan, muy frío se desmoronan.",
+  "complete": "Preciosas de forma y acabado. La plaza se llenará de color gracias a ellas."
+ }
+}

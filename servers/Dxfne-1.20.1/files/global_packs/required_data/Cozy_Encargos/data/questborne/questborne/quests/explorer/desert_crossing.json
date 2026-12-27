@@ -1,0 +1,27 @@
+{
+ "id": "questborne:explorer/desert_crossing",
+ "npc_type": "explorer",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "travel_distance",
+   "target": "minecraft:air",
+   "count": 2500
+  }
+ ],
+ "rewards": {
+  "quest_points": 22,
+  "reputation": 6,
+  "bonus_xp": 68
+ },
+ "dialogue": {
+  "description": "El desierto no tiene fin bajo el sol. Dos mil quinientos bloques de arena ardiente, entre templos y pozos: una prueba de resistencia.",
+  "accept": "Cruzaré ese desierto. Agua, comida y ganas: ¡no necesito más!",
+  "decline": "El calor del desierto no me atrae hoy. Esperaré a que refresque.",
+  "in_progress": "El desierto engaña a los ojos cansados. Sigue: cada duna te acerca al otro lado.",
+  "complete": "¡Has cruzado las arenas! El calor, la sed, el horizonte infinito... lo has superado todo."
+ }
+}

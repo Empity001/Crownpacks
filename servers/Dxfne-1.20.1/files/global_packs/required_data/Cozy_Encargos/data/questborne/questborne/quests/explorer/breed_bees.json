@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/breed_bees",
+ "npc_type": "explorer",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "breed",
+   "entity": "minecraft:bee",
+   "count": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 30,
+  "reputation": 7,
+  "bonus_xp": 85
+ },
+ "dialogue": {
+  "description": "Las abejas son las heroínas olvidadas de las praderas. Sin ellas, las flores se marchitan. Críalas con flores y ayuda a la naturaleza.",
+  "accept": "¡Me encantan las abejas! Buscaré colmenas y las ayudaré a crecer.",
+  "decline": "Que me piquen no entra en mis planes de hoy.",
+  "in_progress": "Acércales una flor y te seguirán como cachorritos. ¡Pero no las enfades!",
+  "complete": "¡Qué zumbido tan sano! Has hecho un favor a todo el ecosistema. El mundo florece un poco más gracias a ti."
+ }
+}

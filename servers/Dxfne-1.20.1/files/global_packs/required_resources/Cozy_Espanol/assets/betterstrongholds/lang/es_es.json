@@ -1,0 +1,6 @@
+{
+"text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general": "Configuración general",
+"text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.cobwebReplacementChanceSpawner": "Rate de generador de telaraña (generador)",
+"text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.torchSpawnRate": "Rate de generador de antorcha",
+"text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.lanternSpawnRate": "Rate de generador de farol"
+}

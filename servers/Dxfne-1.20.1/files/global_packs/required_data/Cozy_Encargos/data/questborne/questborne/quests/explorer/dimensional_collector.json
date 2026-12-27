@@ -1,0 +1,49 @@
+{
+ "id": "questborne:explorer/dimensional_collector",
+ "npc_type": "explorer",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:dragon_breath",
+   "count": {
+    "min": 3,
+    "max": 5
+   },
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:nether_star",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:heart_of_the_sea",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 150,
+  "reputation": 25,
+  "bonus_xp": 800
+ },
+ "dialogue": {
+  "description": "Los tesoros más raros están en las tres dimensiones: aliento de dragón del End, una estrella del Nether y un corazón del mar. Consigue los tres.",
+  "accept": "¡Tres dimensiones, tres tesoros legendarios! ¡Los conseguiré todos!",
+  "decline": "Son tres de los retos más peligrosos del mundo juntos. Necesito más tiempo.",
+  "in_progress": "Aliento del Dragón del End, estrella del Wither y corazón del mar de un tesoro enterrado. Cada uno es una aventura; juntos, una leyenda.",
+  "complete": "¡Los tres! ¡Tienes en tus manos la esencia de las tres dimensiones! Nadie lo había logrado. ¡Eres una LEYENDA!"
+ }
+}

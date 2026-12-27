@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/name_tag_acquisition",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:name_tag",
+   "count": {
+    "min": 3,
+    "max": 5
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 30,
+  "reputation": 7,
+  "bonus_xp": 85
+ },
+ "dialogue": {
+  "description": "Todos quieren etiquetas para sus animales y nadie puede fabricarlas. Eso las hace raras, y lo raro es valioso. Encuentra algunas.",
+  "accept": "Buscaré unas etiquetas.",
+  "decline": "Son muy difíciles de encontrar.",
+  "in_progress": "Mazmorras, minas, pesca... hay formas de conseguirlas. ¡Confío en tu ingenio!",
+  "complete": "¡Etiquetas! ¿Sabes cuánto pagan por ellas? Ellos tampoco, hasta que yo ponga el precio. Magnífico."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/enchanted_book_hunt",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:enchanted_book",
+   "count": {
+    "min": 2,
+    "max": 4
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 70,
+  "reputation": 8,
+  "bonus_xp": 100
+ },
+ "dialogue": {
+  "description": "Los libros encantados son lo más rentable del mundo. Guerreros, mineros, constructores: todos los quieren. Me vale cualquiera.",
+  "accept": "Te buscaré libros encantados.",
+  "decline": "Valen demasiado para venderlos.",
+  "in_progress": "Péscalos, cámbialos o búscalos en mazmorras, me da igual. ¡Tráelos!",
+  "complete": "¡Ese brillo! Cada uno vale una pequeña fortuna. Tienes talento para esto."
+ }
+}

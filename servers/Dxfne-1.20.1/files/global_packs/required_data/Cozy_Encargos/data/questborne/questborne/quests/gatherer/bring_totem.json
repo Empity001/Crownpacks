@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_totem",
+ "npc_type": "gatherer",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:totem_of_undying",
+   "count": {
+    "min": 1,
+    "max": 2
+   },
+   "consume": false
+  }
+ ],
+ "rewards": {
+  "quest_points": 100,
+  "reputation": 20,
+  "bonus_xp": 500
+ },
+ "dialogue": {
+  "description": "El tótem de la inmortalidad, un ídolo dorado que engaña a la muerte. Lo llevan los invocadores de las mansiones del bosque. Vence a uno y quédate con él.",
+  "accept": "Ni la muerte me detendrá.",
+  "decline": "Las mansiones son trampas mortales.",
+  "in_progress": "Los invocadores son astutos y sus vex atraviesan paredes. No pares de moverte y golpea fuerte.",
+  "complete": "El tótem brilla con luz dorada, justo entre la vida y la muerte. Protegerá a todo el campamento. Trabajo legendario."
+ }
+}

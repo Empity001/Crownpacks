@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_respawn_anchor",
+ "npc_type": "crafter",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:respawn_anchor",
+   "count": {
+    "min": 1,
+    "max": 1
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 60,
+  "reputation": 14,
+  "bonus_xp": 280
+ },
+ "dialogue": {
+  "description": "La expedición al Nether necesita un nexo de reaparición. Obsidiana llorosa y piedra luminosa unidas a gran presión: ata un alma a un punto del Nether.",
+  "accept": "Un nexo de reaparición. Crearé algo que desafíe a la muerte.",
+  "decline": "Las reliquias que atan almas no se hacen con prisas.",
+  "in_progress": "La obsidiana llora por algo. Reparte sus lágrimas por igual entre las cámaras luminosas.",
+  "complete": "Vibra con una energía de otro mundo. La expedición tendrá una segunda oportunidad cuando más la necesite."
+ }
+}

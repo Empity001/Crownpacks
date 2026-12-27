@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/pillager_raid",
+ "npc_type": "hunter",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:pillager",
+   "count": {
+    "min": 10,
+    "max": 18
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 25,
+  "reputation": 6,
+  "bonus_xp": 70
+ },
+ "dialogue": {
+  "description": "Hay un puesto de saqueadores a dos valles. Preparan un asalto. Golpea primero.",
+  "accept": "¿Adelantarnos? Ya estoy afilando la espada.",
+  "decline": "Ir a por un puesto en solitario me parece imprudente.",
+  "in_progress": "El puesto sigue en pie. No aflojes.",
+  "complete": "Estandartes rotos y ballestas partidas. Peleas como un ejército entero."
+ }
+}

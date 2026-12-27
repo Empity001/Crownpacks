@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/stray_cull",
+ "npc_type": "hunter",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:stray",
+   "count": {
+    "min": 6,
+    "max": 10
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 13,
+  "reputation": 3,
+  "bonus_xp": 36
+ },
+ "dialogue": {
+  "description": "Unos esqueletos helados atacan a los viajeros del norte. Sus flechas ralentizan. Acaba con ellos.",
+  "accept": "Esos arqueros congelados probarán su propia medicina.",
+  "decline": "La verdad, prefiero climas más cálidos.",
+  "in_progress": "Los viajeros siguen llegando congelados. Sigue cazando.",
+  "complete": "Los caminos del norte vuelven a ser seguros. Buenos disparos."
+ }
+}

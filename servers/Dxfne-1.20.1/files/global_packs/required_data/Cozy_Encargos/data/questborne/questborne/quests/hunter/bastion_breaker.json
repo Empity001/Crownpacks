@@ -1,0 +1,38 @@
+{
+ "id": "questborne:hunter/bastion_breaker",
+ "npc_type": "hunter",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:piglin_brute",
+   "count": {
+    "min": 8,
+    "max": 12
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:hoglin",
+   "count": {
+    "min": 6,
+    "max": 10
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 68,
+  "reputation": 16,
+  "bonus_xp": 320
+ },
+ "dialogue": {
+  "description": "Hay que tomar un bastión en ruinas: piglins brutos en cada puente y hoglins en los establos. Despeja cada planta y cada sala.",
+  "accept": "¿Tomar un bastión? Vamos a hacer ruido.",
+  "decline": "¿Brutos y hoglins en sitios cerrados? Necesito otra estrategia.",
+  "in_progress": "Aún se oyen gruñidos en el bastión. No ha caído todavía.",
+  "complete": "El bastión está en silencio. Te has ganado el título de Rompebastiones."
+ }
+}

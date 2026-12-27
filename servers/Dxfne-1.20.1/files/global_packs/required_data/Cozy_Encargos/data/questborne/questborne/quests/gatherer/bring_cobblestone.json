@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_cobblestone",
+ "npc_type": "gatherer",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:cobblestone",
+   "count": {
+    "min": 64,
+    "max": 128
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 2,
+  "bonus_xp": 30
+ },
+ "dialogue": {
+  "description": "Estoy reparando los muros. Anoche los creepers abrieron un agujero. Necesito un buen montón de roca antes del atardecer.",
+  "accept": "Voy a picar.",
+  "decline": "Busca a otra persona.",
+  "in_progress": "Esos muros no se arreglan solos. Aún necesito la roca.",
+  "complete": "Piedra firme, justo lo que hacía falta. Otra noche sin creepers colándose. Me salvas la vida."
+ }
+}

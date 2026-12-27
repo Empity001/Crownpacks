@@ -1,0 +1,21 @@
+{
+"direction.lychee.up": "Arriba",
+"direction.lychee.down": "Abajo",
+"direction.lychee.north": "Norte",
+"direction.lychee.south": "Sur",
+"direction.lychee.east": "Este",
+"direction.lychee.west": "Oeste",
+"direction.lychee.forward": "Reenviar",
+"weather.lychee.clear": "Limpiar",
+"weather.lychee.rain": "Lluvia",
+"weather.lychee.thunder": "Tormenta",
+"dimension.minecraft.overworld": "Mundo superior",
+"dimension.minecraft.the_nether": "El Nether",
+"dimension.minecraft.the_end": "El End",
+"structure.minecraft.igloo": "Iglú",
+"structure.minecraft.village": "Aldea",
+"structure.minecraft.stronghold": "Fortaleza",
+"structure.minecraft.end_city": "Ciudad del End",
+"structure.minecraft.swamp_hut": "Cabaña de pantano",
+"structure.minecraft.mineshaft": "Mina abandonada"
+}

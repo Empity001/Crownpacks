@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/blaze_powder_supply",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:blaze_powder",
+   "count": {
+    "min": 8,
+    "max": 16
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 40,
+  "reputation": 9,
+  "bonus_xp": 140
+ },
+ "dialogue": {
+  "description": "Todos necesitan polvo de blaze y nadie quiere ir al Nether a buscarlo. Esa es la gracia de ser intermediario: tú te enfrentas al fuego y yo vendo.",
+  "accept": "Iré al Nether a por polvo de blaze.",
+  "decline": "El calor del Nether no compensa.",
+  "in_progress": "A los alquimistas se les acaba. Sin polvo de blaze no hay pociones.",
+  "complete": "¡Quema, pero vale su peso en oro! Los gremios pagarán muy bien. Valió la pena el riesgo."
+ }
+}

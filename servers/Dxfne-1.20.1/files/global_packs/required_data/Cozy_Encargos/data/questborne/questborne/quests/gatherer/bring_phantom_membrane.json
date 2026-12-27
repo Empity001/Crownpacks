@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_phantom_membrane",
+ "npc_type": "gatherer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:phantom_membrane",
+   "count": {
+    "min": 4,
+    "max": 8
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 42,
+  "reputation": 10,
+  "bonus_xp": 155
+ },
+ "dialogue": {
+  "description": "Los fantasmas, la maldición de quien no duerme. Solo aparecen tras días sin dormir. Sus membranas reparan élitros y sirven para caída lenta.",
+  "accept": "Total, dormir está sobrevalorado.",
+  "decline": "Yo necesito mis horas de sueño.",
+  "in_progress": "¿Tienes sueño ya? Así se les llama. Mira al cielo y golpea cuando bajen en picado.",
+  "complete": "Finas como el papel y fuertes como el cuero. El precio del insomnio, convertido en ganancia. Ahora descansa."
+ }
+}

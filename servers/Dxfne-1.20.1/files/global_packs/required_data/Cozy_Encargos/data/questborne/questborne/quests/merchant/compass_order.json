@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/compass_order",
+ "npc_type": "merchant",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:compass",
+   "count": {
+    "min": 3,
+    "max": 6
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 22,
+  "reputation": 5,
+  "bonus_xp": 65
+ },
+ "dialogue": {
+  "description": "Un gremio de exploradores ha pedido un montón de brújulas, una para cada recluta. El negocio va viento en popa.",
+  "accept": "Haré las brújulas.",
+  "decline": "Que encuentren el camino solos.",
+  "in_progress": "Los reclutas salen pronto. ¡Sin brújulas darán vueltas en círculo!",
+  "complete": "Todas apuntan bien. Se quedarán impresionados. ¡Buen trabajo!"
+ }
+}

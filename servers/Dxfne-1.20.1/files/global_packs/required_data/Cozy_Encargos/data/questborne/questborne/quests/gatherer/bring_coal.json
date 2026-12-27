@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_coal",
+ "npc_type": "gatherer",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:coal",
+   "count": {
+    "min": 16,
+    "max": 32
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 2,
+  "bonus_xp": 30
+ },
+ "dialogue": {
+  "description": "Las antorchas no se encienden solas. Necesito un buen montón de carbón: los túneles están a oscuras y mis articulaciones ya no dan para picar.",
+  "accept": "Iré a por él.",
+  "decline": "Ahora no me interesa.",
+  "in_progress": "Sigo esperando el carbón. Ahí abajo no se ve nada.",
+  "complete": "¡Ah, el olor a carbón recién sacado! Esta noche las minas estarán bien iluminadas. Buenas manos."
+ }
+}

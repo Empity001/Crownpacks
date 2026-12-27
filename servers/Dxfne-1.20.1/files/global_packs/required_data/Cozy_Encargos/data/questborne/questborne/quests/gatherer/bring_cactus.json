@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_cactus",
+ "npc_type": "gatherer",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:cactus",
+   "count": {
+    "min": 16,
+    "max": 24
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 14,
+  "reputation": 4,
+  "bonus_xp": 45
+ },
+ "dialogue": {
+  "description": "El tinte verde está muy solicitado y el cactus es la mejor fuente. El desierto queda lejos y pinchan, así que envuélvelos bien.",
+  "accept": "No me molesta el calor.",
+  "decline": "Demasiado lejos para un cactus.",
+  "in_progress": "¡Cuidado con las espinas al volver! Sigo esperando esos cactus.",
+  "complete": "¿Los has traído sin pincharte? Impresionante. Saldrá un tinte verde precioso. Bien merecido."
+ }
+}

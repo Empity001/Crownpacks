@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_observers",
+ "npc_type": "crafter",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:observer",
+   "count": {
+    "min": 4,
+    "max": 6
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 45,
+  "reputation": 10,
+  "bonus_xp": 160
+ },
+ "dialogue": {
+  "description": "El equipo de seguridad necesita observadores para la alarma del perímetro. Cuarzo en roca, cableado con redstone. Trabajo delicado.",
+  "accept": "Observadores para la alarma. Captarán cada movimiento.",
+  "decline": "La redstone de precisión pide hoy un pulso más firme que el mío.",
+  "in_progress": "El sensor debe mirar hacia fuera sin obstáculos. Si lo tapas, es solo una piedra cara.",
+  "complete": "Se activan con el mínimo cambio. El perímetro será impenetrable."
+ }
+}

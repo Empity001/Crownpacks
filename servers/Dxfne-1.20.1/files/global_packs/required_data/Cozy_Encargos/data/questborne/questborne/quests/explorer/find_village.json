@@ -1,0 +1,28 @@
+{
+ "id": "questborne:explorer/find_village",
+ "npc_type": "explorer",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "5d",
+ "time_limit": "none",
+ "objectives": [
+  {
+   "type": "visit_structure",
+   "structure": "minecraft:village_plains",
+   "count": 1
+  }
+ ],
+ "rewards": {
+  "quest_points": 20,
+  "reputation": 6,
+  "bonus_xp": 60
+ },
+ "dialogue": {
+  "description": "Hay asentamientos repartidos por estas tierras, aldeas llenas de comerciantes y buena gente. Encuentra una y cuéntame lo que has visto.",
+  "accept": "Tendré los ojos abiertos.",
+  "decline": "Prefiero quedarme cerca del campamento.",
+  "in_progress": "¿Sigues buscando? Suelen estar en terrenos llanos y abiertos. No te rindas.",
+  "complete": "¡Encontraste una! Estupendo. Cada aldea en el mapa es otro refugio para quienes viajamos."
+ }
+}

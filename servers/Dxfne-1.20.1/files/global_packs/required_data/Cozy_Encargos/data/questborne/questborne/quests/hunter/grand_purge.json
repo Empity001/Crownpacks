@@ -1,0 +1,54 @@
+{
+ "id": "questborne:hunter/grand_purge",
+ "npc_type": "hunter",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:zombie",
+   "count": {
+    "min": 50,
+    "max": 60
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:skeleton",
+   "count": {
+    "min": 50,
+    "max": 60
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:creeper",
+   "count": {
+    "min": 25,
+    "max": 30
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:enderman",
+   "count": {
+    "min": 15,
+    "max": 20
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 120,
+  "reputation": 20,
+  "bonus_xp": 600
+ },
+ "dialogue": {
+  "description": "La Gran Purga, una antigua tradición reservada a los mejores: vencer a una cantidad abrumadora de criaturas hostiles.",
+  "accept": "La Gran Purga. Que empiece la cacería de mi vida.",
+  "decline": "Hasta yo sé cuándo me superan en número.",
+  "in_progress": "La Gran Purga exige una resistencia enorme. Que no descanse tu brazo.",
+  "complete": "La Gran Purga ha terminado. Cientos de criaturas vencidas. Tu nombre resonará por los siglos."
+ }
+}

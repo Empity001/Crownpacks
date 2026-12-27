@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_barrel",
+ "npc_type": "crafter",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:barrel",
+   "count": {
+    "min": 4,
+    "max": 8
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 24,
+  "reputation": 6,
+  "bonus_xp": 70
+ },
+ "dialogue": {
+  "description": "La cervecería necesita barriles nuevos para envejecer. Duelas ajustadas, aros de hierro y ni una sola fuga. Su reputación depende de ello.",
+  "accept": "Barriles bien sellados. No se escapará ni una gota.",
+  "decline": "Hacer barriles lleva un tiempo que ahora no tengo.",
+  "in_progress": "Encaja cada duela con cuidado. Una pieza mal puesta y el barril entero gotea.",
+  "complete": "Los llenas de agua y no se escapa ni una gota. El maestro cervecero estará encantado."
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "questborne:explorer/horizon_chaser",
+ "npc_type": "explorer",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "travel_distance",
+   "target": "minecraft:air",
+   "count": 50000
+  }
+ ],
+ "rewards": {
+  "quest_points": 150,
+  "reputation": 25,
+  "bonus_xp": 800
+ },
+ "dialogue": {
+  "description": "Cincuenta mil bloques. El horizonte huye y tú lo persigues. Este viaje va más allá de lo conocido.",
+  "accept": "¡CINCUENTA MIL BLOQUES! El viaje con el que todos sueñan. ¡Perseguiré el horizonte hasta el fin del mundo!",
+  "decline": "Cincuenta mil bloques... hasta las leyendas tienen límites. Necesito pensarlo.",
+  "in_progress": "El mundo no se acaba nunca: biomas, maravillas y peligros nuevos a cada paso. ¡Estás cambiando lo que significa explorar!",
+  "complete": "¡CINCUENTA MIL BLOQUES! Tus huellas van de una punta a otra de la creación. ¡Eres quien persigue el HORIZONTE, una leyenda viva!"
+ }
+}

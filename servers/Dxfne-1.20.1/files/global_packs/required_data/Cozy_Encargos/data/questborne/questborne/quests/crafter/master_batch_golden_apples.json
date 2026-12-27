@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/master_batch_golden_apples",
+ "npc_type": "crafter",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:golden_apple",
+   "count": {
+    "min": 4,
+    "max": 8
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 100,
+  "reputation": 20,
+  "bonus_xp": 500
+ },
+ "dialogue": {
+  "description": "El ejército parte y los médicos necesitan muchas manzanas doradas: fruta cubierta de oro y magia curativa, el último recurso contra las heridas.",
+  "accept": "Una reserva de manzanas doradas. Bañaré en oro hasta la última.",
+  "decline": "Tanto oro me dejaría sin fuerzas. Tengo que decir que no.",
+  "in_progress": "Cada manzana debe quedar totalmente cubierta. Un hueco en el oro y la magia se escapa como agua de una taza rota.",
+  "complete": "Cajas y cajas de manzanas relucientes. Salvarán muchísimas vidas. Has servido al reino con honor."
+ }
+}

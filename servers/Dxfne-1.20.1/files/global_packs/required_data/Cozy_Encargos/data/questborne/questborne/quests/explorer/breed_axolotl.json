@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/breed_axolotl",
+ "npc_type": "explorer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "breed",
+   "entity": "minecraft:axolotl",
+   "count": {
+    "min": 2,
+    "max": 4
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 15,
+  "reputation": 10,
+  "bonus_xp": 150
+ },
+ "dialogue": {
+  "description": "Los ajolotes viven en las pozas más profundas y oscuras: adorables, pero grandes cazadores. Encuéntralos y críalos con peces tropicales.",
+  "accept": "¡Ajolotes! Bajaré a buscar una pareja.",
+  "decline": "Buscar ajolotes en la oscuridad me parece muy arriesgado ahora.",
+  "in_progress": "Aparecen en cuevas sumergidas. Necesitarás cubos con peces tropicales. Y paciencia.",
+  "complete": "¡Crías de ajolote! ¿A que son adorables? Serán grandes guardianes de las profundidades. ¡Un logro poco común!"
+ }
+}

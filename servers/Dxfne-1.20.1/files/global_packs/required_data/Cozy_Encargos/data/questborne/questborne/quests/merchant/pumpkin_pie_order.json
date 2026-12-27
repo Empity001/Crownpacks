@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/pumpkin_pie_order",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:pumpkin_pie",
+   "count": {
+    "min": 8,
+    "max": 16
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 16,
+  "reputation": 4,
+  "bonus_xp": 50
+ },
+ "dialogue": {
+  "description": "Un noble ha pedido pasteles de calabaza para su banquete de otoño y paga una locura. Solo falta que alguien los haga: yo sé vender, no hornear.",
+  "accept": "Prepararé los pasteles de calabaza.",
+  "decline": "Hazte tú los pasteles.",
+  "in_progress": "El banquete se acerca. Sin pasteles no hay pago, ¡y sin pago no hay mercader feliz!",
+  "complete": "¡Dorados y perfectos! El noble me felicitará... a MÍ. Pero tú tendrás monedas, que es mejor."
+ }
+}

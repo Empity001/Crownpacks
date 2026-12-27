@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/emerald_treasury",
+ "npc_type": "merchant",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:emerald",
+   "count": {
+    "min": 64,
+    "max": 64
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 100,
+  "reputation": 20,
+  "bonus_xp": 500
+ },
+ "dialogue": {
+  "description": "El Gran Gremio de Mercaderes crea una reserva de moneda y necesita 64 esmeraldas. Cambiará el comercio de todo el continente.",
+  "accept": "Reuniré la reserva de esmeraldas.",
+  "decline": "Sesenta y cuatro esmeraldas es demasiado para mí.",
+  "in_progress": "Comercia, cava o regatea, pero necesito sesenta y cuatro. ¡Se acaba el plazo!",
+  "complete": "¡Reserva completa! El comercio será estable durante generaciones, y nuestros nombres sonarán en todos los mercados."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "questborne:explorer/ocean_explorer",
+ "npc_type": "explorer",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:nautilus_shell",
+   "count": {
+    "min": 2,
+    "max": 3
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 33,
+  "reputation": 8,
+  "bonus_xp": 95
+ },
+ "dialogue": {
+  "description": "El océano guarda misterios que casi nadie ve. Las conchas de nautilo se pescan o las llevan los ahogados; yo las colecciono.",
+  "accept": "¡Conchas de nautilo! Buscaré por la costa y me encargaré de los ahogados.",
+  "decline": "El océano no es lo mío. Por ahora, tierra firme.",
+  "in_progress": "Prueba a pescar en el mar o a cazar ahogados de noche. Son raras, pero la paciencia tiene premio.",
+  "complete": "¡Conchas de nautilo! Son preciosas. Las añadiré a mi colección de maravillas del mar."
+ }
+}

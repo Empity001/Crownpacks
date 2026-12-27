@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_ghast_tears",
+ "npc_type": "gatherer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:ghast_tear",
+   "count": {
+    "min": 3,
+    "max": 5
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 50,
+  "reputation": 12,
+  "bonus_xp": 200
+ },
+ "dialogue": {
+  "description": "Lágrimas de ghast: la tristeza hecha cristal de esos seres del Nether. Son la clave de las pociones de regeneración. Pocos pueden conseguirlas. ¿Y tú?",
+  "accept": "Callaré a unos cuantos ghasts.",
+  "decline": "Esos gritos me dan pesadillas.",
+  "in_progress": "Los ghasts flotan sobre mares de lava, y la lágrima puede caer dentro. Es complicado, pero confío en ti.",
+  "complete": "Lágrimas de ghast... frías como el hielo. Las pociones de regeneración salvarán vidas gracias a tu valor."
+ }
+}

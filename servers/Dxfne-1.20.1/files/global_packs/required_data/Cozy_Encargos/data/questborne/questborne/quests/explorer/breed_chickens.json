@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/breed_chickens",
+ "npc_type": "explorer",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "breed",
+   "entity": "minecraft:chicken",
+   "count": {
+    "min": 4,
+    "max": 6
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 3,
+  "bonus_xp": 30
+ },
+ "dialogue": {
+  "description": "Las gallinas no son muy glamurosas, pero sus huevos han salvado del hambre a muchos viajeros. Ayuda a ampliar un gallinero.",
+  "accept": "¡Gallinas! Me sobran semillas, así que vamos a llenar ese gallinero.",
+  "decline": "Hoy prefiero no lidiar con plumas y cacareos.",
+  "in_progress": "¿Cómo van las gallinas? ¡Se crían rápido en cuanto empiezas!",
+  "complete": "¡Maravilloso! Ese gallinero está lleno de vida. ¡Huevos frescos para todos!"
+ }
+}

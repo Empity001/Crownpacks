@@ -1,0 +1,16 @@
+{
+"block.ecologics.coconut_hanging_sign": "Cartel colgante de palmera",
+"block.ecologics.coconut_wall_hanging_sign": "Cartel colgante de palmera",
+"block.ecologics.walnut_hanging_sign": "Cartel colgante de nogal",
+"block.ecologics.walnut_wall_hanging_sign": "Cartel colgante de nogal",
+"block.ecologics.azalea_hanging_sign": "Cartel colgante de azalea",
+"block.ecologics.azalea_wall_hanging_sign": "Cartel colgante de azalea",
+"block.ecologics.flowering_azalea_hanging_sign": "Cartel colgante de azalea florecida",
+"block.ecologics.flowering_azalea_wall_hanging_sign": "Cartel colgante de azalea florecida",
+"tag.item.ecologics.azalea_logs": "Troncos de azalea",
+"tag.item.ecologics.coconut_logs": "Troncos de coco",
+"tag.item.ecologics.flowering_azalea_logs": "Troncos de azalea florida",
+"tag.item.ecologics.penguin_tempt_items": "Temptables de pingüino",
+"tag.item.ecologics.squirrel_tempt_items": "Temptables de ardilla",
+"tag.item.ecologics.walnut_logs": "Troncos de nuez"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/creeper_demolition",
+ "npc_type": "hunter",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:creeper",
+   "count": {
+    "min": 10,
+    "max": 15
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 20,
+  "reputation": 5,
+  "bonus_xp": 60
+ },
+ "dialogue": {
+  "description": "Dicen que hay un nido de creepers bajo tierra y que las explosiones abren socavones cerca de la aldea. Hace falta alguien valiente.",
+  "accept": "¿Un nido de creepers? Peligroso, pero me apunto.",
+  "decline": "Me gusta conservar todas las partes del cuerpo. Paso.",
+  "in_progress": "El suelo sigue temblando. Ese nido no está vacío.",
+  "complete": "¡Has vuelto de una pieza! Sinceramente, me sorprende. Bien ganada, esta recompensa."
+ }
+}

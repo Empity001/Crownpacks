@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_enchanting_table",
+ "npc_type": "crafter",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:enchanting_table",
+   "count": {
+    "min": 1,
+    "max": 1
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 50,
+  "reputation": 12,
+  "bonus_xp": 200
+ },
+ "dialogue": {
+  "description": "La academia arcana ha encargado una mesa de encantamientos: base de obsidiana, diamantes incrustados y un libro. Aquí la artesanía se encuentra con la magia.",
+  "accept": "Una mesa de encantamientos. Acepto el reto.",
+  "decline": "Trabajar con obsidiana y diamantes es demasiado para mí ahora.",
+  "in_progress": "Los diamantes deben encajar perfectos en la obsidiana. Una gema suelta y los encantamientos se dispersan como pájaros asustados.",
+  "complete": "El aire vibra a su alrededor. Ya se nota la magia. La academia estará en deuda contigo."
+ }
+}

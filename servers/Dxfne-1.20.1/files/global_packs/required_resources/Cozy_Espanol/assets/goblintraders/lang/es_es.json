@@ -1,0 +1,17 @@
+{
+"entity.goblintraders.goblin_trader": "Comerciante de Goblin",
+"item.goblintraders.goblin_trader_spawn_egg": "Generador de comerciante de Goblin",
+"item.goblintraders.vein_goblin_trader_spawn_egg": "Generador de comerciante de Goblin de Vein",
+"mob_spawner.type.zombie": "Zombi",
+"mob_spawner.type.skeleton": "Esqueleto",
+"mob_spawner.type.creeper": "Creeper",
+"item.minecraft.potion.effect.haste": "Poción de Haste",
+"item.minecraft.potion.effect.absorption": "Poción de Absorption",
+"item.minecraft.potion.effect.dolphins_grace": "Poción de Grace de delfines",
+"item.minecraft.splash_potion.effect.haste": "Poción de salpicadura de Haste",
+"item.minecraft.splash_potion.effect.absorption": "Poción de salpicadura de Absorption",
+"item.minecraft.splash_potion.effect.dolphins_grace": "Poción de salpicadura de Grace de delfines",
+"item.minecraft.lingering_potion.effect.haste": "Poción persistente de Haste",
+"item.minecraft.lingering_potion.effect.absorption": "Poción persistente de Absorption",
+"item.minecraft.lingering_potion.effect.dolphins_grace": "Poción persistente de Grace de delfines"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_wither_skeleton_skulls",
+ "npc_type": "gatherer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:wither_skeleton_skull",
+   "count": {
+    "min": 1,
+    "max": 2
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 50,
+  "reputation": 12,
+  "bonus_xp": 200
+ },
+ "dialogue": {
+  "description": "Calaveras de esqueleto del Wither, el botín más raro de los esqueletos más peligrosos del Nether. Las colecciono como... trofeos.",
+  "accept": "Esos esqueletos no me asustan.",
+  "decline": "Me superan esos esqueletos.",
+  "in_progress": "Sé que salen poquísimas, pero una espada con saqueo ayuda. Sigue por los pasillos de la fortaleza.",
+  "complete": "¡Una calavera! ¿Sabes lo rara que es? Hay quien pasa días y vuelve con las manos vacías. Tienes una suerte de leyenda."
+ }
+}

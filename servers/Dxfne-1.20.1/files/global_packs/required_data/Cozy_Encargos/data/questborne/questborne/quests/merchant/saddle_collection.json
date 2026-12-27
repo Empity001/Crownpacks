@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/saddle_collection",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:saddle",
+   "count": {
+    "min": 3,
+    "max": 5
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 38,
+  "reputation": 9,
+  "bonus_xp": 130
+ },
+ "dialogue": {
+  "description": "Un regimiento necesita monturas de las buenas. No se pueden fabricar, así que escasean, y lo que escasea da dinero.",
+  "accept": "Buscaré las monturas.",
+  "decline": "Son demasiado raras para darlas.",
+  "in_progress": "Mazmorras, fortalezas, pesca... aparecen en sitios extraños. ¡Sigue buscando!",
+  "complete": "¡Todas de primera! Equiparán a sus mejores jinetes. Y yo, mis cofres. Excelente."
+ }
+}

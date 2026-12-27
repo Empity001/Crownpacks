@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_torches",
+ "npc_type": "crafter",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:torch",
+   "count": {
+    "min": 32,
+    "max": 64
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 2,
+  "bonus_xp": 35
+ },
+ "dialogue": {
+  "description": "Las minas necesitan luz y los caminos se quedan a oscuras de noche. Hazme unas antorchas para espantar las sombras.",
+  "accept": "Tendrás esas antorchas bien encendidas.",
+  "decline": "Hoy prefiero no mancharme de carbón.",
+  "in_progress": "No racanees con el carbón. Una antorcha floja es peor que ninguna.",
+  "complete": "Arderán mucho tiempo. La aldea dormirá más tranquila esta noche."
+ }
+}

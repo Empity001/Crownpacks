@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/vindicator_strike",
+ "npc_type": "hunter",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:vindicator",
+   "count": {
+    "min": 5,
+    "max": 10
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 30,
+  "reputation": 7,
+  "bonus_xp": 85
+ },
+ "dialogue": {
+  "description": "Los vindicadores son la fuerza bruta de los illagers: rápidos y con hacha. Emboscan a las patrullas en el camino del bosque.",
+  "accept": "¿Locos con hachas? Verán lo que es pelear.",
+  "decline": "Corren hacia ti con hachas. Elijo vivir.",
+  "in_progress": "El camino del bosque sigue siendo peligroso. Hay más en la mansión.",
+  "complete": "Sus hachas quedaron melladas con tus golpes. Magistral."
+ }
+}

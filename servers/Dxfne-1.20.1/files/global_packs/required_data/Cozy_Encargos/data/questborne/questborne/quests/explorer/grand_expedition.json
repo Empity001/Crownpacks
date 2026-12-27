@@ -1,0 +1,27 @@
+{
+ "id": "questborne:explorer/grand_expedition",
+ "npc_type": "explorer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "travel_distance",
+   "target": "minecraft:air",
+   "count": 10000
+  }
+ ],
+ "rewards": {
+  "quest_points": 50,
+  "reputation": 12,
+  "bonus_xp": 200
+ },
+ "dialogue": {
+  "description": "Diez mil bloques. Un viaje de leyenda: biomas que nunca has visto y peligros que ni imaginas. Eso es explorar de verdad.",
+  "accept": "¡Diez mil bloques! Para esto me he preparado. ¡Nada me detendrá!",
+  "decline": "Diez mil bloques... abruma. Todavía no.",
+  "in_progress": "Es un viaje enorme. Paso a paso: hasta el camino más largo es solo una serie de huellas.",
+  "complete": "¡DIEZ MIL BLOQUES! Has caminado más que mucha gente en toda su vida. ¡Este viaje pasará a la historia!"
+ }
+}

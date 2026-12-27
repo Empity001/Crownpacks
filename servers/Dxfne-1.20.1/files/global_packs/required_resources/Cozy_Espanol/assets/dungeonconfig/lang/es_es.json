@@ -1,0 +1,18 @@
+{
+"dungeonconfig.config.category.general": "General",
+"dungeonconfig.config.category.appearance": "Apariencia",
+"dungeonconfig.screen.open": "Abrir",
+"dungeonconfig.screen.search.hint": "Buscar ajustes...",
+"dungeonconfig.screen.save": "Guardar",
+"dungeonconfig.screen.back": "Volver",
+"dungeonconfig.screen.reset": "Reiniciar",
+"dungeonconfig.screen.text.empty": "Vacío",
+"dungeonconfig.screen.detail.default": "Por defecto",
+"dungeonconfig.screen.detail.options": "Opciones",
+"dungeonconfig.screen.value.on": "Encendido",
+"dungeonconfig.screen.value.off": "Apagado",
+"dungeonconfig.screen.key.enter": "Entrar",
+"dungeonconfig.screen.key.backspace": "Retroceso",
+"dungeonconfig.screen.confirm.discard": "Descartar",
+"dungeonconfig.screen.ffmpeg.download": "Descargar"
+}

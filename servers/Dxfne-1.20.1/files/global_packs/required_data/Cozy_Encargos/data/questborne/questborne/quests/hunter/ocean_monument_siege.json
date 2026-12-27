@@ -1,0 +1,38 @@
+{
+ "id": "questborne:hunter/ocean_monument_siege",
+ "npc_type": "hunter",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:guardian",
+   "count": {
+    "min": 25,
+    "max": 35
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:elder_guardian",
+   "count": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 72,
+  "reputation": 16,
+  "bonus_xp": 340
+ },
+ "dialogue": {
+  "description": "Asedio completo al monumento: todos los guardianes y los ancianos. La mejor cacería submarina. Lleva tu mejor equipo.",
+  "accept": "¿El monumento entero? El océano no sabrá qué le ha pasado.",
+  "decline": "¿Tres ancianos y decenas de guardianes? Necesito un submarino.",
+  "in_progress": "Los rayos del monumento siguen activos. Resiste la fatiga.",
+  "complete": "Un monumento entero, conquistado en solitario. Los mares se inclinan ante ti."
+ }
+}

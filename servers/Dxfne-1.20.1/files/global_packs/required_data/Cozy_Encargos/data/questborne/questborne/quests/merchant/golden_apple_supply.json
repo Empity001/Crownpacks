@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/golden_apple_supply",
+ "npc_type": "merchant",
+ "rarity": "rare",
+ "reputation_required": 400,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:golden_apple",
+   "count": {
+    "min": 8,
+    "max": 16
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 42,
+  "reputation": 9,
+  "bonus_xp": 130
+ },
+ "dialogue": {
+  "description": "Un alquimista rico cree que las manzanas doradas dan la eterna juventud. Tonterías, claro, pero su dinero es muy real.",
+  "accept": "Haré manzanas doradas para el alquimista.",
+  "decline": "El oro está mejor en lingotes.",
+  "in_progress": "El alquimista se impacienta. Por lo visto, la inmortalidad no puede esperar. ¿Quién lo diría?",
+  "complete": "¡Relucientes! Tendrá experimentos para meses. Y nosotros, meses de pagos. Brillante."
+ }
+}

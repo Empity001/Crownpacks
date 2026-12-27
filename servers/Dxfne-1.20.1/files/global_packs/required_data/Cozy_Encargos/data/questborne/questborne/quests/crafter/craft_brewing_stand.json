@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_brewing_stand",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:brewing_stand",
+   "count": {
+    "min": 1,
+    "max": 2
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 12,
+  "reputation": 9,
+  "bonus_xp": 140
+ },
+ "dialogue": {
+  "description": "El alquimista necesita un soporte para pociones: núcleo de vara de blaze y base de roca. La vara debe dar calor sin quemar la piedra.",
+  "accept": "Vara de blaze y roca. Uniré fuego y piedra.",
+  "decline": "Trabajar con varas de blaze es peligroso. Esta vez paso.",
+  "in_progress": "Pon la vara justo en el centro. Si se desvía, el calor arruina todas las pociones.",
+  "complete": "Equilibrio perfecto entre fuego y piedra. De aquí saldrán pociones de leyenda."
+ }
+}

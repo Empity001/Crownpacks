@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/cooked_beef_order",
+ "npc_type": "merchant",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:cooked_beef",
+   "count": {
+    "min": 20,
+    "max": 32
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 12,
+  "reputation": 3,
+  "bonus_xp": 35
+ },
+ "dialogue": {
+  "description": "Mañana pasa una caravana de mineros y ha encargado provisiones. Necesito mucha ternera asada. Los mineros con hambre pagan el doble.",
+  "accept": "Te conseguiré la carne.",
+  "decline": "Busca a otro proveedor.",
+  "in_progress": "Los mineros están al llegar. ¡No me dejes con las manos vacías!",
+  "complete": "¡Perfecta! En su punto. Ellos contentos y yo también. Tu pago, como prometí."
+ }
+}

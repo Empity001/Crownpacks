@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_lodestone",
+ "npc_type": "crafter",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:lodestone",
+   "count": {
+    "min": 1,
+    "max": 1
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 65,
+  "reputation": 15,
+  "bonus_xp": 320
+ },
+ "dialogue": {
+  "description": "El gremio de navegantes necesita una magnetita: un lingote de netherita dentro de piedra cincelada, capaz de atraer las brújulas desde cualquier dimensión.",
+  "accept": "Una magnetita. Forjaré un punto al que respondan todas las brújulas.",
+  "decline": "Trabajar la netherita así exige más preparación.",
+  "in_progress": "El núcleo debe imantarse mientras colocas la piedra. Si se enfría antes, pierde la atracción.",
+  "complete": "Acerca una brújula... ¿ves cómo se orienta? Los navegantes no volverán a perderse."
+ }
+}

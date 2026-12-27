@@ -1,0 +1,11 @@
+{
+"config.item-descriptions.block_descriptions_title": "Bloques",
+"config.item-descriptions.hint.color": "Color de Hint",
+"config.item-descriptions.style.color": "Color de Tooltip",
+"config.item-descriptions.spawn_eggs_show_entity": "Entidad de their de show de generadores",
+"config.item-descriptions.entity_descriptions_title": "Entidades",
+"config.item-descriptions.plugins_title": "Entidades de bloques",
+"config.item-descriptions.style_title": "Estilo",
+"config.item-descriptions.title": "Objetos",
+"config.item-descriptions.effect_descriptions_title": "Efectos"
+}

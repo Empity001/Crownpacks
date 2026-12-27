@@ -1,0 +1,38 @@
+{
+ "id": "questborne:hunter/night_watch",
+ "npc_type": "hunter",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:zombie",
+   "count": {
+    "min": 8,
+    "max": 12
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:skeleton",
+   "count": {
+    "min": 5,
+    "max": 8
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 16,
+  "reputation": 4,
+  "bonus_xp": 50
+ },
+ "dialogue": {
+  "description": "Necesito a alguien para la guardia nocturna. De noche rondan zombis y esqueletos. Ocúpate de lo que salga de las sombras.",
+  "accept": "Esta noche vigilo yo. No pasará nada.",
+  "decline": "Necesito dormir, lo siento.",
+  "in_progress": "La noche no ha terminado. Mantén los ojos abiertos.",
+  "complete": "Amanece y sigues en pie. Así me gusta."
+ }
+}

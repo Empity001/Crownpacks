@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/cookie_crate",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:cookie",
+   "count": {
+    "min": 32,
+    "max": 64
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 15,
+  "reputation": 4,
+  "bonus_xp": 45
+ },
+ "dialogue": {
+  "description": "Se acerca la fiesta infantil y todos los padres quieren galletas. Ayúdame y repartimos al cincuenta. Bueno, sesenta y cuarenta. A mi favor. Negocios son negocios.",
+  "accept": "Hornearé galletas para la fiesta.",
+  "decline": "Lo mío es la aventura, no el horno.",
+  "in_progress": "¡La fiesta está al caer! ¡No puedo presentarme sin galletas!",
+  "complete": "¡Solo el olor ya vale oro! Habrá cola. Aquí tienes tu cuarenta por ciento. Un trato es un trato."
+ }
+}

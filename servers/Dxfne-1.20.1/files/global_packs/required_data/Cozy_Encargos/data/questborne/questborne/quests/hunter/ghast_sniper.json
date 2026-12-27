@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/ghast_sniper",
+ "npc_type": "hunter",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:ghast",
+   "count": {
+    "min": 5,
+    "max": 8
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 40,
+  "reputation": 9,
+  "bonus_xp": 130
+ },
+ "dialogue": {
+  "description": "Los ghasts dominan el cielo del Nether: lloran, gritan y lanzan bolas de fuego. Necesito a alguien con buena puntería.",
+  "accept": "¿Blancos voladores sobre un infierno de lava? Nací para esto.",
+  "decline": "Esquivar fuego sobre lava no es mi estilo.",
+  "in_progress": "El cielo sigue gritando. Esos ghasts no caerán solos.",
+  "complete": "Cada disparo, en el blanco. Podrías dar clases de puntería a un esqueleto."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/zombie_villager_mercy",
+ "npc_type": "hunter",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:zombie_villager",
+   "count": {
+    "min": 5,
+    "max": 10
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 22,
+  "reputation": 5,
+  "bonus_xp": 65
+ },
+ "dialogue": {
+  "description": "Los aldeanos infectados... ya no hay cura para ellos. Es un acto de compasión lo que te pido. Dales paz.",
+  "accept": "Es triste, pero alguien tiene que hacerlo.",
+  "decline": "No... no puedo. Eran personas.",
+  "in_progress": "Sé que es duro. Pero están sufriendo. Termina lo que empezaste.",
+  "complete": "Descansad, viejos amigos. Hoy has hecho algo bueno. Difícil, pero bueno."
+ }
+}

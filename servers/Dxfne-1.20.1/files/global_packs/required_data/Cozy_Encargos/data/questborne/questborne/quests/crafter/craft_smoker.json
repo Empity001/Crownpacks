@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_smoker",
+ "npc_type": "crafter",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:smoker",
+   "count": {
+    "min": 2,
+    "max": 4
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 10,
+  "reputation": 5,
+  "bonus_xp": 65
+ },
+ "dialogue": {
+  "description": "El gremio de carniceros ha encargado ahumadores para su nuevo local. Buena madera y buena ventilación.",
+  "accept": "Ahumadores para los carniceros. Sé cómo hacerlos bien.",
+  "decline": "Los carniceros pueden esperar un poco más.",
+  "in_progress": "La madera debe repartir el humo por igual. Si no, la carne se cura mal.",
+  "complete": "Ahora curarán la carne en la mitad de tiempo. Buena obra, buenos resultados."
+ }
+}

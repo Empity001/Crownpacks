@@ -1,0 +1,19 @@
+{
+ "type": "lithostitched:add_template_pool_elements",
+ "predicate": {
+  "type": "lithostitched:mod_loaded",
+  "mod_id": "t_and_t"
+ },
+ "template_pools": "kaisyn:village/meadow_swiss/houses",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:legacy_single_pool_element",
+    "location": "bountiful:village/common/bounty_gazebo",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

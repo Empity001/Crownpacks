@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/ghast_tear_trade",
+ "npc_type": "merchant",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:ghast_tear",
+   "count": {
+    "min": 3,
+    "max": 6
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 45,
+  "reputation": 10,
+  "bonus_xp": 170
+ },
+ "dialogue": {
+  "description": "Lágrimas de ghast, el ingrediente más raro. Los nobles pagan locuras por un frasco de curación. ¿El truco? Hay que hacer llorar a un ghast.",
+  "accept": "Conseguiré lágrimas de ghast.",
+  "decline": "Pelear con ghasts es un suicidio, no un negocio.",
+  "in_progress": "Los alquimistas esperan. Las lágrimas no se recogen solas, por desgracia.",
+  "complete": "Tristeza hecha cristal. Los alquimistas harán milagros. Admiro tu valor en el Nether."
+ }
+}

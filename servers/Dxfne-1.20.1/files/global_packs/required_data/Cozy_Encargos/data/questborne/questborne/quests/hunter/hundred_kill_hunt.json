@@ -1,0 +1,46 @@
+{
+ "id": "questborne:hunter/hundred_kill_hunt",
+ "npc_type": "hunter",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:zombie",
+   "count": {
+    "min": 30,
+    "max": 40
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:skeleton",
+   "count": {
+    "min": 30,
+    "max": 40
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:creeper",
+   "count": {
+    "min": 15,
+    "max": 20
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 60,
+  "reputation": 14,
+  "bonus_xp": 280
+ },
+ "dialogue": {
+  "description": "La Cacería de los Cien, una tradición entre veteranos: vencer a un montón de criaturas hostiles. Aquí cuenta la cantidad.",
+  "accept": "La Cacería de los Cien. Tenía ganas de demostrar lo que valgo.",
+  "decline": "Son... muchísimas. Hasta para mí.",
+  "in_progress": "Tu espada ya debe de estar mellada. Sigue contando.",
+  "complete": "¡Cacería completada! Tu nombre entra en una lista muy corta."
+ }
+}

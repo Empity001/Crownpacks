@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/wither_skeleton_collector",
+ "npc_type": "hunter",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:wither_skeleton",
+   "count": {
+    "min": 10,
+    "max": 18
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 50,
+  "reputation": 12,
+  "bonus_xp": 200
+ },
+ "dialogue": {
+  "description": "Esqueletos del Wither: altísimos, con espada de piedra y un efecto que devora la vida. Los pasillos de la fortaleza están llenos.",
+  "accept": "¿En los pasillos de la fortaleza? Un buen reto.",
+  "decline": "Solo ese efecto ya me hace dudar.",
+  "in_progress": "Aún se oyen sus pasos. No dejes que te acorralen.",
+  "complete": "Un botín de huesos quemados. Si cayó alguna calavera, quédatela. Te la has ganado."
+ }
+}

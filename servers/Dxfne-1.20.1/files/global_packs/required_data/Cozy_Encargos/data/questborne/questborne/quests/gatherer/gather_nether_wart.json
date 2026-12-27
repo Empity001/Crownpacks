@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/gather_nether_wart",
+ "npc_type": "gatherer",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:nether_wart",
+   "count": {
+    "min": 16,
+    "max": 24
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 25,
+  "reputation": 6,
+  "bonus_xp": 75
+ },
+ "dialogue": {
+  "description": "Toda buena poción empieza con verruga infernal. Crece en las fortalezas sobre arena de almas: roja, rugosa y con olor a azufre.",
+  "accept": "Asaltaré el huerto de una fortaleza.",
+  "decline": "Las fortalezas son un suicidio.",
+  "in_progress": "Sé que son peligrosas, pero no hay sustituto para la verruga. Sigo contando contigo.",
+  "complete": "¡Ese olor inconfundible! Horrible de oler, maravillosa para pociones. Todos los alquimistas te deberán una."
+ }
+}

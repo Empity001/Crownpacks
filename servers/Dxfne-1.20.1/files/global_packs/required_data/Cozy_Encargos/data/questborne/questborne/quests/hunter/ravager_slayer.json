@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/ravager_slayer",
+ "npc_type": "hunter",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:ravager",
+   "count": {
+    "min": 2,
+    "max": 4
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 35,
+  "reputation": 8,
+  "bonus_xp": 100
+ },
+ "dialogue": {
+  "description": "Devastadores: máquinas de asedio vivientes con cuernos como arietes. Uno solo derriba una casa. Necesito mucho valor.",
+  "accept": "Cuanto más grandes, más fácil acertar. Me apunto.",
+  "decline": "Prefiero que no me aplasten hoy.",
+  "in_progress": "Esas bestias siguen sueltas. Ve de frente.",
+  "complete": "¡Los derribaste como si nada! Recuérdame que no te haga enfadar."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "questborne:explorer/end_explorer",
+ "npc_type": "explorer",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:chorus_fruit",
+   "count": {
+    "min": 16,
+    "max": 24
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 70,
+  "reputation": 16,
+  "bonus_xp": 350
+ },
+ "dialogue": {
+  "description": "En las islas exteriores del End crecen enormes plantas de chorus. Trae su fruta: al comerla te teletransporta al azar, muy útil en un apuro.",
+  "accept": "¡Las islas del End! Cruzaré el vacío y recogeré fruta de esos árboles extraños.",
+  "decline": "El End es demasiado raro y peligroso para mí ahora.",
+  "in_progress": "Busca el portal tras vencer al dragón. Las islas están llenas de plantas de chorus. ¡Rómpelas desde abajo!",
+  "complete": "¡Fruta de chorus! Estos bocados morados llevan dentro el tejido del espacio. No cualquiera va al End a por provisiones."
+ }
+}

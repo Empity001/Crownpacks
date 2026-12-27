@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/emerald_exchange",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:emerald",
+   "count": {
+    "min": 12,
+    "max": 24
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 30,
+  "reputation": 7,
+  "bonus_xp": 85
+ },
+ "dialogue": {
+  "description": "Las esmeraldas son la moneda de los aldeanos, y tengo a alguien que las paga por encima del mercado. Pero primero las necesito.",
+  "accept": "Conseguiré las esmeraldas.",
+  "decline": "Mis esmeraldas se quedan conmigo, gracias.",
+  "in_progress": "La oferta caduca pronto. ¡Cada momento sin esmeraldas es dinero perdido!",
+  "complete": "¡Verde perfecto! El margen es extraordinario. Toma, tu parte es más que justa."
+ }
+}

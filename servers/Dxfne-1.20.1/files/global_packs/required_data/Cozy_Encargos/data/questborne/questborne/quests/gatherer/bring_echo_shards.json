@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_echo_shards",
+ "npc_type": "gatherer",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:echo_shard",
+   "count": {
+    "min": 4,
+    "max": 6
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 70,
+  "reputation": 16,
+  "bonus_xp": 350
+ },
+ "dialogue": {
+  "description": "Los fragmentos de eco vibran con la oscuridad profunda. Solo están en las ciudades antiguas, vigiladas por el Warden, un horror ciego que caza por el sonido.",
+  "accept": "Sé moverme sin hacer ruido.",
+  "decline": "No vale la pena meterse con el Warden.",
+  "in_progress": "Agáchate. No rompas bloques cerca del sculk. No corras. No hagas ruido. Si lo haces, te encontrará.",
+  "complete": "Vibran en mis manos con una frecuencia de lo más hondo del mundo. Has caminado por donde casi nadie se atreve."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_redstone",
+ "npc_type": "gatherer",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:redstone",
+   "count": {
+    "min": 32,
+    "max": 48
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 22,
+  "reputation": 6,
+  "bonus_xp": 70
+ },
+ "dialogue": {
+  "description": "Una amiga inventora está montando un aparato con pistones, repetidores y comparadores. Necesita polvo de redstone a puñados. Hay que cavar muy hondo.",
+  "accept": "Bajaré hasta el fondo.",
+  "decline": "Es muy peligroso ahí abajo.",
+  "in_progress": "Mi amiga se impacienta: sin redstone no puede terminar su máquina.",
+  "complete": "¡Polvo rojo! Mira cómo brilla. Se va a poner contentísima. Dice que la máquina hará la mitad del trabajo de la granja."
+ }
+}

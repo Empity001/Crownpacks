@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/slime_cleanup",
+ "npc_type": "hunter",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:slime",
+   "count": {
+    "min": 10,
+    "max": 20
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 3,
+  "bonus_xp": 30
+ },
+ "dialogue": {
+  "description": "Salen slimes de cada cueva y pantano. Qué asco. Aplasta todos los que puedas; los grandes cuentan igual que los pequeños.",
+  "accept": "¿Aplastar slimes? Facilísimo.",
+  "decline": "Acabo de limpiar mi armadura, lo siento.",
+  "in_progress": "Aún oigo ese ruido viscoso. Quedan slimes.",
+  "complete": "¡Ja! Vienes hasta arriba de baba, pero hecho está. Aquí tienes tu paga."
+ }
+}

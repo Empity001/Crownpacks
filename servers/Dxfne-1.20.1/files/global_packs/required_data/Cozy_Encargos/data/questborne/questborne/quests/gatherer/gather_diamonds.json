@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/gather_diamonds",
+ "npc_type": "gatherer",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:diamond",
+   "count": {
+    "min": 6,
+    "max": 12
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 40,
+  "reputation": 10,
+  "bonus_xp": 150
+ },
+ "dialogue": {
+  "description": "Diamantes de verdad. Tengo un encargo importante y necesito gemas de primera para equipo encantado. No acepto sustitutos.",
+  "accept": "Hora de cavar hondo.",
+  "decline": "No vale la pena bajar tanto.",
+  "in_progress": "Mi cliente se impacienta y no quiero perder el encargo. Esos diamantes no saldrán solos.",
+  "complete": "Claridad impecable y un corte magnífico. Mi cliente no se lo va a creer. Trabajo excepcional."
+ }
+}

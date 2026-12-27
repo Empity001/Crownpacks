@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_shield",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 100,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:shield",
+   "count": {
+    "min": 2,
+    "max": 4
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 10,
+  "reputation": 6,
+  "bonus_xp": 58
+ },
+ "dialogue": {
+  "description": "A la guardia de la aldea le faltan gente y equipo. Necesitan escudos de roble y hierro que aguanten una flecha sin astillarse.",
+  "accept": "Escudos para la guardia. Los tendré listos.",
+  "decline": "Ahora tengo otros proyectos en la forja.",
+  "in_progress": "Un escudo vale lo que valga su refuerzo de hierro. No escatimes en el metal.",
+  "complete": "Sólidos y equilibrados. Ahora la guardia podrá resistir. Bien hecho."
+ }
+}

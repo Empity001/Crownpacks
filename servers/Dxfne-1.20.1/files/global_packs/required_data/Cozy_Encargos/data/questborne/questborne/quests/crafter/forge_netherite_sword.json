@@ -1,0 +1,49 @@
+{
+ "id": "questborne:crafter/forge_netherite_sword",
+ "npc_type": "crafter",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": false,
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:netherite_sword",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:netherite_pickaxe",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 140,
+  "reputation": 24,
+  "bonus_xp": 750,
+  "items": [
+   {
+    "item": "minecraft:netherite_ingot",
+    "count": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "count": 4
+   }
+  ]
+ },
+ "dialogue": {
+  "description": "La gran figura del reino necesita espada y pico de netherita. Una para vencer enemigos y otro para conquistar la tierra.",
+  "accept": "Espada y pico de netherita. Herramientas para una leyenda.",
+  "decline": "Forjar dos piezas de netherita pide recursos que aún no tengo.",
+  "in_progress": "La espada debe equilibrarse a un dedo de la guarda, y el pico debe sonar como una campana. Perfección total.",
+  "complete": "La espada canta en el aire y el pico corta la piedra como mantequilla. No son simples herramientas: son parte de quien las lleva. Sublime."
+ }
+}

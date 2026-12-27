@@ -1,0 +1,49 @@
+{
+ "id": "questborne:merchant/ultimate_collection",
+ "npc_type": "merchant",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:nether_star",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:heart_of_the_sea",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:totem_of_undying",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 130,
+  "reputation": 22,
+  "bonus_xp": 700
+ },
+ "dialogue": {
+  "description": "El Coleccionista, con bolsillos sin fondo, quiere una estrella del Nether, un corazón del mar y un tótem. Él lo llama la Trinidad del Poder; yo, la Trinidad de las Ganancias.",
+  "accept": "Reuniré los tres objetos legendarios.",
+  "decline": "Son tres misiones imposibles a la vez.",
+  "in_progress": "El Wither, el fondo del océano y las mansiones. Tres pruebas para tres tesoros.",
+  "complete": "¡La Trinidad completa! El Coleccionista se quedará sin palabras, y mira que habla de su colección. El mejor trato de toda mi vida."
+ }
+}

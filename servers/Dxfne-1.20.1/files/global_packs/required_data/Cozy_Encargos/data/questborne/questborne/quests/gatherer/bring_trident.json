@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_trident",
+ "npc_type": "gatherer",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": false,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:trident",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": false
+  }
+ ],
+ "rewards": {
+  "quest_points": 100,
+  "reputation": 20,
+  "bonus_xp": 500
+ },
+ "dialogue": {
+  "description": "Un tridente, el arma del mismísimo Poseidón. Solo lo sueltan, con mucha suerte, los ahogados que lo llevan. Uno solo lo cambia todo.",
+  "accept": "Cazaré a todos los ahogados del mar.",
+  "decline": "Hay muy pocas probabilidades.",
+  "in_progress": "La paciencia es tu mejor arma. Sigue buscando, sobre todo con tormenta y cerca de ruinas oceánicas.",
+  "complete": "¡Un tridente! Vuela bajo la lluvia, regresa a tu mano y llama al rayo. Un arma de dioses, y me la has traído. Es un honor."
+ }
+}

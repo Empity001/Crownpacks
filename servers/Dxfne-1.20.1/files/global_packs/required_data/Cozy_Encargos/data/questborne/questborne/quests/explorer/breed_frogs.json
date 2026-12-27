@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/breed_frogs",
+ "npc_type": "explorer",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "breed",
+   "entity": "minecraft:frog",
+   "count": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 38,
+  "reputation": 9,
+  "bonus_xp": 130
+ },
+ "dialogue": {
+  "description": "Hay tres tipos de rana según dónde crezcan los renacuajos. Críalas en pantanos y manglares con bolas de slime: su canto llena la noche.",
+  "accept": "¡Ranas en el pantano! Cojo bolas de slime y voy para allá.",
+  "decline": "Chapotear por un pantano no me apetece hoy.",
+  "in_progress": "A las ranas les encantan las bolas de slime. Búscalas en pantanos y manglares.",
+  "complete": "¡Un coro de ranas! Saltando de nenúfar en nenúfar. ¡El pantano está lleno de vida gracias a ti!"
+ }
+}

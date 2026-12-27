@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/tame_parrot",
+ "npc_type": "explorer",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "tame",
+   "entity": "minecraft:parrot",
+   "count": {
+    "min": 1,
+    "max": 2
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 32,
+  "reputation": 7,
+  "bonus_xp": 90
+ },
+ "dialogue": {
+  "description": "En lo profundo de la jungla viven loros de colores. Doma uno con semillas y se posará en tu hombro, avisándote del peligro.",
+  "accept": "¡Un loro! Voy a la jungla con los bolsillos llenos de semillas.",
+  "decline": "La jungla es muy peligrosa para mí ahora. Lo intentaré otro día.",
+  "in_progress": "La jungla es espesa, pero vale la pena. ¡Escucha sus cantos entre las copas!",
+  "complete": "¡Qué compañero tan bonito! Los loros imitan a las criaturas cercanas. Quizá un día te salve la vida."
+ }
+}

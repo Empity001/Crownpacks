@@ -1,0 +1,62 @@
+{
+ "id": "questborne:hunter/dimensions_end",
+ "npc_type": "hunter",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": false,
+ "cooldown": "0h",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:blaze",
+   "count": {
+    "min": 10,
+    "max": 15
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:wither_skeleton",
+   "count": {
+    "min": 10,
+    "max": 15
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:ghast",
+   "count": {
+    "min": 5,
+    "max": 8
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:enderman",
+   "count": {
+    "min": 20,
+    "max": 30
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:ender_dragon",
+   "count": {
+    "min": 1,
+    "max": 1
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 150,
+  "reputation": 25,
+  "bonus_xp": 800
+ },
+ "dialogue": {
+  "description": "El Fin de las Dimensiones, la última prueba del gremio. Limpia la fortaleza del Nether, entra en el End y derrota al dragón.",
+  "accept": "La última prueba. Todo me ha traído hasta aquí.",
+  "decline": "Necesito... más tiempo. Es el final de todas las cacerías.",
+  "in_progress": "Dos dimensiones y enemigos sin fin. La prueba sigue hasta que caiga el dragón.",
+  "complete": "Prueba completada. El Nether tiembla, el End llora y tú sigues en pie. No puedo enseñarte nada más. Adelante, leyenda."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/wither_skeleton_hunt",
+ "npc_type": "explorer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:wither_skeleton",
+   "count": {
+    "min": 8,
+    "max": 12
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 45,
+  "reputation": 10,
+  "bonus_xp": 170
+ },
+ "dialogue": {
+  "description": "Los esqueletos del Wither rondan las fortalezas del Nether: altos, oscuros y peligrosos. Su toque marchita la vida. Dales caza.",
+  "accept": "Dan miedo, pero alguien tiene que hacerlo. ¡Limpiaré esos pasillos!",
+  "decline": "Prefiero evitar ese efecto por ahora.",
+  "in_progress": "Quédate en los pasillos y vendrán a ti. Escudo en alto: pegan fuerte y su efecto es terrible.",
+  "complete": "¡Has vencido a los esqueletos del Wither! Las fortalezas son un poco más seguras gracias a ti."
+ }
+}

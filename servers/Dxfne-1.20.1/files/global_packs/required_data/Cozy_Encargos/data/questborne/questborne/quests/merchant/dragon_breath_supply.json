@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/dragon_breath_supply",
+ "npc_type": "merchant",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:dragon_breath",
+   "count": {
+    "min": 3,
+    "max": 6
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 55,
+  "reputation": 13,
+  "bonus_xp": 240
+ },
+ "dialogue": {
+  "description": "Aliento de dragón, embotellado de los ataques del Dragón del End. Los alquimistas pagan precios absurdos por él.",
+  "accept": "Me enfrentaré al dragón y embotellaré su aliento.",
+  "decline": "Acercarse tanto a un dragón es una locura.",
+  "in_progress": "¡Frascos preparados! Cuando el dragón sople, recoge la niebla morada. Fácil en teoría.",
+  "complete": "¡Aliento de dragón embotellado! Gira ahí dentro como una tormenta. Los alquimistas pagarán lo que sea."
+ }
+}

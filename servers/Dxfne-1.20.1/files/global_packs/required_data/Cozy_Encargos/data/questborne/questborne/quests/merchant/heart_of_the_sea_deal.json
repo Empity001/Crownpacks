@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/heart_of_the_sea_deal",
+ "npc_type": "merchant",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:heart_of_the_sea",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 55,
+  "reputation": 13,
+  "bonus_xp": 230
+ },
+ "dialogue": {
+  "description": "El corazón del mar, una gema de un azul imposible que solo está en tesoros enterrados. Una arquitecta submarina da un cargamento entero por uno.",
+  "accept": "Buscaré tesoros enterrados.",
+  "decline": "Los mapas del tesoro no son de fiar.",
+  "in_progress": "Sigue los mapas, cava hondo y el océano revelará sus secretos. ¡La arquitecta cuenta con nosotros!",
+  "complete": "¡El corazón del mar! Late con la fuerza del océano. Te has ganado tu fama de verdad."
+ }
+}

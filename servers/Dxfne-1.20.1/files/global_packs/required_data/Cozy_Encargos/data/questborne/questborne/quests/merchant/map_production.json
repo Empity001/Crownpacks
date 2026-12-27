@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/map_production",
+ "npc_type": "merchant",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:map",
+   "count": {
+    "min": 4,
+    "max": 8
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 22,
+  "reputation": 5,
+  "bonus_xp": 65
+ },
+ "dialogue": {
+  "description": "Exploradores y colonos necesitan mapas en blanco; ya los rellenarán ellos. Papel y brújulas, montados con cariño.",
+  "accept": "Haré los mapas.",
+  "decline": "Los mapas no son lo mío.",
+  "in_progress": "Hay cola en la puerta de mi tienda. ¡Necesito esos mapas!",
+  "complete": "¡Pergamino nuevo, listo para descubrir! Cada mapa puede traer una ruta nueva, y cada ruta, clientes nuevos."
+ }
+}

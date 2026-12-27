@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/magma_cube_crusher",
+ "npc_type": "hunter",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:magma_cube",
+   "count": {
+    "min": 15,
+    "max": 25
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 38,
+  "reputation": 8,
+  "bonus_xp": 110
+ },
+ "dialogue": {
+  "description": "Los deltas de basalto están llenos de cubos de magma que botan, queman y se dividen. Necesito un paso seguro.",
+  "accept": "¿Bolas de lava saltarinas? Las aplasto todas.",
+  "decline": "¿Queman Y se multiplican? No cuentes conmigo.",
+  "in_progress": "Siguen botando. Recuerda que los grandes se dividen.",
+  "complete": "Ya se puede pasar por los deltas. Mis botas te lo agradecen, y mi monedero también."
+ }
+}

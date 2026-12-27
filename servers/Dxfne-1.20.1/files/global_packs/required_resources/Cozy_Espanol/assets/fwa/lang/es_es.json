@@ -1,0 +1,11 @@
+{
+"fwa.config.value.true": "Activado",
+"fwa.config.value.false": "Desactivado",
+"fwa.config.value.default": "Por defecto",
+"fwa.config.value.slow": "Lento",
+"fwa.config.value.fast": "Rápidas",
+"fwa.config.value.model": "Modelo",
+"fwa.config.value.texture": "Textura",
+"fwa.config.value.end": "Fin",
+"fwa.config.done": "Hecho"
+}

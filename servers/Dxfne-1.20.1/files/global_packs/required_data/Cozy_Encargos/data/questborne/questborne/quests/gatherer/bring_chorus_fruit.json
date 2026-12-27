@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_chorus_fruit",
+ "npc_type": "gatherer",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:chorus_fruit",
+   "count": {
+    "min": 16,
+    "max": 32
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 55,
+  "reputation": 13,
+  "bonus_xp": 240
+ },
+ "dialogue": {
+  "description": "La fruta de chorus solo crece en las islas exteriores del End. Es morada, extraña y teletransporta a quien la come. Necesito una buena cosecha.",
+  "accept": "Las islas del End me esperan.",
+  "decline": "Caer al vacío no me atrae nada.",
+  "in_progress": "Las islas son traicioneras: huecos, shulkers y el vacío. Pero hay muchas plantas. Corta desde abajo y recógelo todo.",
+  "complete": "¡Un tesoro morado de más allá del dragón! Con esto haré bloques de púrpur dignos de una ciudad del End."
+ }
+}

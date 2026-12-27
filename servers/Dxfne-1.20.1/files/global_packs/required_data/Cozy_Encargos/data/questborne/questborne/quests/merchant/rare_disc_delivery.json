@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/rare_disc_delivery",
+ "npc_type": "merchant",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:music_disc_pigstep",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 48,
+  "reputation": 11,
+  "bonus_xp": 180
+ },
+ "dialogue": {
+  "description": "Un coleccionista busca Pigstep, el disco más raro. Solo aparece en los bastiones del Nether, vigilados por brutos. Ofrece una fortuna.",
+  "accept": "Entraré en los bastiones a por Pigstep.",
+  "decline": "Ningún precio compensa a los piglins brutos.",
+  "in_progress": "Sé que los bastiones dan miedo, pero el oro del coleccionista es muy real. ¡Sigue!",
+  "complete": "¡Pigstep! El coleccionista se volverá loco de alegría. Qué valor tienes."
+ }
+}

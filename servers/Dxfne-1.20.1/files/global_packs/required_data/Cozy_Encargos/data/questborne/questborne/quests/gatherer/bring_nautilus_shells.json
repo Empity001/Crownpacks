@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_nautilus_shells",
+ "npc_type": "gatherer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:nautilus_shell",
+   "count": {
+    "min": 4,
+    "max": 6
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 45,
+  "reputation": 10,
+  "bonus_xp": 170
+ },
+ "dialogue": {
+  "description": "Conchas de nautilo, preciosas espirales del fondo del mar. A veces las llevan los ahogados y a veces se pescan. Las necesito para un canalizador.",
+  "accept": "Buscaré en costas y profundidades.",
+  "decline": "El océano es muy imprevisible.",
+  "in_progress": "Prueba a pescar con suerte marina o a cazar ahogados. Son raras, pero las hay.",
+  "complete": "¡La espiral perfecta! Con unas cuantas haré un canalizador y todos podrán respirar bajo el agua. Estás haciendo historia."
+ }
+}

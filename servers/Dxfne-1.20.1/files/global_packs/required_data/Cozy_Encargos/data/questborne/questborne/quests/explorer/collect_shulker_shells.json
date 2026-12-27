@@ -1,0 +1,31 @@
+{
+ "id": "questborne:explorer/collect_shulker_shells",
+ "npc_type": "explorer",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:shulker_shell",
+   "count": {
+    "min": 4,
+    "max": 6
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 78,
+  "reputation": 18,
+  "bonus_xp": 400
+ },
+ "dialogue": {
+  "description": "Los shulkers protegen las ciudades del End con proyectiles que te hacen levitar. Véncelos y trae sus caparazones: con ellos se hacen cajas portátiles.",
+  "accept": "¡Almacenaje portátil! Iré a por las ciudades del End.",
+  "decline": "Las ciudades del End me superan por ahora.",
+  "in_progress": "Se alzan sobre el vacío en las islas exteriores. ¡Los shulkers se esconden en las paredes, lleva escudo y arco!",
+  "complete": "¡Caparazones de shulker! Con esto no te faltará sitio nunca más. ¡El mejor equipaje del mundo!"
+ }
+}

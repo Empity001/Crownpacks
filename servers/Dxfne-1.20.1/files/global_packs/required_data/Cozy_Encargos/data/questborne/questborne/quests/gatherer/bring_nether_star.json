@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_nether_star",
+ "npc_type": "gatherer",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:nether_star",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": false
+  }
+ ],
+ "rewards": {
+  "quest_points": 150,
+  "reputation": 25,
+  "bonus_xp": 800
+ },
+ "dialogue": {
+  "description": "Una estrella del Nether, el corazón ardiente del Wither. Invócalo con arena de almas y calaveras, y destrúyelo. La prueba definitiva.",
+  "accept": "Invocaré al Wither y lo venceré.",
+  "decline": "No puedo enfrentarme a ese monstruo.",
+  "in_progress": "El Wither destroza todo a su paso. Prepárate bien: armadura encantada, manzanas doradas y un lugar cerrado.",
+  "complete": "Una estrella del Nether... casi no puedo mirarla. Invocaste a un dios de la destrucción y me traes su corazón. Eres una leyenda."
+ }
+}

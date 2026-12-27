@@ -1,0 +1,17 @@
+{
+"text.autoconfig.bettermineshafts-fabric-1_20.category.ores": "Deposits de mena",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.ores": "Deposits de mena",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.lanternSpawnRate": "Rate de generador de farol",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.torchSpawnRate": "Rate de generador de antorcha",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftSpawnRate": "Rate pequeño de generador de Shaft",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.cobwebSpawnRate": "Rate de generador de telaraña",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftChestMinecartSpawnRate": "Rate pequeño de generador de Minecart de cofre de Shaft",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftPieceChainLength": "Length pequeño de cadena de trozo de Shaft",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.ores.coal": "Chance de generador de carbón",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.ores.iron": "Chance de generador de hierro",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.ores.redstone": "Chance de generador de redstone",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.ores.gold": "Chance de generador de oro",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.ores.lapis": "Chance de generador de lapislázuli",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.ores.emerald": "Chance de generador de esmeralda",
+"text.autoconfig.bettermineshafts-fabric-1_20.option.ores.diamond": "Chance de generador de diamante"
+}

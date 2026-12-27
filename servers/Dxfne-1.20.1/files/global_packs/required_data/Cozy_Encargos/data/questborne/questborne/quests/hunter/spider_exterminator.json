@@ -1,0 +1,37 @@
+{
+ "id": "questborne:hunter/spider_exterminator",
+ "npc_type": "hunter",
+ "rarity": "uncommon",
+ "requires": "questborne:hunter/mob_slayer_zombie",
+ "reputation_required": 100,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:spider",
+   "count": {
+    "min": 20,
+    "max": 30
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 25,
+  "reputation": 8,
+  "bonus_xp": 80,
+  "items": [
+   {
+    "item": "minecraft:string",
+    "count": 16
+   }
+  ]
+ },
+ "dialogue": {
+  "description": "Las cuevas cercanas están llenas de telarañas. Vence a 30 arañas antes de que lleguen al campamento.",
+  "accept": "Llevaré espada y antorcha.",
+  "decline": "No me gustan las arañas.",
+  "in_progress": "¿Cómo va eso? Sigo encontrando telarañas en mi saco de dormir.",
+  "complete": "¡Treinta! Por fin dormiré sin revisar las botas. Aquí tienes tu recompensa."
+ }
+}

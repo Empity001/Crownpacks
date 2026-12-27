@@ -1,0 +1,203 @@
+{
+ "content": {
+  "cozy_cocina_objs_farmersdelight_tomato": {
+   "type": "item",
+   "content": "farmersdelight:tomato",
+   "amount": {
+    "min": 4,
+    "max": 16
+   },
+   "unitWorth": 60
+  },
+  "cozy_cocina_objs_farmersdelight_cabbage": {
+   "type": "item",
+   "content": "farmersdelight:cabbage",
+   "amount": {
+    "min": 2,
+    "max": 10
+   },
+   "unitWorth": 90
+  },
+  "cozy_cocina_objs_farmersdelight_onion": {
+   "type": "item",
+   "content": "farmersdelight:onion",
+   "amount": {
+    "min": 4,
+    "max": 16
+   },
+   "unitWorth": 60
+  },
+  "cozy_cocina_objs_farmersdelight_rice": {
+   "type": "item",
+   "content": "farmersdelight:rice",
+   "amount": {
+    "min": 4,
+    "max": 16
+   },
+   "unitWorth": 60
+  },
+  "cozy_cocina_objs_farmersdelight_tomato_sauce": {
+   "type": "item",
+   "content": "farmersdelight:tomato_sauce",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 250
+  },
+  "cozy_cocina_objs_farmersdelight_fruit_salad": {
+   "type": "item",
+   "content": "farmersdelight:fruit_salad",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 450
+  },
+  "cozy_cocina_objs_farmersdelight_apple_pie": {
+   "type": "item",
+   "content": "farmersdelight:apple_pie",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 800
+  },
+  "cozy_cocina_objs_farmersdelight_sweet_berry_cookie": {
+   "type": "item",
+   "content": "farmersdelight:sweet_berry_cookie",
+   "amount": {
+    "min": 4,
+    "max": 16
+   },
+   "unitWorth": 90
+  },
+  "cozy_cocina_objs_farmersdelight_honey_cookie": {
+   "type": "item",
+   "content": "farmersdelight:honey_cookie",
+   "amount": {
+    "min": 4,
+    "max": 16
+   },
+   "unitWorth": 110
+  },
+  "cozy_cocina_objs_farmersdelight_chicken_soup": {
+   "type": "item",
+   "content": "farmersdelight:chicken_soup",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 550
+  },
+  "cozy_cocina_objs_farmersdelight_pumpkin_soup": {
+   "type": "item",
+   "content": "farmersdelight:pumpkin_soup",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 550
+  },
+  "cozy_cocina_objs_croptopia_strawberry": {
+   "type": "item",
+   "content": "croptopia:strawberry",
+   "amount": {
+    "min": 4,
+    "max": 16
+   },
+   "unitWorth": 60
+  },
+  "cozy_cocina_objs_croptopia_blueberry": {
+   "type": "item",
+   "content": "croptopia:blueberry",
+   "amount": {
+    "min": 4,
+    "max": 16
+   },
+   "unitWorth": 60
+  },
+  "cozy_cocina_objs_croptopia_strawberry_jam": {
+   "type": "item",
+   "content": "croptopia:strawberry_jam",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 300
+  },
+  "cozy_cocina_objs_croptopia_blueberry_jam": {
+   "type": "item",
+   "content": "croptopia:blueberry_jam",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 300
+  },
+  "cozy_cocina_objs_croptopia_fruit_smoothie": {
+   "type": "item",
+   "content": "croptopia:fruit_smoothie",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 400
+  },
+  "cozy_cocina_objs_meadow_piece_of_cheese": {
+   "type": "item",
+   "content": "meadow:piece_of_cheese",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 150
+  },
+  "cozy_cocina_objs_herbalbrews_green_tea": {
+   "type": "item",
+   "content": "herbalbrews:green_tea",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 400
+  },
+  "cozy_cocina_objs_herbalbrews_coffee": {
+   "type": "item",
+   "content": "herbalbrews:coffee",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 400
+  },
+  "cozy_cocina_objs_vinery_apple_juice": {
+   "type": "item",
+   "content": "vinery:apple_juice",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 350
+  },
+  "cozy_cocina_objs_minecraft_cake": {
+   "type": "item",
+   "content": "minecraft:cake",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 900,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_cocina_objs_minecraft_pumpkin_pie": {
+   "type": "item",
+   "content": "minecraft:pumpkin_pie",
+   "amount": {
+    "min": 1,
+    "max": 6
+   },
+   "unitWorth": 220
+  }
+ }
+}

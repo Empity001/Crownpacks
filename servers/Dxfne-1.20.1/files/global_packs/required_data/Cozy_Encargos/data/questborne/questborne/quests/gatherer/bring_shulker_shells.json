@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_shulker_shells",
+ "npc_type": "gatherer",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:shulker_shell",
+   "count": {
+    "min": 4,
+    "max": 6
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 75,
+  "reputation": 17,
+  "bonus_xp": 380
+ },
+ "dialogue": {
+  "description": "Caparazones de shulker, de esos seres con forma de caja de las ciudades del End. Con dos se hace una caja portátil. Los pagaré muy bien.",
+  "accept": "Las ciudades del End son mi patio de recreo.",
+  "decline": "¿Proyectiles que te elevan y caídas al vacío? No.",
+  "in_progress": "Cuidado con sus proyectiles: que te lancen sobre el vacío es mala idea. El escudo ayuda, y la paciencia también.",
+  "complete": "¡Caparazones impecables! Cambiarán nuestra forma de guardar cosas. Has saqueado una ciudad del End y has vuelto. Legendario."
+ }
+}

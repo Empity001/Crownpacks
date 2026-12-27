@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_copper_ingots",
+ "npc_type": "gatherer",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:copper_ingot",
+   "count": {
+    "min": 24,
+    "max": 36
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 22,
+  "reputation": 5,
+  "bonus_xp": 65
+ },
+ "dialogue": {
+  "description": "Estoy haciendo una veleta y pararrayos para el campamento, pero necesito lingotes de cobre ya fundidos. Fúndelos o consíguelos comerciando, me da igual.",
+  "accept": "Cobre fundido, entendido.",
+  "decline": "Es mucho que fundir.",
+  "in_progress": "¿Está el horno en marcha? Se acerca la época de tormentas y no tenemos pararrayos.",
+  "complete": "¡Cobre brillante recién salido del horno! Con la lluvia se pondrá de un verde precioso. Esta noche instalo los pararrayos. Bien hecho."
+ }
+}

@@ -1,0 +1,21 @@
+{
+"block.libraryferret.fake_emerald_block": "Bloque de esmeralda falsa",
+"item.libraryferret.diamond_coins_jtl": "Moneda de diamante",
+"gui.libraryferret.props.title_value": "Nombre: %s",
+"gui.libraryferret.group.name.creative": "Creativo",
+"item.libraryferret.iron_coins_jtl": "Moneda de hierro",
+"item.libraryferret.emerald_coins_jtl": "Moneda de esmeralda",
+"gui.libraryferret.openconfigfile": "File abierto",
+"block.libraryferret.fake_gold_block": "Bloque de oro falso",
+"gui.libraryferret.false": "No",
+"gui.libraryferret.props.type_value": "Tipo: %s",
+"gui.libraryferret.search": "Buscar",
+"gui.libraryferret.props.default_value": "Por defecto: %s",
+"item.libraryferret.gold_coins_jtl": "Moneda de oro",
+"block.libraryferret.fake_iron_block": "Bloque de hierro falso",
+"gui.libraryferret.true": "Si",
+"block.libraryferret.fake_netherite_block": "Bloque de netherita falsa",
+"gui.libraryferret.group.name.g_r_o_u_p": "Bloquear",
+"block.libraryferret.fake_diamond_block": "Bloque de diamante falso",
+"item.libraryferret.netherite_coins_jtl": "Moneda de netherita"
+}

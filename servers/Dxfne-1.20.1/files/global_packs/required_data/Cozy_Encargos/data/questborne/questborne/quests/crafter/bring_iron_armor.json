@@ -1,0 +1,46 @@
+{
+ "id": "questborne:crafter/bring_iron_armor",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:iron_helmet",
+   "count": 1,
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:iron_chestplate",
+   "count": 1,
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:iron_leggings",
+   "count": 1,
+   "consume": true
+  },
+  {
+   "type": "obtain",
+   "item": "minecraft:iron_boots",
+   "count": 1,
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 45,
+  "reputation": 6,
+  "bonus_xp": 60
+ },
+ "dialogue": {
+  "description": "Un cliente necesita una armadura de hierro completa: casco, pechera, perneras y botas. Tráemela y te pagaré muy bien.",
+  "accept": "Voy a por el martillo.",
+  "decline": "Busca a otro herrero.",
+  "in_progress": "¿Está lista la armadura? Mi cliente se impacienta.",
+  "complete": "¡Qué buen trabajo! Es justo lo que quería. Aquí tienes tu paga."
+ }
+}

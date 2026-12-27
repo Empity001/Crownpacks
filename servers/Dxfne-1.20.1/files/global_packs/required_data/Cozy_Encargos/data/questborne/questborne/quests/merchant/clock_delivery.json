@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/clock_delivery",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:clock",
+   "count": {
+    "min": 3,
+    "max": 6
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 28,
+  "reputation": 6,
+  "bonus_xp": 80
+ },
+ "dialogue": {
+  "description": "Un noble quiere relojes iguales para cada habitación de su mansión. Oro, redstone y precisión. No le importa el precio: música para mis oídos.",
+  "accept": "Haré los relojes.",
+  "decline": "No soy relojero.",
+  "in_progress": "Tictac, tictac. El noble se impacienta. Irónico, tratándose de relojes.",
+  "complete": "¡Magníficos! Todos van a la hora exacta. Y tu pago, también puntual."
+ }
+}

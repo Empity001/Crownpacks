@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_any_logs",
+ "npc_type": "gatherer",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain_tag",
+   "tag": "minecraft:logs",
+   "count": {
+    "min": 32,
+    "max": 64
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 2,
+  "bonus_xp": 30
+ },
+ "dialogue": {
+  "description": "Necesitamos madera, y rápido. Vale cualquier tronco: roble, abedul, abeto, lo que encuentres.",
+  "accept": "Empiezo a talar.",
+  "decline": "Busca a otro leñador.",
+  "in_progress": "Oigo caer árboles a lo lejos. ¡Sigue así!",
+  "complete": "¡Buena carga de madera! La estructura del campamento quedará firme gracias a ti."
+ }
+}

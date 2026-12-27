@@ -1,0 +1,31 @@
+{
+ "id": "questborne:explorer/collect_prismarine",
+ "npc_type": "explorer",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:prismarine_shard",
+   "count": {
+    "min": 12,
+    "max": 16
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 30,
+  "reputation": 7,
+  "bonus_xp": 88
+ },
+ "dialogue": {
+  "description": "Los monumentos oceánicos guardan prismarina, creada por antiguas civilizaciones bajo las olas. Enfréntate a los guardianes y trae fragmentos.",
+  "accept": "Es peligroso, pero la prismarina lo vale. ¡Me equipo y al agua!",
+  "decline": "¿Guardianes y monumentos? Es más peligro del que busco.",
+  "in_progress": "Los guardianes no lo pondrán fácil. ¡Lleva pociones de respiración acuática y una buena arma!",
+  "complete": "¡Fragmentos de prismarina! Has explorado un monumento oceánico y has vuelto para contarlo."
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "questborne:explorer/mountain_peak",
+ "npc_type": "explorer",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "reach_height",
+   "target": "minecraft:overworld",
+   "count": 200
+  }
+ ],
+ "rewards": {
+  "quest_points": 14,
+  "reputation": 4,
+  "bonus_xp": 42
+ },
+ "dialogue": {
+  "description": "Hay cumbres que rozan las nubes. Quiero que subas a una: al menos hasta la altura Y=200. Mira el mundo desde lo más alto.",
+  "accept": "Buscaré la montaña más alta que pueda.",
+  "decline": "Las alturas no son lo mío.",
+  "in_progress": "Tienes que subir más. Entre picos de piedra y riscos encontrarás la altura que busco.",
+  "complete": "¡Has tocado el cielo! Dime, ¿se veía la curva del horizonte desde ahí? Magnífico."
+ }
+}

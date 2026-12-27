@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/blaze_runner",
+ "npc_type": "hunter",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:blaze",
+   "count": {
+    "min": 6,
+    "max": 12
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 32,
+  "reputation": 7,
+  "bonus_xp": 95
+ },
+ "dialogue": {
+  "description": "Necesito varas de blaze para un proyecto y ya no estoy para fortalezas. Entra y derrota a unos cuantos. Mejor con pociones de resistencia al fuego.",
+  "accept": "¿A la fortaleza del Nether? ¡A encenderla!",
+  "decline": "Arder una y otra vez no me atrae.",
+  "in_progress": "¿Aún sin varas? Los blazes no se van a cazar solos.",
+  "complete": "Hueles a azufre y a victoria. Estas varas son perfectas."
+ }
+}

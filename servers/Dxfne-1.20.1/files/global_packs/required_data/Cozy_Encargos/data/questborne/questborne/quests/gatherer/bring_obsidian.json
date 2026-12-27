@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_obsidian",
+ "npc_type": "gatherer",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:obsidian",
+   "count": {
+    "min": 10,
+    "max": 16
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 30,
+  "reputation": 7,
+  "bonus_xp": 85
+ },
+ "dialogue": {
+  "description": "La obsidiana es la piedra más dura que hay. Se tarda una eternidad, pero ninguna explosión la rompe. La necesito para una cámara. Lleva pico de diamante.",
+  "accept": "Tengo paciencia para eso.",
+  "decline": "La vida es muy corta para picar obsidiana.",
+  "in_progress": "Sé que es lento, pero por eso vale tanto. Nada bueno llega fácil.",
+  "complete": "Firme, oscura y casi indestructible. Nuestros tesoros estarán a salvo de cualquier creeper. Magistral."
+ }
+}

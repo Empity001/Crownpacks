@@ -1,0 +1,227 @@
+{
+ "content": {
+  "cozy_hogar_rews_handcrafted_oak_couch": {
+   "type": "item",
+   "content": "handcrafted:oak_couch",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 900
+  },
+  "cozy_hogar_rews_handcrafted_cherry_couch": {
+   "type": "item",
+   "content": "handcrafted:cherry_couch",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 1000,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_hogar_rews_handcrafted_light_blue_cushion": {
+   "type": "item",
+   "content": "handcrafted:light_blue_cushion",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 300
+  },
+  "cozy_hogar_rews_supplementaries_bunting_pink": {
+   "type": "item",
+   "content": "supplementaries:bunting_pink",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 130
+  },
+  "cozy_hogar_rews_supplementaries_flag_white": {
+   "type": "item",
+   "content": "supplementaries:flag_white",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 300
+  },
+  "cozy_hogar_rews_supplementaries_globe": {
+   "type": "item",
+   "content": "supplementaries:globe",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2400,
+   "rarity": "RARE"
+  },
+  "cozy_hogar_rews_fairylights_hanging_lights": {
+   "type": "item",
+   "content": "fairylights:hanging_lights",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 800
+  },
+  "cozy_hogar_rews_comforts_hammock_pink": {
+   "type": "item",
+   "content": "comforts:hammock_pink",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 900
+  },
+  "cozy_hogar_rews_comforts_sleeping_bag_pink": {
+   "type": "item",
+   "content": "comforts:sleeping_bag_pink",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 900
+  },
+  "cozy_hogar_rews_immersive_melodies_flute": {
+   "type": "item",
+   "content": "immersive_melodies:flute",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 1500,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_hogar_rews_immersive_melodies_handpan": {
+   "type": "item",
+   "content": "immersive_melodies:handpan",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2200,
+   "rarity": "RARE"
+  },
+  "cozy_hogar_rews_exposure_color_film": {
+   "type": "item",
+   "content": "exposure:color_film",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 900,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_hogar_rews_exposure_album": {
+   "type": "item",
+   "content": "exposure:album",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 1200,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_hogar_rews_exposure_camera": {
+   "type": "item",
+   "content": "exposure:camera",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 4000,
+   "rarity": "EPIC"
+  },
+  "cozy_hogar_rews_simplehats_hatbag_common": {
+   "type": "item",
+   "content": "simplehats:hatbag_common",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 1200,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_hogar_rews_simplehats_hatbag_rare": {
+   "type": "item",
+   "content": "simplehats:hatbag_rare",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 3000,
+   "rarity": "RARE"
+  },
+  "cozy_hogar_rews_waystones_warp_scroll": {
+   "type": "item",
+   "content": "waystones:warp_scroll",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 900,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_hogar_rews_plushie_buddies_plushie_axolotl": {
+   "type": "item",
+   "content": "plushie_buddies:plushie_axolotl",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2200,
+   "rarity": "RARE"
+  },
+  "cozy_hogar_rews_plushie_buddies_plushie_cat": {
+   "type": "item",
+   "content": "plushie_buddies:plushie_cat",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2200,
+   "rarity": "RARE"
+  },
+  "cozy_hogar_rews_plushie_buddies_plushie_fox": {
+   "type": "item",
+   "content": "plushie_buddies:plushie_fox",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2200,
+   "rarity": "RARE"
+  },
+  "cozy_hogar_rews_plushie_buddies_plushie_frog": {
+   "type": "item",
+   "content": "plushie_buddies:plushie_frog",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2200,
+   "rarity": "RARE"
+  },
+  "cozy_hogar_rews_plushie_buddies_plushie_allay": {
+   "type": "item",
+   "content": "plushie_buddies:plushie_allay",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2200,
+   "rarity": "RARE"
+  },
+  "cozy_hogar_rews_plushie_buddies_plushie_panda": {
+   "type": "item",
+   "content": "plushie_buddies:plushie_panda",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2200,
+   "rarity": "RARE"
+  }
+ }
+}

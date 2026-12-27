@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_ender_pearls",
+ "npc_type": "gatherer",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:ender_pearl",
+   "count": {
+    "min": 8,
+    "max": 12
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 45,
+  "reputation": 11,
+  "bonus_xp": 175
+ },
+ "dialogue": {
+  "description": "Perlas de ender: teletransporte en la palma de la mano. Las llevan esos endermans altos y oscuros. Es peligroso provocarlos, pero valen muchísimo.",
+  "accept": "Ya he mirado a los endermans a los ojos.",
+  "decline": "Prefiero no buscarles pelea.",
+  "in_progress": "A los endermans no les gusta que los miren, pero eso ya lo sabías. Sigo necesitando esas perlas.",
+  "complete": "Se me eriza la piel solo con tocarlas. Te has enfrentado a criaturas peligrosas. Te has ganado mi respeto."
+ }
+}

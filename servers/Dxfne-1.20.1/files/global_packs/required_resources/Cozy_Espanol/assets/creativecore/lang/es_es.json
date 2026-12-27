@@ -1,0 +1,17 @@
+{
+"gui.minus": "-",
+"gui.close": "Cerrar",
+"gui.perm.open": "Permissions abierto",
+"gui.perm.add": "Agregar grupo",
+"gui.config.enabled": "Activado",
+"minecraft.block": "Bloquear",
+"minecraft.blocks": "Bloques",
+"minecraft.item": "Objeto",
+"minecraft.fuel": "Combustible",
+"facing.east": "Este",
+"facing.west": "Oeste",
+"facing.up": "Arriba",
+"facing.down": "Abajo",
+"facing.south": "Sur",
+"facing.north": "Norte"
+}

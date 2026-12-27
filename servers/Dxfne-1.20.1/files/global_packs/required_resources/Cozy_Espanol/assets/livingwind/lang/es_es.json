@@ -1,0 +1,13 @@
+{
+"livingwind.config.section.weather": "Clima",
+"livingwind.config.section.debug": "Depurar",
+"livingwind.config.openSection": "Configurar",
+"livingwind.config.particleFilter.remove": "Eliminar",
+"livingwind.config.windLeavesDensity": "Densidad de hojas",
+"block.livingwind.wind_vane": "Veleta",
+"block.livingwind.redstone_wind_vane": "Vane de viento de redstone",
+"block.livingwind.windmill": "Molino",
+"block.livingwind.redstone_windmill": "Molino de redstone",
+"livingwind.config.configure": "Configurar",
+"livingwind.config.edit": "Editar"
+}

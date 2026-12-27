@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/cave_spider_infestation",
+ "npc_type": "hunter",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:cave_spider",
+   "count": {
+    "min": 10,
+    "max": 18
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 22,
+  "reputation": 5,
+  "bonus_xp": 65
+ },
+ "dialogue": {
+  "description": "La mina está llena de arañas de cueva: más pequeñas que las normales, pero venenosas. Lleva leche.",
+  "accept": "¿Arañas venenosas en sitios estrechos? ¡Me encanta!",
+  "decline": "¿Veneno y claustrofobia? Ni hablar.",
+  "in_progress": "La mina sigue llena de telarañas. Esas bichas se crían rápido.",
+  "complete": "¡Has vaciado un nido entero! O resistes el veneno o tienes mucho valor."
+ }
+}

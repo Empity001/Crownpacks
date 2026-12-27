@@ -1,0 +1,30 @@
+{
+ "id": "questborne:explorer/breed_rabbits",
+ "npc_type": "explorer",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "breed",
+   "entity": "minecraft:rabbit",
+   "count": {
+    "min": 4,
+    "max": 6
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 22,
+  "reputation": 5,
+  "bonus_xp": 65
+ },
+ "dialogue": {
+  "description": "Los conejos son escurridizos, pero con dientes de león o zanahorias se crían enseguida. Dan cuero y patas de la suerte.",
+  "accept": "¡Los conejos son adorables! Los atraeré con dientes de león.",
+  "decline": "Perseguir conejos no es mi idea de diversión ahora.",
+  "in_progress": "Son rápidos, así que paciencia. Atráelos con dientes de león o zanahorias y deja que la naturaleza haga el resto.",
+  "complete": "¡Una madriguera entera! Se multiplican más rápido de lo que crees."
+ }
+}

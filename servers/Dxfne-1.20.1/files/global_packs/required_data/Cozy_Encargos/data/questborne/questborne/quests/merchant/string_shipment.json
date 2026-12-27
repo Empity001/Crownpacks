@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/string_shipment",
+ "npc_type": "merchant",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:string",
+   "count": {
+    "min": 24,
+    "max": 48
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 12,
+  "reputation": 3,
+  "bonus_xp": 35
+ },
+ "dialogue": {
+  "description": "Los pescadores de la costa necesitan hilo para remendar sus redes. Les prometí un envío esta semana. Ayúdame a cumplir.",
+  "accept": "Conseguiré el hilo.",
+  "decline": "Los pescadores pueden esperar.",
+  "in_progress": "¿Aún sin hilo? Los pescadores se inquietan, y los pescadores inquietos no pagan.",
+  "complete": "¡Espléndido! Tendrán las redes listas esta noche, y yo su plata por la mañana. Aquí tienes tu parte."
+ }
+}

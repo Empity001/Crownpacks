@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/dragon_egg_acquisition",
+ "npc_type": "merchant",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": false,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:dragon_egg",
+   "count": {
+    "min": 1,
+    "max": 1
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 150,
+  "reputation": 25,
+  "bonus_xp": 800
+ },
+ "dialogue": {
+  "description": "El huevo de dragón. Solo existe uno en todo el mundo, y una emperatriz ofrece una fortuna por él. Vence al dragón y consíguelo.",
+  "accept": "Venceré al dragón y traeré su huevo.",
+  "decline": "Hay cosas que de verdad no tienen precio.",
+  "in_progress": "El dragón guarda el objeto más valioso que existe. Pero creo en ti. Y en nuestro margen de beneficio.",
+  "complete": "¡El huevo de dragón! Tengo en mis manos lo más raro del mundo. Ha sido un honor hacer negocios contigo."
+ }
+}

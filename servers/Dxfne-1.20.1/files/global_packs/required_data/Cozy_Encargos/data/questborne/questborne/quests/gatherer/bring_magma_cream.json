@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_magma_cream",
+ "npc_type": "gatherer",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:magma_cream",
+   "count": {
+    "min": 6,
+    "max": 10
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 38,
+  "reputation": 9,
+  "bonus_xp": 130
+ },
+ "dialogue": {
+  "description": "Crema de magma, el residuo pegajoso de los cubos de magma. Da asco tocarla, pero es ideal para pociones de resistencia al fuego.",
+  "accept": "¿Bolas de fuego pegajosas? Claro.",
+  "decline": "Prefiero no acabar en llamas.",
+  "in_progress": "Se dividen al golpearlos, así que sigue hasta que dejen de botar. La crema está en los pequeños.",
+  "complete": "Pegajosa, templada y con un leve brillo. Imprescindible para ir al Nether. Qué asco, pero qué bien lo has hecho."
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "questborne:explorer/ultimate_tamer",
+ "npc_type": "explorer",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "tame",
+   "entity": "minecraft:wolf",
+   "count": {
+    "min": 5,
+    "max": 8
+   }
+  },
+  {
+   "type": "tame",
+   "entity": "minecraft:cat",
+   "count": {
+    "min": 4,
+    "max": 6
+   }
+  },
+  {
+   "type": "tame",
+   "entity": "minecraft:parrot",
+   "count": {
+    "min": 2,
+    "max": 3
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 110,
+  "reputation": 22,
+  "bonus_xp": 550
+ },
+ "dialogue": {
+  "description": "Las grandes figuras de la exploración viajan con todo un zoo. Doma lobos, gatos y loros. ¡Forma el mejor ejército de amigos!",
+  "accept": "¡Todo un zoo de compañeros! ¡Necesitaré montones de huesos, pescado y semillas!",
+  "decline": "Domar a tantos animales distintos es una tarea enorme. Antes me prepararé.",
+  "in_progress": "Bosques para los lobos, aldeas para los gatos, junglas para los loros. ¡Tendrás que viajar mucho!",
+  "complete": "¡Lobos, gatos y loros! ¡Viajas como la realeza de la naturaleza! ¡LEGENDARIO!"
+ }
+}

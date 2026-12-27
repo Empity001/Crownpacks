@@ -1,0 +1,27 @@
+{
+ "id": "questborne:explorer/continental_trek",
+ "npc_type": "explorer",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "travel_distance",
+   "target": "minecraft:air",
+   "count": 15000
+  }
+ ],
+ "rewards": {
+  "quest_points": 65,
+  "reputation": 15,
+  "bonus_xp": 300
+ },
+ "dialogue": {
+  "description": "Quince mil bloques. Una odisea por continentes enteros y todos los biomas imaginables. Solo se atreve quien lo da todo.",
+  "accept": "¡Quince mil bloques! La expedición de mi vida. ¡No pararé!",
+  "decline": "Quince mil bloques es más de lo que puedo prometer ahora.",
+  "in_progress": "Miles de bloques detrás y miles por delante. Aquí es donde la mayoría se rinde, pero tú no eres la mayoría, ¿verdad?",
+  "complete": "¡QUINCE MIL BLOQUES! Has cruzado continentes. Tus botas cuentan toda una historia."
+ }
+}

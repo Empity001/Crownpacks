@@ -1,0 +1,12 @@
+{
+"gui.comforts.config.autoUse.name": "Sacos de dormir de use de Automatically",
+"gui.comforts.config.hammockUse.name": "Time de día a hamacas de use",
+"gui.comforts.config.sleepingBagUse.name": "Time de día a sacos de dormir de use",
+"gui.comforts.config.sleepingBagBreakChance.name": "Chance de break de saco de dormir",
+"gui.comforts.config.sleepingBagBreakChanceLuckMultiplier.name": "Multiplier de luck de saco de dormir",
+"gui.comforts.config.sleepingBagEffects.name": "Effects de saco de dormir",
+"gui.comforts.config.hammocksStopPhantoms.name": "Fantasmas de stop de hamacas",
+"gui.comforts.config.sleepingBagsStopPhantoms.name": "Fantasmas de stop de sacos de dormir",
+"gui.comforts.config.dayWakeTimeOffset.name": "Noche a time desplazado de wake de día",
+"gui.comforts.config.nightWakeTimeOffset.name": "Día a time desplazado de wake de noche"
+}

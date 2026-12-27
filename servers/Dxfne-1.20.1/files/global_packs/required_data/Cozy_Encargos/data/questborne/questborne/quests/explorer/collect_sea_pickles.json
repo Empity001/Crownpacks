@@ -1,0 +1,31 @@
+{
+ "id": "questborne:explorer/collect_sea_pickles",
+ "npc_type": "explorer",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:sea_pickle",
+   "count": {
+    "min": 8,
+    "max": 12
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 20,
+  "reputation": 5,
+  "bonus_xp": 60
+ },
+ "dialogue": {
+  "description": "Los pepinos de mar brillan en el fondo como pequeños faros. Los uso para marcar rutas bajo el agua. Tráeme unos cuantos de los arrecifes.",
+  "accept": "¿Buscar pepinos de mar brillantes? ¡Cojo una barca y al agua!",
+  "decline": "Ahora no estoy para una expedición submarina.",
+  "in_progress": "Busca en océanos cálidos y arrecifes de coral. Se agrupan en el fondo y brillan suavemente.",
+  "complete": "¡Excelente! Estas pequeñas maravillas marcarán caminos seguros por las cuevas submarinas."
+ }
+}

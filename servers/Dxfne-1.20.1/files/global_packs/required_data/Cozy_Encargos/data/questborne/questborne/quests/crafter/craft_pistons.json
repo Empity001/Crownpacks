@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_pistons",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:piston",
+   "count": {
+    "min": 4,
+    "max": 8
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 38,
+  "reputation": 8,
+  "bonus_xp": 120
+ },
+ "dialogue": {
+  "description": "El gremio de ingenieros diseña un nuevo portón y necesita pistones duraderos. Hierro, redstone y madera en armonía.",
+  "accept": "Pistones para los ingenieros. Moverán montañas.",
+  "decline": "La mecánica de redstone tiene su truco. Necesito prepararme.",
+  "in_progress": "La placa de hierro debe sellar bien. Cualquier hueco y se pierde la fuerza.",
+  "complete": "Extienden suave y retraen firme. Moverán mecanismos durante años."
+ }
+}

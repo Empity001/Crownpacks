@@ -1,0 +1,31 @@
+{
+ "id": "questborne:explorer/gather_sweet_berries",
+ "npc_type": "explorer",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:sweet_berries",
+   "count": {
+    "min": 16,
+    "max": 24
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 12,
+  "reputation": 3,
+  "bonus_xp": 35
+ },
+ "dialogue": {
+  "description": "En la taiga crecen bayas dulces, perfectas para expediciones largas. Pinchan un poco, pero merecen la pena. ¡Tráeme unas cuantas!",
+  "accept": "¡La comida de viaje siempre viene bien! Voy a la taiga a por esos arbustos.",
+  "decline": "Ahora mismo esas espinas no me compensan.",
+  "in_progress": "¡Cuidado con las espinas! Pero valen la pena: dulces, nutritivas y duran semanas.",
+  "complete": "¡Muy buena cosecha! Con estas bayas haremos muchos viajes."
+ }
+}

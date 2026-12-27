@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/drowned_menace",
+ "npc_type": "hunter",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:drowned",
+   "count": {
+    "min": 8,
+    "max": 15
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 14,
+  "reputation": 4,
+  "bonus_xp": 40
+ },
+ "dialogue": {
+  "description": "Las orillas están llenas de ahogados. No se puede pescar ni cruzar. Despéjalas para que la gente pueda trabajar.",
+  "accept": "Hora de limpiar el río.",
+  "decline": "La verdad, no nado muy bien.",
+  "in_progress": "Las aguas siguen siendo peligrosas. No pares.",
+  "complete": "El río vuelve a estar tranquilo. Tienes madera para la caza."
+ }
+}

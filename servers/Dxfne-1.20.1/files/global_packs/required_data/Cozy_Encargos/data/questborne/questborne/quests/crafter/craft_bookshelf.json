@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_bookshelf",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 100,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:bookshelf",
+   "count": {
+    "min": 4,
+    "max": 8
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 10,
+  "reputation": 7,
+  "bonus_xp": 70
+ },
+ "dialogue": {
+  "description": "El saber es poder, y el poder necesita un sitio donde sentarse. Hazme unas librerías, que la sala de encantamientos se ve muy vacía.",
+  "accept": "Libros y tablones, voy.",
+  "decline": "No soy muy de leer.",
+  "in_progress": "Esas librerías no se harán solas. Libros, tablones... ya sabes la receta.",
+  "complete": "Ahora sí parece una sala de encantamientos. Todo el saber a mano. ¡Bien hecho!"
+ }
+}

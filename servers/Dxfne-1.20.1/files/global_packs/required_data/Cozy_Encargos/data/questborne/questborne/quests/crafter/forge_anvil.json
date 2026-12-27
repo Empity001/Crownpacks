@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/forge_anvil",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:anvil",
+   "count": {
+    "min": 1,
+    "max": 2
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 30,
+  "reputation": 7,
+  "bonus_xp": 80
+ },
+ "dialogue": {
+  "description": "Mi viejo yunque está destrozado. Necesito uno nuevo: treinta y un lingotes de hierro puro, a golpe de martillo y calor.",
+  "accept": "¿Un yunque nuevo? Eso es trabajo serio. Sonará perfecto.",
+  "decline": "Es muchísimo hierro. Hoy no.",
+  "in_progress": "Un yunque se funde de una pieza, sin soldaduras ni juntas. Tómate tu tiempo con el molde.",
+  "complete": "¡Escucha cómo suena! Limpio y claro. Me servirá durante décadas."
+ }
+}

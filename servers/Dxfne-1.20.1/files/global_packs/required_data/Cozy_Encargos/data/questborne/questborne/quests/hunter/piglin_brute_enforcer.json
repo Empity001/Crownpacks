@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/piglin_brute_enforcer",
+ "npc_type": "hunter",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:piglin_brute",
+   "count": {
+    "min": 4,
+    "max": 8
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 48,
+  "reputation": 11,
+  "bonus_xp": 180
+ },
+ "dialogue": {
+  "description": "Los piglins brutos protegen los bastiones con hachas de oro. No comercian ni negocian: solo golpean. Hay que quitarlos de en medio.",
+  "accept": "¿Asaltar un bastión? Eso sí es cazar.",
+  "decline": "¿Hachas de oro y nada de diplomacia? Primero, un escudo más grande.",
+  "in_progress": "En los bastiones aún resuenan sus gritos. Avanza más.",
+  "complete": "Has dejado un bastión sin guardianes. Hacen falta nervios de acero."
+ }
+}

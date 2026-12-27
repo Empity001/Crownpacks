@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/echo_shard_collection",
+ "npc_type": "merchant",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:echo_shard",
+   "count": {
+    "min": 4,
+    "max": 8
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 60,
+  "reputation": 14,
+  "bonus_xp": 260
+ },
+ "dialogue": {
+  "description": "Fragmentos de eco de las ciudades antiguas. Los eruditos dicen que resuenan con el sculk; yo digo que se pagan de maravilla.",
+  "accept": "Bajaré a las ciudades antiguas.",
+  "decline": "Ahí abajo está el Warden. No, gracias.",
+  "in_progress": "En la oscuridad profunda, el silencio es vida. Con cuidado y rapidez, ¡tráeme esos fragmentos!",
+  "complete": "¡Vibran con energía antigua! Los coleccionistas estarán eufóricos. Y tú has vuelto: eso ya es motivo de fiesta."
+ }
+}

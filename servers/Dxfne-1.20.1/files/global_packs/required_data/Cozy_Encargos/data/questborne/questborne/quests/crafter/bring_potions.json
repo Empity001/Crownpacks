@@ -1,0 +1,35 @@
+{
+ "id": "questborne:crafter/bring_potions",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "requires": "questborne:crafter/bring_bread",
+ "reputation_required": 100,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:potion",
+   "count": 8,
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 25,
+  "reputation": 8,
+  "bonus_xp": 80,
+  "items": [
+   {
+    "item": "minecraft:blaze_rod",
+    "count": 2
+   }
+  ]
+ },
+ "dialogue": {
+  "description": "He estado experimentando con la alquimia y me estoy quedando sin reservas. Tráeme 8 pociones, las que sean; solo necesito los frascos y su contenido.",
+  "accept": "Enciendo el soporte para pociones.",
+  "decline": "No es mi especialidad.",
+  "in_progress": "¿Cómo va la alquimia? Necesito esas pociones.",
+  "complete": "¡Excelente! Con esto tengo experimentos para semanas. Bien merecido."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_dragon_breath",
+ "npc_type": "gatherer",
+ "rarity": "epic",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:dragon_breath",
+   "count": {
+    "min": 3,
+    "max": 5
+   },
+   "consume": false
+  }
+ ],
+ "rewards": {
+  "quest_points": 80,
+  "reputation": 18,
+  "bonus_xp": 400
+ },
+ "dialogue": {
+  "description": "Aliento de dragón, embotellado del ataque ácido del Dragón del End. Necesitas frascos vacíos y nervios de acero: recoge las partículas moradas mientras la bestia vuela.",
+  "accept": "Embotellaré la furia del dragón.",
+  "decline": "Acercarse tanto al dragón es una locura.",
+  "in_progress": "Espera a que se pose y suelte su nube ácida, y entra corriendo con los frascos. Manos rápidas. ¡Tú puedes!",
+  "complete": "¡Furia morada en un frasco! Es el único ingrediente para las pociones persistentes. Te pusiste debajo de un dragón... Me dejas sin palabras."
+ }
+}

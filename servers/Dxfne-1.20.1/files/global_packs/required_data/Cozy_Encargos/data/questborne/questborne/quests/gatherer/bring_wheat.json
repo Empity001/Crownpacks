@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_wheat",
+ "npc_type": "gatherer",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:wheat",
+   "count": {
+    "min": 32,
+    "max": 48
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 6,
+  "reputation": 2,
+  "bonus_xp": 35
+ },
+ "dialogue": {
+  "description": "En el campamento suenan las tripas. Los animales necesitan pienso y nosotros pan. Un buen fajo de trigo lo arregla todo.",
+  "accept": "Miraré en los campos.",
+  "decline": "La granja no es lo mío.",
+  "in_progress": "Las tripas rugen más que los zombis por la noche. ¿Y ese trigo?",
+  "complete": "¡Espigas doradas y maduras! Ya huelo el pan. El campamento te lo agradece, y mi barriga también."
+ }
+}

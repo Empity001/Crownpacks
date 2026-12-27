@@ -1,0 +1,27 @@
+{
+ "id": "questborne:explorer/cross_country",
+ "npc_type": "explorer",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "travel_distance",
+   "target": "minecraft:air",
+   "count": 5000
+  }
+ ],
+ "rewards": {
+  "quest_points": 35,
+  "reputation": 8,
+  "bonus_xp": 100
+ },
+ "dialogue": {
+  "description": "Cinco mil bloques: la distancia entre imperios. Cruza montañas, desiertos y océanos en un gran viaje.",
+  "accept": "¡Cinco mil bloques! Mi viaje más largo hasta ahora. ¡A ver qué me espera!",
+  "decline": "Cinco mil es muy ambicioso para mí ahora. Ya llegaré.",
+  "in_progress": "Llevas tiempo fuera. ¡Bien! Los mejores descubrimientos ocurren lejos de lo conocido.",
+  "complete": "¡Cinco mil bloques! Has cruzado continentes enteros. ¡Habrá que actualizar los mapas!"
+ }
+}

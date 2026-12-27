@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_comparators",
+ "npc_type": "crafter",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:comparator",
+   "count": {
+    "min": 4,
+    "max": 8
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 48,
+  "reputation": 11,
+  "bonus_xp": 180
+ },
+ "dialogue": {
+  "description": "Los ingenieros de redstone necesitan comparadores para medir señales. Antorchas y cuarzo sobre piedra, con distancias exactas.",
+  "accept": "Comparadores bien calibrados. Mediré dos veces y montaré una.",
+  "decline": "Tanta precisión me supera hoy.",
+  "in_progress": "Las antorchas deben tener la misma altura. Un pelo de diferencia y la señal falla.",
+  "complete": "Calibrados a la perfección. Medirán la señal hasta el último detalle."
+ }
+}

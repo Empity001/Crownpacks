@@ -1,0 +1,14 @@
+{
+"block.kiwi.first_block": "Bloque de First",
+"block.kiwi.tex_block": "Bloque de Tex",
+"gui.kiwi.builder.convert": "Objetos de Convert",
+"item.kiwi.first_item": "Objeto de First",
+"item.kiwi.item2": "Objeto 2",
+"item.kiwi.item3": "Objeto 3",
+"item.kiwi.item4": "Objeto 4",
+"item.kiwi.test_item": "Objeto de Test",
+"itemGroup.my_mod.items": "Tab",
+"kiwi.config.common": "Común",
+"kiwi.config.customization": "Personalización",
+"kiwi.config.debug": "Depurar"
+}

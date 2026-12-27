@@ -1,0 +1,30 @@
+{
+ "id": "questborne:hunter/guardian_depths",
+ "npc_type": "hunter",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:guardian",
+   "count": {
+    "min": 8,
+    "max": 15
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 28,
+  "reputation": 6,
+  "bonus_xp": 80
+ },
+ "dialogue": {
+  "description": "El monumento oceánico está lleno de guardianes, y sus rayos queman. Necesito algunos cristales, y que dejen de asustar a los pescadores.",
+  "accept": "¿Peces láser submarinos? Un martes cualquiera.",
+  "decline": "No me apetece que me fría un pez.",
+  "in_progress": "El monumento sigue vigilado. Tienes que despejar más.",
+  "complete": "¡Una bolsa entera de cristales de prismarina! Has dejado ese monumento bien tranquilo."
+ }
+}

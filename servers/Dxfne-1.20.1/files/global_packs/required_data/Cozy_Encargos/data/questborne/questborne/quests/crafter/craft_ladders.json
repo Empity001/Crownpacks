@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_ladders",
+ "npc_type": "crafter",
+ "rarity": "common",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:ladder",
+   "count": {
+    "min": 16,
+    "max": 32
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 8,
+  "reputation": 2,
+  "bonus_xp": 35
+ },
+ "dialogue": {
+  "description": "Estoy equipando una mina nueva y necesito escaleras resistentes. Los peldaños deben aguantar a alguien con armadura completa.",
+  "accept": "Haré escaleras que aguanten a un gólem de hierro.",
+  "decline": "Las escaleras no son lo mío ahora mismo.",
+  "in_progress": "Prueba cada peldaño antes de traerlas. No quiero que nadie se caiga por mi culpa.",
+  "complete": "Muy sólidas. A los mineros les durarán muchas temporadas."
+ }
+}

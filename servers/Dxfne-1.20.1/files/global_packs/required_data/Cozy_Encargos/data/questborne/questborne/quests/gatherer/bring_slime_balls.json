@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_slime_balls",
+ "npc_type": "gatherer",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:slime_ball",
+   "count": {
+    "min": 12,
+    "max": 20
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 36,
+  "reputation": 8,
+  "bonus_xp": 120
+ },
+ "dialogue": {
+  "description": "Las bolas de slime son lo más pegajoso y útil que hay: pistones pegajosos, correas, bloques... Busca slimes en pantanos de noche o bajo tierra.",
+  "accept": "Voy a cazar slimes.",
+  "decline": "Cubrirme de baba no es mi estilo.",
+  "in_progress": "Luna llena en los pantanos o ciertas zonas subterráneas: ahí tendrás más suerte.",
+  "complete": "¡Blanditas, saltarinas y perfectas! Habrá inventos toda la semana. Eso sí, lávate las manos."
+ }
+}

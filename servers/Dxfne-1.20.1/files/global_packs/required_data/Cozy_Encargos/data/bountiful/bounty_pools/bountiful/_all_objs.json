@@ -1,0 +1,45 @@
+{
+ "content": {
+  "all_obj_primary_currency": {
+   "type": "item",
+   "content": "minecraft:emerald",
+   "amount": {
+    "min": 1,
+    "max": 24
+   },
+   "unitWorth": 1000,
+   "weightMult": 0.65
+  },
+  "all_obj_dirt": {
+   "type": "item",
+   "content": "minecraft:dirt",
+   "amount": {
+    "min": 24,
+    "max": 64
+   },
+   "unitWorth": 15,
+   "weightMult": 0.2
+  },
+  "all_obj_cobblestone": {
+   "type": "item",
+   "content": "minecraft:cobblestone",
+   "amount": {
+    "min": 24,
+    "max": 64
+   },
+   "unitWorth": 25,
+   "weightMult": 0.2
+  },
+  "all_obj_stonebrick": {
+   "type": "item",
+   "rarity": "UNCOMMON",
+   "content": "minecraft:stone_bricks",
+   "amount": {
+    "min": 12,
+    "max": 64
+   },
+   "unitWorth": 50,
+   "weightMult": 0.2
+  }
+ }
+}

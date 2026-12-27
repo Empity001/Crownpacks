@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/bring_prismarine",
+ "npc_type": "gatherer",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:prismarine_shard",
+   "count": {
+    "min": 16,
+    "max": 24
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 28,
+  "reputation": 7,
+  "bonus_xp": 80
+ },
+ "dialogue": {
+  "description": "Los monumentos oceánicos guardan prismarina, fragmentos verde mar más duros que la piedra. Los guardianes imponen, pero vale la pena. ¿Te animas a bucear?",
+  "accept": "Me enfrentaré a los guardianes.",
+  "decline": "Esos peces láser me aterran.",
+  "in_progress": "¿Problemas con los guardianes? Usa una poción de respiración acuática y no los mires a los ojos.",
+  "complete": "¡Fragmentos de prismarina, aún mojados! Brillan como ninguna otra piedra. Gran trabajo ahí abajo."
+ }
+}

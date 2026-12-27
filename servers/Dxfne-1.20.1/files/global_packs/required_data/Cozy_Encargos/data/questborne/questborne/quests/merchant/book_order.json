@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/book_order",
+ "npc_type": "merchant",
+ "rarity": "uncommon",
+ "reputation_required": 0,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:book",
+   "count": {
+    "min": 12,
+    "max": 24
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 15,
+  "reputation": 4,
+  "bonus_xp": 45
+ },
+ "dialogue": {
+  "description": "Una bibliotecaria está ampliando su biblioteca y necesita libros en blanco. Con la clienta adecuada se venden al triple.",
+  "accept": "Prepararé los libros.",
+  "decline": "No sé encuadernar.",
+  "in_progress": "El mensajero llega mañana. ¡Los necesito en mi estante!",
+  "complete": "¡Qué encuadernación! La bibliotecaria estará encantada. Y las clientas encantadas son generosas."
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "questborne:hunter/nether_gauntlet",
+ "npc_type": "hunter",
+ "rarity": "rare",
+ "reputation_required": 1000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "kill",
+   "target": "minecraft:blaze",
+   "count": {
+    "min": 10,
+    "max": 15
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:wither_skeleton",
+   "count": {
+    "min": 10,
+    "max": 15
+   }
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:ghast",
+   "count": {
+    "min": 5,
+    "max": 8
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 65,
+  "reputation": 15,
+  "bonus_xp": 300
+ },
+ "dialogue": {
+  "description": "El Desafío del Nether: blazes, esqueletos del Wither y ghasts en una sola salida. Separa a los veteranos de las leyendas.",
+  "accept": "¿El Desafío del Nether? Lo estaba esperando.",
+  "decline": "¿Tres enemigos distintos a la vez? Es una locura.",
+  "in_progress": "El Desafío no acaba hasta que caigan todos. Sin atajos.",
+  "complete": "¡Has superado el Desafío y sigues aquí! Se cantarán canciones sobre esto."
+ }
+}

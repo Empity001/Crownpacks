@@ -1,0 +1,31 @@
+{
+ "id": "questborne:merchant/totem_trade",
+ "npc_type": "merchant",
+ "rarity": "rare",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:totem_of_undying",
+   "count": {
+    "min": 1,
+    "max": 2
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 48,
+  "reputation": 11,
+  "bonus_xp": 190
+ },
+ "dialogue": {
+  "description": "Reyes, generales, nobles miedosos: todos quieren un tótem de la inmortalidad. Engañar a la muerte es el mayor lujo, y el lujo es lo mío.",
+  "accept": "Les quitaré un tótem a los invocadores.",
+  "decline": "Los invocadores son demasiado peligrosos.",
+  "in_progress": "Las mansiones están llenas de illagers, pero también de tótems. ¡Piensa en el premio!",
+  "complete": "¡Un tótem de la inmortalidad! No te creerías lo que paga un noble asustado. Magnífico trabajo."
+ }
+}

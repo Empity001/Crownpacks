@@ -1,0 +1,27 @@
+{
+ "id": "questborne:explorer/nether_trek",
+ "npc_type": "explorer",
+ "rarity": "uncommon",
+ "reputation_required": 600,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "travel_distance",
+   "target": "minecraft:air",
+   "count": 5000
+  }
+ ],
+ "rewards": {
+  "quest_points": 40,
+  "reputation": 9,
+  "bonus_xp": 120
+ },
+ "dialogue": {
+  "description": "Cinco mil bloques por el Nether: bosques carmesíes, deltas de basalto y valles de almas. Todo un examen de valor.",
+  "accept": "¡El Nether me espera! ¡Vamos allá!",
+  "decline": "El Nether es muy hostil para mí ahora. Antes necesito mejor equipo.",
+  "in_progress": "El Nether engaña con las distancias. No te pares y vigila las bolas de fuego de los ghasts.",
+  "complete": "¡Cinco mil bloques por el Nether! Casi nadie se atreve. Calor, lava, criaturas... y has vuelto."
+ }
+}

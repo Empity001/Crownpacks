@@ -1,0 +1,27 @@
+{
+ "id": "questborne:explorer/long_journey",
+ "npc_type": "explorer",
+ "rarity": "common",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "3d",
+ "objectives": [
+  {
+   "type": "travel_distance",
+   "target": "minecraft:air",
+   "count": 3000
+  }
+ ],
+ "rewards": {
+  "quest_points": 25,
+  "reputation": 6,
+  "bonus_xp": 70
+ },
+ "dialogue": {
+  "description": "Te esperan tres mil bloques de territorio desconocido. Elige una dirección y no pares hasta que nada te resulte familiar.",
+  "accept": "¿Tres mil bloques hacia lo desconocido? ¡Justo lo que quería!",
+  "decline": "Es una buena caminata. Necesito prepararme más.",
+  "in_progress": "¿Cambian los biomas a tu alrededor? Así sabes que estás llegando a un lugar nuevo.",
+  "complete": "¡Tres mil bloques! Has visto tierras que pocos han pisado."
+ }
+}

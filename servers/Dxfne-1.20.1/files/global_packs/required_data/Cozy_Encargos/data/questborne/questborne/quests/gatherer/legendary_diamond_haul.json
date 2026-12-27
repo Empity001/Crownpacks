@@ -1,0 +1,31 @@
+{
+ "id": "questborne:gatherer/legendary_diamond_haul",
+ "npc_type": "gatherer",
+ "rarity": "epic",
+ "reputation_required": 2000,
+ "repeatable": true,
+ "cooldown": "7d",
+ "objectives": [
+  {
+   "type": "obtain",
+   "item": "minecraft:diamond",
+   "count": {
+    "min": 12,
+    "max": 24
+   },
+   "consume": true
+  }
+ ],
+ "rewards": {
+  "quest_points": 80,
+  "reputation": 18,
+  "bonus_xp": 400
+ },
+ "dialogue": {
+  "description": "Necesito diamantes. No un puñado: una fortuna, un montón completo para equipar una expedición entera. Tarea para una leyenda.",
+  "accept": "Da las minas por vaciadas.",
+  "decline": "Hasta las leyendas tienen límites.",
+  "in_progress": "Fortuna III en el pico y túneles a la altura Y=-59, noche tras noche. Así nacen las leyendas, diamante a diamante.",
+  "complete": "¡Una montaña de diamantes! Llevo toda la vida recolectando y nunca vi tantos juntos. Podrías comprar un reino."
+ }
+}

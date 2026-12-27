@@ -1,0 +1,30 @@
+{
+ "id": "questborne:crafter/craft_blast_furnace",
+ "npc_type": "crafter",
+ "rarity": "uncommon",
+ "reputation_required": 200,
+ "repeatable": true,
+ "cooldown": "5d",
+ "objectives": [
+  {
+   "type": "craft",
+   "item": "minecraft:blast_furnace",
+   "count": {
+    "min": 1,
+    "max": 2
+   }
+  }
+ ],
+ "rewards": {
+  "quest_points": 28,
+  "reputation": 6,
+  "bonus_xp": 75
+ },
+ "dialogue": {
+  "description": "Los hornos normales son demasiado lentos para tanto mineral. Necesito un alto horno que aguante el calor y el volumen.",
+  "accept": "Un alto horno, entonces. Hará el doble de calor.",
+  "decline": "Construir un alto horno me supera por ahora.",
+  "in_progress": "El revestimiento de piedra lisa debe ser perfecto. Una grieta y todo falla.",
+  "complete": "Fundirá más rápido que tres hornos juntos. Una obra magnífica."
+ }
+}

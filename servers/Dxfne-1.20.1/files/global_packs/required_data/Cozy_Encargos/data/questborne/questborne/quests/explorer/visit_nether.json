@@ -1,0 +1,29 @@
+{
+ "id": "questborne:explorer/visit_nether",
+ "npc_type": "explorer",
+ "rarity": "uncommon",
+ "requires": "questborne:explorer/find_village",
+ "reputation_required": 100,
+ "repeatable": false,
+ "cooldown": "0h",
+ "time_limit": "none",
+ "objectives": [
+  {
+   "type": "visit_dimension",
+   "target": "minecraft:the_nether",
+   "count": 1
+  }
+ ],
+ "rewards": {
+  "quest_points": 15,
+  "reputation": 12,
+  "bonus_xp": 150
+ },
+ "dialogue": {
+  "description": "Dicen que bajo nuestros pies hay un reino de fuego llamado Nether. Construye un portal, crúzalo y vuelve para contarlo.",
+  "accept": "Primero necesitaré obsidiana.",
+  "decline": "Todavía no puedo con eso.",
+  "in_progress": "¿Aún no has cruzado? Necesitas un portal de obsidiana. Enciéndelo con un mechero.",
+  "complete": "¡Has ido al Nether y has vuelto! Pocos pueden decirlo. Qué valor."
+ }
+}
