@@ -12,7 +12,7 @@
       "name": "Dxfne",
       "description": "",
       "icon": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/icon.png?v=d45add6d79cc",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "address": "",
       "minecraftVersion": "1.20.1",
       "mainServer": false,
@@ -14455,6 +14455,160 @@
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/pack.mcmeta",
             "MD5": "d710be74c6d797c577488fa768929359",
             "path": "global_packs/required_resources/Cozy_Espanol/pack.mcmeta"
+          }
+        },
+        {
+          "id": "feed_bag_1.png",
+          "name": "feed_bag_1.png",
+          "type": "File",
+          "artifact": {
+            "size": 245783,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/bags/feed_bag_1.png",
+            "MD5": "f4cfb6843dc8c05c612a4572fe7a278f",
+            "path": "global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/bags/feed_bag_1.png"
+          }
+        },
+        {
+          "id": "feed_bag_2.png",
+          "name": "feed_bag_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 222742,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/bags/feed_bag_2.png",
+            "MD5": "b6dc66cacd1a5465936e83387ec4bab4",
+            "path": "global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/bags/feed_bag_2.png"
+          }
+        },
+        {
+          "id": "feed_bag_3.png",
+          "name": "feed_bag_3.png",
+          "type": "File",
+          "artifact": {
+            "size": 236498,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/bags/feed_bag_3.png",
+            "MD5": "4ae76651549af0041faebc89778122f3",
+            "path": "global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/bags/feed_bag_3.png"
+          }
+        },
+        {
+          "id": "feed_bag_4.png",
+          "name": "feed_bag_4.png",
+          "type": "File",
+          "artifact": {
+            "size": 242158,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/bags/feed_bag_4.png",
+            "MD5": "05428832de974cd7f1a8495c17d723eb",
+            "path": "global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/bags/feed_bag_4.png"
+          }
+        },
+        {
+          "id": "sds_1.png",
+          "name": "sds_1.png",
+          "type": "File",
+          "artifact": {
+            "size": 14965,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/jumps/showjump/sds_1.png",
+            "MD5": "aa7554e3863caabea8ff647c4b053ca3",
+            "path": "global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/jumps/showjump/sds_1.png"
+          }
+        },
+        {
+          "id": "sds_2.png",
+          "name": "sds_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 14965,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/jumps/showjump/sds_2.png",
+            "MD5": "aa7554e3863caabea8ff647c4b053ca3",
+            "path": "global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/jumps/showjump/sds_2.png"
+          }
+        },
+        {
+          "id": "english_saddle_swem_2.png",
+          "name": "english_saddle_swem_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 9898,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/tack/saddles/english_saddle_swem_2.png",
+            "MD5": "dafb3e1fea6fba4a6ddb959039bfde1a",
+            "path": "global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/tack/saddles/english_saddle_swem_2.png"
+          }
+        },
+        {
+          "id": "english_saddle_swem_4.png",
+          "name": "english_saddle_swem_4.png",
+          "type": "File",
+          "artifact": {
+            "size": 13610,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/tack/saddles/english_saddle_swem_4.png",
+            "MD5": "d0c3b3468caaa576c6261af656e5c4bd",
+            "path": "global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/block/tack/saddles/english_saddle_swem_4.png"
+          }
+        },
+        {
+          "id": "fencelogo.png",
+          "name": "fencelogo.png",
+          "type": "File",
+          "artifact": {
+            "size": 4120,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/item/fencelogo.png",
+            "MD5": "d15e7498fc4382cd619e5b4208e0f43d",
+            "path": "global_packs/required_resources/Cozy_Optimizado/assets/bageksdeco/textures/item/fencelogo.png"
+          }
+        },
+        {
+          "id": "2023-12-06_09.58.08.png",
+          "name": "2023-12-06_09.58.08.png",
+          "type": "File",
+          "artifact": {
+            "size": 4012,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/assets/placeable_food/textures/block/2023-12-06_09.58.08.png",
+            "MD5": "0eefe7bd95feeae1b982cdf4c797a9ae",
+            "path": "global_packs/required_resources/Cozy_Optimizado/assets/placeable_food/textures/block/2023-12-06_09.58.08.png"
+          }
+        },
+        {
+          "id": "honeycombbee.png",
+          "name": "honeycombbee.png",
+          "type": "File",
+          "artifact": {
+            "size": 109466,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/assets/placeable_food/textures/block/honeycombbee.png",
+            "MD5": "fe33265b229271b2b249873442e21516",
+            "path": "global_packs/required_resources/Cozy_Optimizado/assets/placeable_food/textures/block/honeycombbee.png"
+          }
+        },
+        {
+          "id": "637566302617228690.png",
+          "name": "637566302617228690.png",
+          "type": "File",
+          "artifact": {
+            "size": 5991,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/assets/whisperers_jungle_temple/textures/item/637566302617228690.png",
+            "MD5": "f4a08683ff37c674f18dae95439d3392",
+            "path": "global_packs/required_resources/Cozy_Optimizado/assets/whisperers_jungle_temple/textures/item/637566302617228690.png"
+          }
+        },
+        {
+          "id": "darkerversion.png",
+          "name": "darkerversion.png",
+          "type": "File",
+          "artifact": {
+            "size": 5222,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/assets/whisperers_jungle_temple/textures/item/darkerversion.png",
+            "MD5": "197134e506be8bbfcf337270a57d73e5",
+            "path": "global_packs/required_resources/Cozy_Optimizado/assets/whisperers_jungle_temple/textures/item/darkerversion.png"
+          }
+        },
+        {
+          "id": "pack.mcmeta",
+          "name": "pack.mcmeta",
+          "type": "File",
+          "artifact": {
+            "size": 87,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Optimizado/pack.mcmeta",
+            "MD5": "37c0bc60d6d5d19f8d2fc14ba0dff27c",
+            "path": "global_packs/required_resources/Cozy_Optimizado/pack.mcmeta"
           }
         },
         {
