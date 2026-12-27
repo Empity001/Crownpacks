@@ -198,6 +198,89 @@
     "max": 6
    },
    "unitWorth": 220
+  },
+  "cozy_cocina_objs_kaleidoscope_cookery_baozi": {
+   "type": "item",
+   "content": "kaleidoscope_cookery:baozi",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 200
+  },
+  "cozy_cocina_objs_kaleidoscope_cookery_braised_beef": {
+   "type": "item",
+   "content": "kaleidoscope_cookery:braised_beef",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 500
+  },
+  "cozy_cocina_objs_moredelight_mashed_potatoes": {
+   "type": "item",
+   "content": "moredelight:mashed_potatoes",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 400
+  },
+  "cozy_cocina_objs_moredelight_hamburger_with_cheese": {
+   "type": "item",
+   "content": "moredelight:hamburger_with_cheese",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 600
+  },
+  "cozy_cocina_objs_ubesdelight_lumpia": {
+   "type": "item",
+   "content": "ubesdelight:lumpia",
+   "amount": {
+    "min": 2,
+    "max": 6
+   },
+   "unitWorth": 250
+  },
+  "cozy_cocina_objs_dumplings_delight_tomato_egg_boiled_dumpling": {
+   "type": "item",
+   "content": "dumplings_delight:tomato_egg_boiled_dumpling",
+   "amount": {
+    "min": 2,
+    "max": 6
+   },
+   "unitWorth": 250
+  },
+  "cozy_cocina_objs_candlelight_lasagne": {
+   "type": "item",
+   "content": "candlelight:lasagne",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 900,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_cocina_objs_candlelight_mushroom_soup": {
+   "type": "item",
+   "content": "candlelight:mushroom_soup",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 450
+  },
+  "cozy_cocina_objs_rusticdelight_cherry_blossom_pancakes": {
+   "type": "item",
+   "content": "rusticdelight:cherry_blossom_pancakes",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 600,
+   "rarity": "UNCOMMON"
   }
  }
 }

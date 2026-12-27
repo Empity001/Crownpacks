@@ -1,0 +1,9 @@
+{
+ "objectives": [
+  "reposteria_objs"
+ ],
+ "rewards": [
+  "reposteria_rews",
+  "_all_rews"
+ ]
+}

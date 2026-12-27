@@ -1,0 +1,21 @@
+{
+"advancement.bakery.get_misslilitu_biscuit": "¡Está claro que no se parece a ella!",
+"advancement.bakery.get_misslilitu_biscuit.desc": "Consigue una galleta MissLilitu",
+"block.bakery.iron_bench": "Banco de hierro",
+"item.bakery.bread_with_jam": "Pan con mermelada",
+"item.bakery.grilled_bacon_sandwich": "Sándwich de beicon a la parrilla",
+"item.bakery.grilled_salmon_sandwich": "Sándwich de salmón a la parrilla",
+"tooltip.bakery.banner.thankyou_1": "Una recompensa por hacer todos los productos de panadería",
+"tooltip.bakery.banner.thankyou_2": "Al colocarlo:",
+"tooltip.bakery.banner.thankyou_3": "¡Gracias por jugar a Bakery!",
+"tooltip.bakery.banner.thankyou_4": "Da resistencia en un radio de 8 bloques",
+"tooltip.bakery.cakedoughonstation": "Pon masa de tarta sobre la mesa de repostería para empezar",
+"sound.bakery.cake_cut": "Se corta una tarta",
+"sound.bakery.cabinet_close": "Armario de Closing",
+"sound.bakery.cabinet_open": "Armario de Opening",
+"sound.bakery.drawer_close": "Cajón de Closing",
+"sound.bakery.drawer_open": "Cajón de Opening",
+"sound.bakery.cooking_pot_hit": "¡Clang!",
+"gui.bakery.street_sign.edit": "Editar cartel",
+"gui.bakery.street_sign.done": "Hecho"
+}

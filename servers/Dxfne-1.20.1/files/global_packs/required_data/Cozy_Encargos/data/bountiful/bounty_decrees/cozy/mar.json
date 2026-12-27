@@ -1,0 +1,9 @@
+{
+ "objectives": [
+  "mar_objs"
+ ],
+ "rewards": [
+  "mar_rews",
+  "_all_rews"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "content": {
+  "cozy_mar_objs_crabbersdelight_crab": {
+   "type": "item",
+   "content": "crabbersdelight:crab",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 350
+  },
+  "cozy_mar_objs_crabbersdelight_shrimp": {
+   "type": "item",
+   "content": "crabbersdelight:shrimp",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 150
+  },
+  "cozy_mar_objs_crabbersdelight_clam": {
+   "type": "item",
+   "content": "crabbersdelight:clam",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 150
+  },
+  "cozy_mar_objs_crabbersdelight_crab_cakes": {
+   "type": "item",
+   "content": "crabbersdelight:crab_cakes",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 500
+  },
+  "cozy_mar_objs_crabbersdelight_clam_chowder": {
+   "type": "item",
+   "content": "crabbersdelight:clam_chowder",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 800,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_mar_objs_crabbersdelight_coconut": {
+   "type": "item",
+   "content": "crabbersdelight:coconut",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 250
+  },
+  "cozy_mar_objs_oceansdelight_seagrass_salad": {
+   "type": "item",
+   "content": "oceansdelight:seagrass_salad",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 350
+  },
+  "cozy_mar_objs_minecraft_kelp": {
+   "type": "item",
+   "content": "minecraft:kelp",
+   "amount": {
+    "min": 6,
+    "max": 24
+   },
+   "unitWorth": 30
+  },
+  "cozy_mar_objs_minecraft_salmon": {
+   "type": "item",
+   "content": "minecraft:salmon",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 110
+  }
+ }
+}

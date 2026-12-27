@@ -67,5 +67,7 @@
  "bountiful.tooltip.required": "Se necesita",
  "bountiful.tooltip.rewards": "Recompensas",
  "bountiful.tooltip.expired": "Caducado",
- "bountiful.tooltip.requirements": "No cumples los requisitos."
+ "bountiful.tooltip.requirements": "No cumples los requisitos.",
+ "bountiful.decree.reposteria.name": "Repostería",
+ "bountiful.decree.mar.name": "Del mar a la mesa"
 }

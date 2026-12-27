@@ -823,6 +823,16 @@
           }
         },
         {
+          "id": "net.redstonegames:chefsdelight:1.0.5-forge-1.20.1@jar",
+          "name": "Chefs Delight",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 104288,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/chefs-delight-1.0.5-forge-1.20.1.jar",
+            "MD5": "90ac56fcd8ab009b353395baff8684bd"
+          }
+        },
+        {
           "id": "cherryhouse:cherry_house:1.0.1@jar",
           "name": "Cherry House",
           "type": "ForgeMod",
@@ -917,9 +927,9 @@
           "name": "Creatures and Beasts: Unofficial Port",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1355676,
-            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/CNB-1.20.1-forge-1.7.10.jar",
-            "MD5": "63cf18f52f36cb610d7ab46458b42b22"
+            "size": 1345235,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/CNB-1.20.1-forge-1.7.10-refmapfix.jar",
+            "MD5": "b41d3b9e69f3a5ba2cd268b5797b106e"
           }
         },
         {
@@ -963,6 +973,16 @@
           }
         },
         {
+          "id": "net.blay09.mods:cookingforblockheads:16.0.17@jar",
+          "name": "CookingForBlockheads",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 842406,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/cookingforblockheads-forge-1.20.1-16.0.17.jar",
+            "MD5": "c755be5b3dee119b4e20e4ac04256a04"
+          }
+        },
+        {
           "id": "codyhuh.coralup:coralup:1.20.1-1.0.1@jar",
           "name": "Coral Up",
           "type": "ForgeMod",
@@ -990,6 +1010,16 @@
             "size": 3625445,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/cozy_home-3.0.4-forge-1.20.1.jar",
             "MD5": "72c61019ef4c06b898871397cc057936"
+          }
+        },
+        {
+          "id": "alabaster.crabbersdelight:crabbersdelight:1.2.3@jar",
+          "name": "Crabber's Delight",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 619166,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/crabbersdelight-1.20.1-1.2.3.jar",
+            "MD5": "35bd33074602634b1c88a0ae97ff6d86"
           }
         },
         {
@@ -1153,6 +1183,16 @@
           }
         },
         {
+          "id": "com.axperty:delightlib:26.05.18-1.20-forge@jar",
+          "name": "Delight Lib",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 59764,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/delightlib-26.05.18-1.20-forge.jar",
+            "MD5": "a3c3849245531a93af0adc21bde052b9"
+          }
+        },
+        {
           "id": "desertoasis:desert_oasis:1.0.2@jar",
           "name": "Desert Oasis",
           "type": "ForgeMod",
@@ -1160,6 +1200,16 @@
             "size": 16868,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/desert_oasis-1.0.2-forge-1.20.1.jar",
             "MD5": "ff798df927869dd4eef52c98227e3d09"
+          }
+        },
+        {
+          "id": "com.pockyl:diegesis:1.0.0-beta.34@jar",
+          "name": "Diegesis",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2368984,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/diegesis-forge-1.20.1-1.0.0-beta.34.jar",
+            "MD5": "e7a91886004eeda2c0528dd844ffcab7"
           }
         },
         {
@@ -1200,6 +1250,16 @@
             "size": 281881,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar",
             "MD5": "9e697a6fc08c7241b870e9ed0b3f67d1"
+          }
+        },
+        {
+          "id": "com.tyxcnjiu.main.dumplingsdelight:dumplings_delight:1.3.3@jar",
+          "name": "DumplingsDelight",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 305672,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/Dumplings%20Delight-1.20.1-Forge-1.3.3.jar",
+            "MD5": "df365a7619103586fec7ce6f5d69a2a7"
           }
         },
         {
@@ -1513,6 +1573,16 @@
           }
         },
         {
+          "id": "dev.xkmc.fruitsdelight.init:fruitsdelight:1.1.4@jar",
+          "name": "Fruits Delight",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1916586,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/fruitsdelight-1.1.4.jar",
+            "MD5": "eb926d259e394ded89a8607b0d372a93"
+          }
+        },
+        {
           "id": "net.mcreator.furniturebeetle:beetle_f:0.7.0@jar",
           "name": "Furniture Beetle",
           "type": "ForgeMod",
@@ -1613,6 +1683,16 @@
           }
         },
         {
+          "id": "com.pockyl:handson_delight:1.10.0@jar",
+          "name": "Hands-On Delight",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2201813,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/handson_delight-forge-1.20.1-1.10.0.jar",
+            "MD5": "f73f05a3ec65d9de41d5df4a3ae8d566"
+          }
+        },
+        {
           "id": "dev.hybridlabs:hapi:1.1.3@jar",
           "name": "Hybrid API",
           "type": "ForgeMod",
@@ -1630,6 +1710,16 @@
             "size": 1184224,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/hearth_and_home-forge-1.20.1-2.0.1.jar",
             "MD5": "e35ffcba8a2dddf15758aadeff1a49f5"
+          }
+        },
+        {
+          "id": "alabaster.hearthandharvest:hearthandharvest:1.4.3@jar",
+          "name": "Hearth and Harvest",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3173220,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/hearthandharvest-1.20.1-1.4.3.jar",
+            "MD5": "b3465fef4b86c0f1bf72fa8994f2b544"
           }
         },
         {
@@ -1773,6 +1863,16 @@
           }
         },
         {
+          "id": "com.github.ysbbbbbb.kaleidoscopecookery:kaleidoscope_cookery:1.8.0-forge+mc1.20.1@jar",
+          "name": "Kaleidoscope Cookery",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4001414,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/kaleidoscopecookery-1.8.0-forge+mc1.20.1.jar",
+            "MD5": "af5af86022500955b5847e1b395d43a8"
+          }
+        },
+        {
           "id": "io.ejekta:kambrik:6.1.1+1.20.1@jar",
           "name": "Kambrik",
           "type": "ForgeMod",
@@ -1853,6 +1953,16 @@
           }
         },
         {
+          "id": "net.satisfy:bakery:2.0.6@jar",
+          "name": "[Let's Do] Bakery",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1222186,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/letsdo-bakery-forge-2.0.6.jar",
+            "MD5": "609043b4852fe5f9965c396d3df71fbd"
+          }
+        },
+        {
           "id": "net.satisfy:beachparty:2.0.3@jar",
           "name": "[Let's Do] Beachparty",
           "type": "ForgeMod",
@@ -1860,6 +1970,16 @@
             "size": 7463557,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/letsdo-beachparty-forge-2.0.3.jar",
             "MD5": "ee8759529664e9400e3e5c9e423cc0cd"
+          }
+        },
+        {
+          "id": "net.satisfy:candlelight:2.0.5@jar",
+          "name": "[Let's Do] Candlelight",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2507744,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/letsdo-candlelight-forge-2.0.5.jar",
+            "MD5": "7f929519324317860239d5550044e23d"
           }
         },
         {
@@ -2163,6 +2283,16 @@
           }
         },
         {
+          "id": "com.axperty:moredelight:26.05.20-1.20-forge@jar",
+          "name": "More Delight",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 144021,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/moredelight-26.05.20-1.20-forge.jar",
+            "MD5": "22e66e9157c298c544bd8b20752a0494"
+          }
+        },
+        {
           "id": "com.ezfiez:moregrass:5.0@jar",
           "name": "MoreGrassEZ",
           "type": "ForgeMod",
@@ -2253,6 +2383,16 @@
           }
         },
         {
+          "id": "com.teamabnormals.neapolitan.core:neapolitan:5.1.0@jar",
+          "name": "Neapolitan",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4797150,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/neapolitan-1.20.1-5.1.0.jar",
+            "MD5": "3e63c5504cadd3c421f3941030e5d84b"
+          }
+        },
+        {
           "id": "net.mcreator:villagersellanimals:1.2.1@jar",
           "name": "Villagers Sell Animals (by NoCube)",
           "type": "ForgeMod",
@@ -2280,6 +2420,16 @@
             "size": 1137730,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/obscure_tooltips-forge-1.20.1-3.10.0.jar",
             "MD5": "56f4fed0f411e4a95e72dc32fd88ff07"
+          }
+        },
+        {
+          "id": "com.scouter:oceansdelight:1.0.2-1.20@jar",
+          "name": "Ocean's Delight",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 90353,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/oceansdelight-1.0.2-1.20.jar",
+            "MD5": "eaa8c0ba3771042829fd5396ad8b5e06"
           }
         },
         {
@@ -2370,6 +2520,16 @@
             "size": 642732,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/Patchouli-1.20.1-85-FORGE.jar",
             "MD5": "78bd223d069fa9491e940d99a8f426b3"
+          }
+        },
+        {
+          "id": "club.someoneice.pineapple:pineapple_delight:1.1.4-1.20.1-forge@jar",
+          "name": "Pineapple Delight",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 672017,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/PineappleDelight-1.1.4-1.20.1-forge.jar",
+            "MD5": "48fe71edb8a4d4b7f3a25e8c1d9fd9a3"
           }
         },
         {
@@ -2613,6 +2773,16 @@
           }
         },
         {
+          "id": "com.phantomwing:rusticdelight:1.7.0@jar",
+          "name": "Rustic Delight",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1069222,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/rusticdelight-forge-1.20.1-1.7.0.jar",
+            "MD5": "f32fe1c209aeed3df7c3bfe6242fadb1"
+          }
+        },
+        {
           "id": "com.legacy:scuba_gear:1.0.6@jar",
           "name": "Scuba Gear",
           "type": "ForgeMod",
@@ -2630,6 +2800,16 @@
             "size": 77732,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/Searchables-forge-1.20.1-1.0.3.jar",
             "MD5": "9f5418e9c08c18a375ef42fada4bcef2"
+          }
+        },
+        {
+          "id": "com.cosmicgelatin.seasonals.core:seasonals:1.20.1-5.0.2@jar",
+          "name": "Seasonals",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 245317,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/seasonals-1.20.1-5.0.2.jar",
+            "MD5": "ed825bbc8bc0414d4904fd7c6119ad1d"
           }
         },
         {
@@ -3000,6 +3180,16 @@
             "size": 3743339,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/txnilib-forge-1.0.24-1.20.1.jar",
             "MD5": "31823d0999fda413af6dc226481e404a"
+          }
+        },
+        {
+          "id": "com.chefmooon:ubesdelight:0.4.16@jar",
+          "name": "Ube's Delight",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1117148,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/forgemods/required/ubesdelight-forge-1.20.1-0.4.16.jar",
+            "MD5": "df5fc82ca9035b8cd133955e54fdd76c"
           }
         },
         {
@@ -8504,6 +8694,28 @@
           }
         },
         {
+          "id": "mar.json",
+          "name": "mar.json",
+          "type": "File",
+          "artifact": {
+            "size": 90,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_decrees/cozy/mar.json",
+            "MD5": "a2e091118841a1f9aa7fd8e4fa859500",
+            "path": "global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_decrees/cozy/mar.json"
+          }
+        },
+        {
+          "id": "reposteria.json",
+          "name": "reposteria.json",
+          "type": "File",
+          "artifact": {
+            "size": 104,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_decrees/cozy/reposteria.json",
+            "MD5": "66cd69edb0b0a6f6a909212eb19f0e2f",
+            "path": "global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_decrees/cozy/reposteria.json"
+          }
+        },
+        {
           "id": "starcatcher.json",
           "name": "starcatcher.json",
           "type": "File",
@@ -8530,9 +8742,9 @@
           "name": "cocina_objs.json",
           "type": "File",
           "artifact": {
-            "size": 4211,
+            "size": 6083,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_pools/cozy/cocina_objs.json",
-            "MD5": "57ac3affb8f44c3392d9f46d7f1f436c",
+            "MD5": "3b910d44f84caa452a35f4b6e2661ccb",
             "path": "global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_pools/cozy/cocina_objs.json"
           }
         },
@@ -8589,6 +8801,50 @@
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_pools/cozy/hogar_rews.json",
             "MD5": "6dbba69f3d400fb4fae13d7d7f7e73d6",
             "path": "global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_pools/cozy/hogar_rews.json"
+          }
+        },
+        {
+          "id": "mar_objs.json",
+          "name": "mar_objs.json",
+          "type": "File",
+          "artifact": {
+            "size": 1711,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_pools/cozy/mar_objs.json",
+            "MD5": "26d6d5fdd3b22c420b242d37ec22ed02",
+            "path": "global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_pools/cozy/mar_objs.json"
+          }
+        },
+        {
+          "id": "mar_rews.json",
+          "name": "mar_rews.json",
+          "type": "File",
+          "artifact": {
+            "size": 1278,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_pools/cozy/mar_rews.json",
+            "MD5": "5fa054943af9b96bf860b2a5d3766f6a",
+            "path": "global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_pools/cozy/mar_rews.json"
+          }
+        },
+        {
+          "id": "reposteria_objs.json",
+          "name": "reposteria_objs.json",
+          "type": "File",
+          "artifact": {
+            "size": 3006,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_pools/cozy/reposteria_objs.json",
+            "MD5": "35bb83668eaa8091031605b675304571",
+            "path": "global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_pools/cozy/reposteria_objs.json"
+          }
+        },
+        {
+          "id": "reposteria_rews.json",
+          "name": "reposteria_rews.json",
+          "type": "File",
+          "artifact": {
+            "size": 2071,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_pools/cozy/reposteria_rews.json",
+            "MD5": "7ac8aff5d225c46ba150ae1a3e1bda8b",
+            "path": "global_packs/required_data/Cozy_Encargos/data/bountiful/bounty_pools/cozy/reposteria_rews.json"
           }
         },
         {
@@ -12347,6 +12603,17 @@
           "name": "es_es.json",
           "type": "File",
           "artifact": {
+            "size": 1223,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/bakery/lang/es_es.json",
+            "MD5": "8762cc048bf22b01876d178b77b6debc",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/bakery/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
             "size": 1922,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/balm/lang/es_es.json",
             "MD5": "823b628cd14408ef8d7d8a5a5bd8ab22",
@@ -12468,9 +12735,9 @@
           "name": "es_ar.json",
           "type": "File",
           "artifact": {
-            "size": 4112,
+            "size": 4217,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_ar.json",
-            "MD5": "412cdfcd5c2531379dfd4fe0936737a8",
+            "MD5": "7931d676f59ed4e8fa06cdabe6002ddf",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_ar.json"
           }
         },
@@ -12479,9 +12746,9 @@
           "name": "es_cl.json",
           "type": "File",
           "artifact": {
-            "size": 4112,
+            "size": 4217,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_cl.json",
-            "MD5": "412cdfcd5c2531379dfd4fe0936737a8",
+            "MD5": "7931d676f59ed4e8fa06cdabe6002ddf",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_cl.json"
           }
         },
@@ -12490,9 +12757,9 @@
           "name": "es_ec.json",
           "type": "File",
           "artifact": {
-            "size": 4112,
+            "size": 4217,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_ec.json",
-            "MD5": "412cdfcd5c2531379dfd4fe0936737a8",
+            "MD5": "7931d676f59ed4e8fa06cdabe6002ddf",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_ec.json"
           }
         },
@@ -12501,9 +12768,9 @@
           "name": "es_es.json",
           "type": "File",
           "artifact": {
-            "size": 4112,
+            "size": 4217,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_es.json",
-            "MD5": "412cdfcd5c2531379dfd4fe0936737a8",
+            "MD5": "7931d676f59ed4e8fa06cdabe6002ddf",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_es.json"
           }
         },
@@ -12512,9 +12779,9 @@
           "name": "es_mx.json",
           "type": "File",
           "artifact": {
-            "size": 4112,
+            "size": 4217,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_mx.json",
-            "MD5": "412cdfcd5c2531379dfd4fe0936737a8",
+            "MD5": "7931d676f59ed4e8fa06cdabe6002ddf",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_mx.json"
           }
         },
@@ -12523,9 +12790,9 @@
           "name": "es_uy.json",
           "type": "File",
           "artifact": {
-            "size": 4112,
+            "size": 4217,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_uy.json",
-            "MD5": "412cdfcd5c2531379dfd4fe0936737a8",
+            "MD5": "7931d676f59ed4e8fa06cdabe6002ddf",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_uy.json"
           }
         },
@@ -12534,9 +12801,9 @@
           "name": "es_ve.json",
           "type": "File",
           "artifact": {
-            "size": 4112,
+            "size": 4217,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_ve.json",
-            "MD5": "412cdfcd5c2531379dfd4fe0936737a8",
+            "MD5": "7931d676f59ed4e8fa06cdabe6002ddf",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/bountiful/lang/es_ve.json"
           }
         },
@@ -12549,6 +12816,28 @@
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/buzzier_bees/lang/es_es.json",
             "MD5": "6d1282040606655b2d6bad004c7fa623",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/buzzier_bees/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
+            "size": 1540,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/candlelight/lang/es_es.json",
+            "MD5": "3faefa5ff8d93fb655b5d03706df303b",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/candlelight/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
+            "size": 237,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/chefsdelight/lang/es_es.json",
+            "MD5": "32441980ea219b1799de8656743c6fe3",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/chefsdelight/lang/es_es.json"
           }
         },
         {
@@ -12633,6 +12922,17 @@
           "name": "es_es.json",
           "type": "File",
           "artifact": {
+            "size": 1702,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/cookingforblockheads/lang/es_es.json",
+            "MD5": "f973ea4d2318d59cba0d7ff988feb0bf",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/cookingforblockheads/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
             "size": 1313,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/coralup/lang/es_es.json",
             "MD5": "d7d6e162643bc8ecc3b5fcd62a91e16e",
@@ -12648,6 +12948,17 @@
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/cozy_home/lang/es_es.json",
             "MD5": "88717fc0a0755e970c87127d7a188f3f",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/cozy_home/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
+            "size": 10019,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/crabbersdelight/lang/es_es.json",
+            "MD5": "e0224b1ae6c98e76e374a33037b73b75",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/crabbersdelight/lang/es_es.json"
           }
         },
         {
@@ -12747,6 +13058,17 @@
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/drippyloadingscreen/lang/es_es.json",
             "MD5": "358ea20f695038d4e56e1c174bb16c87",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/drippyloadingscreen/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
+            "size": 4412,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/dumplings_delight/lang/es_es.json",
+            "MD5": "f2b5422ce1034edb014003bdf9d3888b",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/dumplings_delight/lang/es_es.json"
           }
         },
         {
@@ -13051,10 +13373,32 @@
           "name": "es_es.json",
           "type": "File",
           "artifact": {
+            "size": 2842,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/handson_delight/lang/es_es.json",
+            "MD5": "eb9f313890dcbef6ac23601d010c19d8",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/handson_delight/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
             "size": 49,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/hapi/lang/es_es.json",
             "MD5": "9887af29759e841397603badd0a1da8c",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/hapi/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
+            "size": 37528,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/hearthandharvest/lang/es_es.json",
+            "MD5": "1511c00f2a311baa7ce5ffc0929a8597",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/hearthandharvest/lang/es_es.json"
           }
         },
         {
@@ -13176,6 +13520,17 @@
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/justoutdoorstuffs/lang/es_es.json",
             "MD5": "678ffaa9aec2073928c406607af146ac",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/justoutdoorstuffs/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
+            "size": 18982,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/kaleidoscope_cookery/lang/es_es.json",
+            "MD5": "c44cd0e80d63cfe7060ba181769f72da",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/kaleidoscope_cookery/lang/es_es.json"
           }
         },
         {
@@ -13469,6 +13824,28 @@
           "name": "es_es.json",
           "type": "File",
           "artifact": {
+            "size": 2945,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/neapolitan/lang/es_es.json",
+            "MD5": "cc499de1a62244b5400967419801f7f2",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/neapolitan/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
+            "size": 1512,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/oceansdelight/lang/es_es.json",
+            "MD5": "b67689b81906d638fea4da7c7ba4c6dc",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/oceansdelight/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
             "size": 2597,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/particlerain/lang/es_es.json",
             "MD5": "b17f8c929cacca82169e446d0287140b",
@@ -13495,6 +13872,17 @@
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/particular/lang/es_es.json",
             "MD5": "6b9ce0252702a871f705865b4df746b2",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/particular/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
+            "size": 462,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/pineapple_delight/lang/es_es.json",
+            "MD5": "9e2b7b8fb86073e44c2cb65f7c574ba5",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/pineapple_delight/lang/es_es.json"
           }
         },
         {
@@ -13590,10 +13978,32 @@
           "name": "es_es.json",
           "type": "File",
           "artifact": {
+            "size": 17793,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/rusticdelight/lang/es_es.json",
+            "MD5": "87fd29eeb0d656e1e13b93b59589043c",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/rusticdelight/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
             "size": 4949,
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/seadwellers/lang/es_es.json",
             "MD5": "3e5e2738e6b0ad668db1ed81557cdc2f",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/seadwellers/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
+            "size": 1859,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/seasonals/lang/es_es.json",
+            "MD5": "f1aeddc9dff02d88d886b6a4881c76cc",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/seasonals/lang/es_es.json"
           }
         },
         {
@@ -13869,6 +14279,17 @@
             "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/twigs/lang/es_es.json",
             "MD5": "61e54bc20ae781a7a655f5900a3fe640",
             "path": "global_packs/required_resources/Cozy_Espanol/assets/twigs/lang/es_es.json"
+          }
+        },
+        {
+          "id": "es_es.json",
+          "name": "es_es.json",
+          "type": "File",
+          "artifact": {
+            "size": 14452,
+            "url": "https://empity001.github.io/Crownpacks/servers/Dxfne-1.20.1/files/global_packs/required_resources/Cozy_Espanol/assets/ubesdelight/lang/es_es.json",
+            "MD5": "b55770c787dca70b8cb1fc944a823aed",
+            "path": "global_packs/required_resources/Cozy_Espanol/assets/ubesdelight/lang/es_es.json"
           }
         },
         {

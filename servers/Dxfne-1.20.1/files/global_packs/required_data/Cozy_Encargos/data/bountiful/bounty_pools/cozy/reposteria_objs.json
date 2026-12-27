@@ -1,0 +1,141 @@
+{
+ "content": {
+  "cozy_reposteria_objs_bakery_croissant": {
+   "type": "item",
+   "content": "bakery:croissant",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 200
+  },
+  "cozy_reposteria_objs_bakery_baguette": {
+   "type": "item",
+   "content": "bakery:baguette",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 250
+  },
+  "cozy_reposteria_objs_bakery_strawberry_cupcake": {
+   "type": "item",
+   "content": "bakery:strawberry_cupcake",
+   "amount": {
+    "min": 2,
+    "max": 6
+   },
+   "unitWorth": 250
+  },
+  "cozy_reposteria_objs_bakery_apple_cupcake": {
+   "type": "item",
+   "content": "bakery:apple_cupcake",
+   "amount": {
+    "min": 2,
+    "max": 6
+   },
+   "unitWorth": 250
+  },
+  "cozy_reposteria_objs_bakery_donut": {
+   "type": "item",
+   "content": "bakery:donut",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 220
+  },
+  "cozy_reposteria_objs_bakery_chocolate_truffle": {
+   "type": "item",
+   "content": "bakery:chocolate_truffle",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 200
+  },
+  "cozy_reposteria_objs_bakery_strawberry_cake": {
+   "type": "item",
+   "content": "bakery:strawberry_cake",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 1200,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_reposteria_objs_neapolitan_chocolate_ice_cream": {
+   "type": "item",
+   "content": "neapolitan:chocolate_ice_cream",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 500
+  },
+  "cozy_reposteria_objs_neapolitan_mint_ice_cream": {
+   "type": "item",
+   "content": "neapolitan:mint_ice_cream",
+   "amount": {
+    "min": 1,
+    "max": 3
+   },
+   "unitWorth": 500
+  },
+  "cozy_reposteria_objs_neapolitan_banana_bread": {
+   "type": "item",
+   "content": "neapolitan:banana_bread",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 300
+  },
+  "cozy_reposteria_objs_neapolitan_chocolate_bar": {
+   "type": "item",
+   "content": "neapolitan:chocolate_bar",
+   "amount": {
+    "min": 2,
+    "max": 8
+   },
+   "unitWorth": 180
+  },
+  "cozy_reposteria_objs_fruitsdelight_blueberry_muffin": {
+   "type": "item",
+   "content": "fruitsdelight:blueberry_muffin",
+   "amount": {
+    "min": 2,
+    "max": 6
+   },
+   "unitWorth": 250
+  },
+  "cozy_reposteria_objs_fruitsdelight_cranberry_cookie": {
+   "type": "item",
+   "content": "fruitsdelight:cranberry_cookie",
+   "amount": {
+    "min": 4,
+    "max": 12
+   },
+   "unitWorth": 110
+  },
+  "cozy_reposteria_objs_pineapple_delight_pineapple_pie": {
+   "type": "item",
+   "content": "pineapple_delight:pineapple_pie",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 900,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_reposteria_objs_seasonals_red_velvet_cupcake": {
+   "type": "item",
+   "content": "seasonals:red_velvet_cupcake",
+   "amount": {
+    "min": 2,
+    "max": 6
+   },
+   "unitWorth": 300
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "content": {
+  "cozy_mar_rews_crabbersdelight_crab_trap": {
+   "type": "item",
+   "content": "crabbersdelight:crab_trap",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 1200
+  },
+  "cozy_mar_rews_crabbersdelight_pearl": {
+   "type": "item",
+   "content": "crabbersdelight:pearl",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 900,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_mar_rews_crabbersdelight_pearl_necklace": {
+   "type": "item",
+   "content": "crabbersdelight:pearl_necklace",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2600,
+   "rarity": "RARE"
+  },
+  "cozy_mar_rews_minecraft_nautilus_shell": {
+   "type": "item",
+   "content": "minecraft:nautilus_shell",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2200,
+   "rarity": "RARE"
+  },
+  "cozy_mar_rews_fairylights_hanging_lights": {
+   "type": "item",
+   "content": "fairylights:hanging_lights",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 800
+  },
+  "cozy_mar_rews_plushie_buddies_plushie_axolotl": {
+   "type": "item",
+   "content": "plushie_buddies:plushie_axolotl",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2200,
+   "rarity": "RARE"
+  }
+ }
+}

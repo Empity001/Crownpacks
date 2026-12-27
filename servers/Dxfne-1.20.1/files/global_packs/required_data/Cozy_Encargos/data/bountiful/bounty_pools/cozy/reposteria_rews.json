@@ -1,0 +1,97 @@
+{
+ "content": {
+  "cozy_reposteria_rews_bakery_cake_stand": {
+   "type": "item",
+   "content": "bakery:cake_stand",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 900
+  },
+  "cozy_reposteria_rews_bakery_cupcake_display": {
+   "type": "item",
+   "content": "bakery:cupcake_display",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 900
+  },
+  "cozy_reposteria_rews_bakery_rolling_pin": {
+   "type": "item",
+   "content": "bakery:rolling_pin",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 600
+  },
+  "cozy_reposteria_rews_bakery_chocolate_box": {
+   "type": "item",
+   "content": "bakery:chocolate_box",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 1400,
+   "rarity": "UNCOMMON"
+  },
+  "cozy_reposteria_rews_neapolitan_neapolitan_ice_cream": {
+   "type": "item",
+   "content": "neapolitan:neapolitan_ice_cream",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 700
+  },
+  "cozy_reposteria_rews_neapolitan_strawberries": {
+   "type": "item",
+   "content": "neapolitan:strawberries",
+   "amount": {
+    "min": 4,
+    "max": 12
+   },
+   "unitWorth": 90
+  },
+  "cozy_reposteria_rews_cookingforblockheads_spice_rack": {
+   "type": "item",
+   "content": "cookingforblockheads:spice_rack",
+   "amount": {
+    "min": 1,
+    "max": 2
+   },
+   "unitWorth": 500
+  },
+  "cozy_reposteria_rews_cookingforblockheads_fruit_basket": {
+   "type": "item",
+   "content": "cookingforblockheads:fruit_basket",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 800
+  },
+  "cozy_reposteria_rews_plushie_buddies_plushie_bee": {
+   "type": "item",
+   "content": "plushie_buddies:plushie_bee",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2200,
+   "rarity": "RARE"
+  },
+  "cozy_reposteria_rews_candlelight_flower_crown": {
+   "type": "item",
+   "content": "candlelight:flower_crown",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 1500,
+   "rarity": "UNCOMMON"
+  }
+ }
+}
